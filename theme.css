@@ -113,3 +113,12 @@ body.light .banner small,body.light .banner a,body.light main .cover small{color
  body.light main .banner,body.light #doc-title .banner,body.light main .cover{
  background-image:linear-gradient(90deg,#eaf6ff 0%,#eaf6ffe6 38%,transparent 80%),url(city-day.svg)}
 }
+
+#changelog{margin-top:14px;font-size:15px}
+#changelog summary{display:flex;align-items:center;gap:9px;color:var(--accent);list-style:none;padding:6px 0;width:fit-content}
+#changelog summary::-webkit-details-marker{display:none}
+#changelog summary:before{content:'';width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(-45deg)}
+#changelog[open] summary:before{transform:rotate(45deg) translateY(-2px)}
+#releases{border-left:1px solid var(--border);padding-left:16px;margin-top:8px;overflow-wrap:anywhere}
+#releases h3{margin:18px 0 4px;font-size:16px}
+#releases p{white-space:pre-line;margin:4px 0;font-size:15px}
