@@ -1,5 +1,5 @@
 (()=>{
- const releases=[] // newest first, with version, date, ru, en
+ const releases=[{"version": "4.1", "date": "2026-12-29", "ru": "Первая версия Sora на сайте. Пресет рассчитан прежде всего на ролевые с Gemini. По умолчанию включены медленный темп, параллельные сцены и динамические события. Язык ответов — русский.", "en": "First release of Sora on this site. Designed primarily for roleplay with Gemini. Slow-Burn, Parallel Scene Mode and Dynamic Events are enabled by default. Responses are in Russian by default."}] // newest first, with version, date, ru, en
  if(!releases.length)return
  const root=document.querySelector('#history'), menu=root.querySelector('aside'), body=root.querySelector('section')
  root.classList.add('ready')
