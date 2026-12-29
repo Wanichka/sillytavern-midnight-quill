@@ -1,15 +1,32 @@
 (()=>{
- // Published releases, newest first. Each has version, date (ISO), ru and en.
- const releases=[]
- const list=document.getElementById('releases')
- const locale=document.documentElement.lang.startsWith('ru')?'ru':'en'
- if(releases.length)list.replaceChildren()
- for(const release of releases){
-  const title=document.createElement('h3')
-  title.textContent='Sora v'+release.version+' · '+new Date(release.date+'T00:00:00Z').toLocaleDateString(locale,{dateStyle:'long',timeZone:'UTC'})
-  const note=document.createElement('p')
-  note.textContent=release[locale]
-  list.append(title,note)
+ const releases=[] // newest first, with version, date, ru, en
+ if(!releases.length)return
+ const root=document.querySelector('#history'), menu=root.querySelector('aside'), body=root.querySelector('section')
+ root.classList.add('ready')
+ menu.hidden=false
+ const heading=document.createElement('h2')
+ heading.textContent=ru?'Версии':'Versions'
+ menu.append(heading)
+ const links=releases.map(r=>{
+  const a=document.createElement('a')
+  a.href='#v'+encodeURIComponent(r.version)
+  a.textContent='Sora v'+r.version
+  menu.append(a)
+  return a
+ })
+ function display(){
+  const index=Math.max(0,links.findIndex(a=>a.hash===location.hash))
+  const item=releases[index]
+  links.forEach((a,i)=>i===index?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
+  document.querySelector('#lang').hash=links[index].hash
+  const title=document.createElement('h2'),date=document.createElement('time'),text=document.createElement('p')
+  title.textContent=links[index].textContent
+  date.dateTime=item.date
+  date.textContent=new Date(item.date+'T00:00:00Z').toLocaleDateString(ru?'ru':'en',{dateStyle:'long',timeZone:'UTC'})
+  text.textContent=item[ru?'ru':'en']
+  body.replaceChildren(title,date,text)
+  if(location.hash)body.scrollIntoView({block:'start'})
  }
- if(location.hash==='#changelog')list.parentElement.open=true
+ window.addEventListener('hashchange',display)
+ display()
 })()
