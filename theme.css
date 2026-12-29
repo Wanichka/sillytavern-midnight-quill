@@ -102,3 +102,14 @@ main>.banner,#doc-title>.banner{box-sizing:border-box;width:100%;height:auto;min
 .site-search a:last-child{border:0}
 .site-search div{max-height:min(52dvh,435px);overscroll-behavior:contain}
 @media(max-width:500px){.site-search{padding:14px;margin:6dvh auto;max-height:86dvh}.site-search a{padding:10px 5px}}
+
+body.light main .banner,body.light #doc-title .banner,body.light main .cover,body.light .art{
+ background:linear-gradient(90deg,#eaf6ff 0%,#eaf6ffde 25%,transparent 69%),url(city-day.svg) 76% center/cover;
+ color:#203957
+}
+body.light .banner h1,body.light main .cover h1{color:#203957;text-shadow:none}
+body.light .banner small,body.light .banner a,body.light main .cover small{color:#77334e}
+@media(max-width:720px){
+ body.light main .banner,body.light #doc-title .banner,body.light main .cover{
+ background-image:linear-gradient(90deg,#eaf6ff 0%,#eaf6ffe6 38%,transparent 80%),url(city-day.svg)}
+}
