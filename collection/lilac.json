@@ -1,7 +1,7 @@
 [
  {
   "id": "e0460912-64c0-5a3a-ae56-750513f1d513",
-  "scriptName": "Регкес фиолетово-сиреневый · 01 Service: drop old infoblocks from prompt (depth 31+)",
+  "scriptName": "Amethyst · 01 Service: drop old infoblocks from prompt (depth 31+)",
   "findRegex": "<infoblock>[\\s\\S]*?<\\/infoblock>",
   "replaceString": "",
   "trimStrings": [],
@@ -19,7 +19,7 @@
  },
  {
   "id": "65f253fa-7c01-5c34-afc5-39604a96a829",
-  "scriptName": "Регкес фиолетово-сиреневый · 02 Service: drop images from prompt",
+  "scriptName": "Amethyst · 02 Service: drop images from prompt",
   "findRegex": "<img[^>]*>",
   "replaceString": " ",
   "trimStrings": [],
@@ -37,7 +37,7 @@
  },
  {
   "id": "374f3aa3-1b99-52bf-bc26-9dda784e6eb2",
-  "scriptName": "Регкес фиолетово-сиреневый · 03 Service: invisible spaces",
+  "scriptName": "Amethyst · 03 Service: invisible spaces",
   "findRegex": "/\\ㅤ/g",
   "replaceString": " ",
   "trimStrings": [],
@@ -56,7 +56,7 @@
  },
  {
   "id": "2d6eb52b-d4c3-5673-a86b-d3b37c8d0a16",
-  "scriptName": "Регкес фиолетово-сиреневый · 04 Placeholder while the block is streaming",
+  "scriptName": "Amethyst · 04 Placeholder while the block is streaming",
   "findRegex": "/[\\s\\u3164]*(?:<(general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>(?![\\s\\S]*<\\/\\1>)[\\s\\S]*|<(?:general|user|char|ext)[a-z_]*)$/",
   "replaceString": "\n\n<div style=\"opacity:.7;\">writing infoblock…</div>",
   "trimStrings": [],
@@ -73,7 +73,7 @@
  },
  {
   "id": "ff8a5dda-175a-5d01-8511-bdcda5a18d57",
-  "scriptName": "Регкес фиолетово-сиреневый · 05 Order: user first",
+  "scriptName": "Amethyst · 05 Order: user first",
   "findRegex": "/(<(?:general|char)_stats>[\\s\\S]*?)(<user_stats>[\\s\\S]*?<\\/user_stats>)/",
   "replaceString": "$2\n\n$1",
   "trimStrings": [],
@@ -90,7 +90,7 @@
  },
  {
   "id": "efa98c39-a569-58e4-a67c-87f06bd918bb",
-  "scriptName": "Регкес фиолетово-сиреневый · 06 Order: scene before characters",
+  "scriptName": "Amethyst · 06 Order: scene before characters",
   "findRegex": "/(<char_stats>[\\s\\S]*?<\\/char_stats>)\\s*(<general_stats>[\\s\\S]*?<\\/general_stats>)/",
   "replaceString": "$2\n\n$1",
   "trimStrings": [],
@@ -107,7 +107,7 @@
  },
  {
   "id": "2a7d6680-17ac-578a-865e-db81f8c5312f",
-  "scriptName": "Регкес фиолетово-сиреневый · 07 Cleanup: inline markup",
+  "scriptName": "Amethyst · 07 Cleanup: inline markup",
   "findRegex": "/(?:<\\/?(?:i|b|u|s|em|strong|font|span|small|q|br|p)(?:\\s[^<>]*)?\\/?>|\\*+)(?=(?:(?!<(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)[\\s\\S])*<\\/(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)/gi",
   "replaceString": "",
   "trimStrings": [],
@@ -124,7 +124,7 @@
  },
  {
   "id": "ffebb67b-f577-540a-a5ae-a10a0fc31f41",
-  "scriptName": "Регкес фиолетово-сиреневый · 08 Cleanup: stray < sign",
+  "scriptName": "Amethyst · 08 Cleanup: stray < sign",
   "findRegex": "/<(?![\\/a-z])(?=(?:(?!<(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)[\\s\\S])*<\\/(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)/gi",
   "replaceString": "‹",
   "trimStrings": [],
@@ -141,7 +141,7 @@
  },
  {
   "id": "3ef9d3f6-e43b-50fa-9669-30492686d8b7",
-  "scriptName": "Регкес фиолетово-сиреневый · 09 Cleanup: possessive names",
+  "scriptName": "Amethyst · 09 Cleanup: possessive names",
   "findRegex": "/([^\\s:;<>=][^:;<>\\n=]{0,59}?)['’]s?\\s+(?:appearance|personality|outfit|mood|thoughts|arousal|fatigue|pain|cycle|likes|dislikes|skills|state|notes|penis|vagina|fetishes|erogenous zones|taboos|insertion|orgasm|vitality)\\s*:(?=[^<]*<\\/char_)/gi",
   "replaceString": "$1:",
   "trimStrings": [],
@@ -158,7 +158,7 @@
  },
  {
   "id": "99a72c1d-2998-518e-9f25-607c6ff07110",
-  "scriptName": "Регкес фиолетово-сиреневый · 10 Cleanup: field prefixes",
+  "scriptName": "Amethyst · 10 Cleanup: field prefixes",
   "findRegex": "/(<(?:basic_info|penis|vagina|fetishes|erogenous_zones|taboos|vitality|orgasm|insertion|amount_inside|phys_state|outfit|inventory|likes|dislikes|skills|user_notes|mood|positions|objects|char_(?!stats)\\w+|relationship)>)\\s*(?:[^:=<\\n]{0,50}['’]s?\\s+(?:penis|vagina|fetishes|erogenous zones|taboos|vitality|insertion|orgasm|personality|cycle)\\s*:|(?:[^:=<\\n]{0,50}['’]s?\\s+)?(?:appearance|current wardrobe selection|outfit|inventory|likes|dislikes|skills|state|notes|mood of the scene|mood|characters around|positions|objects|relationship with [^=:<\\n]{1,50}|thoughts|arousal|fatigue|pain|info)\\s*[:=–—-]|[^=:;<\\n]{1,60}=)\\s*/gi",
   "replaceString": "$1",
   "trimStrings": [],
@@ -175,7 +175,7 @@
  },
  {
   "id": "84fe0506-6786-5414-bf1d-18b8bc25b2a2",
-  "scriptName": "Регкес фиолетово-сиреневый · 11 Characters: first entry",
+  "scriptName": "Amethyst · 11 Characters: first entry",
   "findRegex": "/<((?:char_(?!stats|around|horny)\\w+|relationship))>\\s*(?!trust|love|desire|hostility|jealousy|current dynamic)([^\\s:;<\\n⟦⟧][^:;<\\n⟦⟧]{0,59}?)\\s*:\\s*/gi",
   "replaceString": "<$1>⟦e:$1:$2⟧",
   "trimStrings": [],
@@ -192,7 +192,7 @@
  },
  {
   "id": "8a881b4d-10dc-5578-98f2-cc535de6bdc2",
-  "scriptName": "Регкес фиолетово-сиреневый · 12 Characters: entry without a name",
+  "scriptName": "Amethyst · 12 Characters: entry without a name",
   "findRegex": "/<((?:char_(?!stats|around|horny)\\w+|relationship))>\\s*(?=[^\\s<⟦])/gi",
   "replaceString": "<$1>⟦e:$1:Other⟧",
   "trimStrings": [],
@@ -209,7 +209,7 @@
  },
  {
   "id": "d173c7bd-2a9d-56b8-96fb-4f1d3b26efe9",
-  "scriptName": "Регкес фиолетово-сиреневый · 13 Characters: other entries",
+  "scriptName": "Amethyst · 13 Characters: other entries",
   "findRegex": "/\\s*[;\\n]\\s*(?:[-•]\\s*)?([^\\s:;<\\n=⟦⟧][^:;<\\n=⟦⟧]{0,59}?)\\s*:\\s*(?=[^<]*<\\/((?:char_(?!stats|around|horny)\\w+|relationship))>)(?:(?=[^<]*<\\/(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?(?:⟦e:\\w+:\\1⟧|[;\\n]\\s*(?:[-•]\\s*)?\\1\\s*:))|(?<=(?:⟦e:\\w+:\\1⟧|[;\\n]\\s*(?:[-•]\\s*)?\\1\\s*:|<char_around>[^<]*\\1)[\\s\\S]*<\\/[\\s\\S]*))/gi",
   "replaceString": "⟦e:$2:$1⟧",
   "trimStrings": [],
@@ -226,7 +226,7 @@
  },
  {
   "id": "e8ea91fb-0d65-5d6f-91c6-a85abe96e4fb",
-  "scriptName": "Регкес фиолетово-сиреневый · 14 Characters: group by name",
+  "scriptName": "Amethyst · 14 Characters: group by name",
   "findRegex": "/(?=⟦e:\\w+:([^⟧]+)⟧)(?<!⟦e:\\w+:\\1⟧(?:(?!<char_(?:stats|horny)>)[\\s\\S])*)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_info:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_personality:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:relationship:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_outfit:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_mood:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_thoughts:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_arousal:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_fatigue:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_pain:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_cycle:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_likes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_dislikes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_skills:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_state:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_notes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_penis:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_vagina:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_fetishes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_erogenous_zones:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_taboos:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_insertion:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_orgasm:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_vitality:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)/gi",
   "replaceString": "<details style=\"flex:1 1 100%;min-width:0;box-sizing:border-box;overflow:hidden;border-radius:14px;border:1px solid var(--ib-line);background:color-mix(in srgb,var(--ib-bg) 35%,transparent);\"><summary style=\"display:flex;align-items:center;gap:10px;min-height:44px;box-sizing:border-box;padding:6px 16px;cursor:pointer;list-style:none;\"><span style=\"flex:none;color:var(--ib-tb);line-height:1;\">›</span><span style=\"min-width:0;font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:1.18em;font-weight:700;line-height:1.4;color:var(--ib-tb);\">$1</span></summary><div style=\"display:flex;flex-wrap:wrap;gap:7px;padding:2px 8px 8px;\">⟦L:Appearance⟧$2⟦/L⟧⟦L:Personality⟧$3⟦/L⟧⟦L:Relationship⟧⟦R⟧$4⟦/R⟧⟦/L⟧⟦L:Outfit⟧$5⟦/L⟧⟦L:Mood⟧$6⟦/L⟧⟦L:Thoughts⟧$7⟦/L⟧⟦M:Arousal⟧$8⟦/M⟧⟦M:Fatigue⟧$9⟦/M⟧⟦M:Pain⟧$10⟦/M⟧⟦L:Cycle⟧⟦Y⟧$11⟦/Y⟧⟦/L⟧⟦L:Likes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$12⟦/C⟧⟦/L⟧⟦L:Dislikes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$13⟦/C⟧⟦/L⟧⟦L:Skills⟧⟦V⟧$14⟦/V⟧⟦/L⟧⟦L:Status⟧$15⟦/L⟧⟦L:State⟧$16⟦/L⟧⟦L:Penis⟧$17⟦/L⟧⟦L:Vagina⟧$18⟦/L⟧⟦L:Fetishes⟧$19⟦/L⟧⟦L:Erogenous zones⟧$20⟦/L⟧⟦L:Taboos⟧$21⟦/L⟧⟦M:Insertion⟧$22⟦/M⟧⟦M:Orgasm⟧$23⟦/M⟧⟦L:Vitality⟧$24⟦/L⟧</div></details>",
   "trimStrings": [],
@@ -243,7 +243,7 @@
  },
  {
   "id": "aaae3419-3fd9-5db5-a170-70d3b11264a3",
-  "scriptName": "Регкес фиолетово-сиреневый · 15 Characters: remove source",
+  "scriptName": "Amethyst · 15 Characters: remove source",
   "findRegex": "/\\s*(?:⟦e:\\w+:[^⟧]*⟧[^<⟦]*|<\\/?(?:char_(?!stats|around|horny)\\w+|relationship)>)\\s*/gi",
   "replaceString": "",
   "trimStrings": [],
@@ -260,7 +260,7 @@
  },
  {
   "id": "d7a1a966-13f8-5e5a-86f8-6be591500a26",
-  "scriptName": "Регкес фиолетово-сиреневый · 16 Block: Characters",
+  "scriptName": "Amethyst · 16 Block: Characters",
   "findRegex": "/[\\s\\u3164]*<char_stats>\\s*([\\s\\S]*?)\\s*<\\/char_stats>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:0⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -277,7 +277,7 @@
  },
  {
   "id": "6c33d030-fde0-57a9-9ea1-d81294a4cd35",
-  "scriptName": "Регкес фиолетово-сиреневый · 17 Block: User",
+  "scriptName": "Amethyst · 17 Block: User",
   "findRegex": "/[\\s\\u3164]*<user_stats>(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<basic_info>\\s*([^<]*?)\\s*<\\/basic_info>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<outfit>\\s*([^<]*?)\\s*<\\/outfit>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<inventory>\\s*([^<]*?)\\s*<\\/inventory>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<arousal>\\s*([^<]*?)\\s*<\\/arousal>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<pain>\\s*([^<]*?)\\s*<\\/pain>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<fatigue>\\s*([^<]*?)\\s*<\\/fatigue>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<phys_state>\\s*([^<]*?)\\s*<\\/phys_state>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<cycle>\\s*([^<]*?)\\s*<\\/cycle>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<likes>\\s*([^<]*?)\\s*<\\/likes>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<dislikes>\\s*([^<]*?)\\s*<\\/dislikes>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<skills>\\s*([^<]*?)\\s*<\\/skills>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<user_notes>\\s*([^<]*?)\\s*<\\/user_notes>)?)[\\s\\S]*?<\\/user_stats>[\\s\\u3164]*/gi",
   "replaceString": "\n\n⟦B⟧⟦cov:1⟧⟦L:Appearance⟧$1⟦/L⟧⟦L:Outfit⟧$2⟦/L⟧⟦L:Inventory⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$3⟦/C⟧⟦/L⟧⟦M:Arousal⟧$4⟦/M⟧⟦M:Pain⟧$5⟦/M⟧⟦M:Fatigue⟧$6⟦/M⟧⟦M:Physical state⟧$7⟦/M⟧⟦L:Cycle⟧⟦Y⟧$8⟦/Y⟧⟦/L⟧⟦L:Likes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$9⟦/C⟧⟦/L⟧⟦L:Dislikes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$10⟦/C⟧⟦/L⟧⟦L:Skills⟧⟦V⟧$11⟦/V⟧⟦/L⟧⟦L:State⟧$12⟦/L⟧</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -294,7 +294,7 @@
  },
  {
   "id": "fd5dab28-65fc-5201-b5d6-6353d6482d2f",
-  "scriptName": "Регкес фиолетово-сиреневый · 18 Block: Scene",
+  "scriptName": "Amethyst · 18 Block: Scene",
   "findRegex": "/[\\s\\u3164]*<general_stats>(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<time>\\s*([^<]*?)\\s*<\\/time>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<location>\\s*([^<]*?)\\s*<\\/location>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<date>\\s*([^<]*?)\\s*<\\/date>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<weather>\\s*([^<]*?)\\s*<\\/weather>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<mood>\\s*([^<]*?)\\s*<\\/mood>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<char_around>\\s*([^<]*?)\\s*<\\/char_around>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<positions>\\s*([^<]*?)\\s*<\\/positions>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<objects>\\s*([^<]*?)\\s*<\\/objects>)?)[\\s\\S]*?<\\/general_stats>[\\s\\u3164]*/gi",
   "replaceString": "\n\n⟦B⟧⟦cov:2⟧<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);padding:0;\"><div style=\"display:flex;align-items:center;gap:16px;padding:9px 14px;\">⟦time⟧$1⟦/time⟧<div style=\"flex:1;min-width:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;\">⟦r:Location:700⟧$2⟦/r⟧⟦r:Date:400⟧$3⟦/r⟧</div></div>⟦lo|margin:0 14px;border-top:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);padding:9px 0 11px;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;⟧⟦r:Weather:400⟧$4⟦/r⟧⟦r:Mood:400⟧$5⟦/r⟧⟦/lo⟧</div>⟦L:Nearby⟧$6⟦/L⟧⟦L:Positions⟧$7⟦/L⟧⟦L:Objects⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$8⟦/C⟧⟦/L⟧</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -311,7 +311,7 @@
  },
  {
   "id": "87e8a116-1d3d-5c87-ae5a-8e92dd788808",
-  "scriptName": "Регкес фиолетово-сиреневый · 19 Block: User · Horny",
+  "scriptName": "Amethyst · 19 Block: User · Horny",
   "findRegex": "/[\\s\\u3164]*<user_horny>\\s*([\\s\\S]*?)\\s*<\\/user_horny>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:3⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -328,7 +328,7 @@
  },
  {
   "id": "faf4ecff-000f-53b3-afaa-70b14b01a6d1",
-  "scriptName": "Регкес фиолетово-сиреневый · 20 Block: Characters · Horny",
+  "scriptName": "Amethyst · 20 Block: Characters · Horny",
   "findRegex": "/[\\s\\u3164]*<char_horny>\\s*([\\s\\S]*?)\\s*<\\/char_horny>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:4⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -345,7 +345,7 @@
  },
  {
   "id": "f24fc160-5a51-5730-9fe2-f8ce6b78c628",
-  "scriptName": "Регкес фиолетово-сиреневый · 21 Block: Ext",
+  "scriptName": "Amethyst · 21 Block: Ext",
   "findRegex": "/[\\s\\u3164]*<ext_stats>\\s*([\\s\\S]*?)\\s*<\\/ext_stats>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:5⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -362,7 +362,7 @@
  },
  {
   "id": "129523f1-23fe-568b-90c9-35e428850a7e",
-  "scriptName": "Регкес фиолетово-сиреневый · 22 Fields: bars",
+  "scriptName": "Amethyst · 22 Fields: bars",
   "findRegex": "/\\s*<(?=(?:orgasm|insertion|amount_inside|phys_state)>)([a-z]+)_?([a-z]*)>\\s*([^<]*?)[\\s.!?]*<\\/(?:orgasm|insertion|amount_inside|phys_state)>\\s*/gi",
   "replaceString": "⟦M:$1 $2⟧$3⟦/M⟧",
   "trimStrings": [],
@@ -379,7 +379,7 @@
  },
  {
   "id": "1d19dde1-0ee8-5c17-b47e-1eb45976c550",
-  "scriptName": "Регкес фиолетово-сиреневый · 23 Fields: text",
+  "scriptName": "Amethyst · 23 Fields: text",
   "findRegex": "/\\s*<(?=(?:penis|vagina|fetishes|erogenous_zones|taboos|vitality)>)([a-z]+)_?([a-z]*)>\\s*([^<]*?)\\s*<\\/(?:penis|vagina|fetishes|erogenous_zones|taboos|vitality)>\\s*/gi",
   "replaceString": "⟦L:$1 $2⟧$3⟦/L⟧",
   "trimStrings": [],
@@ -396,7 +396,7 @@
  },
  {
   "id": "2255a2c0-713d-5414-888f-ee702f8415c4",
-  "scriptName": "Регкес фиолетово-сиреневый · 24 Remove empty fields",
+  "scriptName": "Amethyst · 24 Remove empty fields",
   "findRegex": "/⟦(\\w+)[^⟧]*⟧(?:\\s|⟦[^⟧]*⟧)*?⟦\\/\\1⟧/g",
   "replaceString": "",
   "trimStrings": [],
@@ -413,7 +413,7 @@
  },
  {
   "id": "9c4b4bdf-09ce-53de-bccb-c9552c22a90e",
-  "scriptName": "Регкес фиолетово-сиреневый · 25 Scene: time",
+  "scriptName": "Amethyst · 25 Scene: time",
   "findRegex": "/⟦time⟧(?:(\\d{1,2}[:.]\\d{2})|([^⟦]+))⟦\\/time⟧/g",
   "replaceString": "<div style=\"flex:none;max-width:30%;text-align:center;padding-right:16px;border-right:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\"><div style=\"font-weight:600;color:var(--ib-ta);\">Time</div><div style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:2.3em;line-height:1.15;color:var(--ib-tb);\">$1</div><div style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:1.35em;line-height:1.3;color:var(--ib-tb);\">$2</div></div>",
   "trimStrings": [],
@@ -430,7 +430,7 @@
  },
  {
   "id": "d2c282f2-8552-593d-8e80-d0eee24df944",
-  "scriptName": "Регкес фиолетово-сиреневый · 26 Scene: rows",
+  "scriptName": "Amethyst · 26 Scene: rows",
   "findRegex": "/⟦r:([^:⟧]*):(\\d+)⟧([^⟦]*)⟦\\/r⟧/g",
   "replaceString": "<div style=\"font-weight:600;color:var(--ib-ta);\">$1</div><div style=\"font-weight:$2;\">$3</div>",
   "trimStrings": [],
@@ -447,7 +447,7 @@
  },
  {
   "id": "1c328d6f-0789-57e7-ae71-069a122dcef4",
-  "scriptName": "Регкес фиолетово-сиреневый · 27 Lists: split items",
+  "scriptName": "Amethyst · 27 Lists: split items",
   "findRegex": "/(?:;\\s+|\\s*\\n\\s*(?:[-•]\\s*)?)(?![^()⟦⟧]*\\))(?=[^⟦⟧]*⟦\\/C⟧)|,\\s+(?![^()⟦⟧]*\\))(?!(?:котор\\S*|когда|чтобы|если|что|где|но|а|как|пока|хотя|who|which|where|when|but|if|because)\\s)(?=[^⟦⟧;\\n]*⟦\\/C⟧)(?<=⟦C[^⟧]*⟧[^⟦⟧;\\n]*)/g",
   "replaceString": "</div> <div style=\"display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);\">",
   "trimStrings": [],
@@ -464,7 +464,7 @@
  },
  {
   "id": "e75b3546-888c-56c6-b5ea-0a0a802ff4d0",
-  "scriptName": "Регкес фиолетово-сиреневый · 28 Lists: notes in brackets",
+  "scriptName": "Amethyst · 28 Lists: notes in brackets",
   "findRegex": "/\\s*\\((?!--)([^()⟦⟧]*)\\)(?=[^⟦⟧]*⟦\\/C⟧)/g",
   "replaceString": " <span style=\"color:var(--ib-soft);font-size:.92em;\">$1</span>",
   "trimStrings": [],
@@ -481,7 +481,7 @@
  },
  {
   "id": "d5ed4d15-d66f-581d-96db-8de881e5897c",
-  "scriptName": "Регкес фиолетово-сиреневый · 29 Skills: notes in brackets",
+  "scriptName": "Amethyst · 29 Skills: notes in brackets",
   "findRegex": "/\\(([^()⟦⟧]*)\\)(?=[^⟦⟧]*⟦\\/V⟧)/g",
   "replaceString": "<span style=\"color:var(--ib-soft);opacity:.85;\">($1)</span>",
   "trimStrings": [],
@@ -498,7 +498,7 @@
  },
  {
   "id": "d66fa082-bea0-5401-aa9f-9d4936a97ab0",
-  "scriptName": "Регкес фиолетово-сиреневый · 30 Bars: cm and ml",
+  "scriptName": "Amethyst · 30 Bars: cm and ml",
   "findRegex": "/⟦M:([^⟧]*)⟧\\s*(\\d+(?:\\.\\d+)?)\\s*(cm|см|ml|мл)\\s*(?:\\/|out\\s+of|из)\\s*(\\d+(?:\\.\\d+)?)\\s*(?:cm|см|ml|мл)\\s*(?:\\(([^⟦]*)\\)|([^⟦]*?))\\s*⟦\\/M⟧/gi",
   "replaceString": "<div style=\"flex:1 1 190px;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"display:flex;align-items:center;gap:10px;\"><span style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 / $4 * 100%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b>$2 / $4 $3</b></div><div>$5$6</div></div>",
   "trimStrings": [],
@@ -515,7 +515,7 @@
  },
  {
   "id": "86e2fad0-7644-5879-9260-325a62d94466",
-  "scriptName": "Регкес фиолетово-сиреневый · 31 Bars",
+  "scriptName": "Amethyst · 31 Bars",
   "findRegex": "/⟦M:([^⟧]*)⟧\\s*(?:(\\d{1,3})(?!\\d)\\s*%?\\s*(?:\\/\\s*100\\s*%?)?\\s*(?:[-–—:,]\\s*)?)?(?:\\(([^⟦]*)\\)|([^⟦]*?))\\s*⟦\\/M⟧/g",
   "replaceString": "<div style=\"flex:1 1 190px;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"display:flex;align-items:center;gap:10px;\"><span style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 * 1%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b>$2</b></div><div>$3$4</div></div>",
   "trimStrings": [],
@@ -532,7 +532,7 @@
  },
  {
   "id": "5d39632b-3926-5836-9ba0-116a5cbd4e5c",
-  "scriptName": "Регкес фиолетово-сиреневый · 32 Relationship: bars",
+  "scriptName": "Amethyst · 32 Relationship: bars",
   "findRegex": "/\\s*((?:Trust|Love|Desire|Hostility|Jealousy)[^:\\n⟦⟧]{0,30}?)\\s*:\\s*\\[?\\s*(\\d{1,3})\\s*%?\\s*\\]?[ \\t]*(?:[-–—:][ \\t]*)?\\[?([^\\]\\n(;⟦]*?)\\]?[ \\t]*(?:\\([ \\t]*\\3[ \\t.!…]*\\)|\\(((?:(?!\\)\\s*;?\\s*(?:Trust|Love|Desire|Hostility|Jealousy|Current)[^:\\n⟦⟧\\[\\]()]{0,30}:)[^\\n⟦])*)\\))?[ \\t]*;?(?=\\s*(?:\\n|⟦|(?:Trust|Love|Desire|Hostility|Jealousy|Current)[^:\\n⟦⟧\\[\\]()]{0,30}:))(?=[^⟦⟧]*⟦\\/R⟧)/gi",
   "replaceString": "<div style=\"display:flex;flex-wrap:wrap;gap:0 12px;margin-top:3px;\"><span style=\"flex:0 0 226px;display:flex;align-items:center;gap:9px;height:1.5em;\"><span style=\"flex:none;width:122px;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 * 1%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b style=\"flex:none;width:2.6em;\">$2%</b></span><span style=\"flex:1 1 250px;min-width:0;\"><b>$3.</b> $4</span></div>",
   "trimStrings": [],
@@ -549,7 +549,7 @@
  },
  {
   "id": "906baa80-ade8-5968-9ac8-437fcbf0e7e9",
-  "scriptName": "Регкес фиолетово-сиреневый · 33 Relationship: dynamic",
+  "scriptName": "Amethyst · 33 Relationship: dynamic",
   "findRegex": "/\\s*Current Dynamic\\s*:\\s*\\[?([^\\]⟦]*?)\\]?\\s*(?=⟦\\/R⟧)/gi",
   "replaceString": "<div style=\"margin-top:4px;color:var(--ib-soft);\">$1</div>",
   "trimStrings": [],
@@ -566,7 +566,7 @@
  },
  {
   "id": "37a185da-f1b1-5458-9049-f439b6a9027e",
-  "scriptName": "Регкес фиолетово-сиреневый · 34 Cycle: ring",
+  "scriptName": "Amethyst · 34 Cycle: ring",
   "findRegex": "/⟦L:Cycle⟧⟦Y⟧\\s*(?:Day|Week)\\s*:\\s*((\\d{1,3})(?:\\s*\\+\\s*\\d)?)\\s*\\/\\s*([1-9]\\d*)\\s*[,;]?\\s*([^;(⟦]*?)\\s*(?:\\(([^;⟦]*)\\))?\\s*(?:;\\s*Pregnancy\\s*:\\s*(?:беременна\\s+\\2\\s+недел\\S*\\s+и\\s+\\d\\s+д\\S+\\s*(?=[^;⟦\\s]))?([^⟦]*?)\\s*)?(?:;\\s*Risk\\s*:\\s*([^⟦]*?)\\s*)?⟦\\/Y⟧⟦\\/L⟧/gi",
   "replaceString": "<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);display:flex;align-items:center;gap:14px;\"><div style=\"flex:none;width:62px;height:62px;border-radius:50%;padding:4px;box-sizing:border-box;background:conic-gradient(var(--ib-a) calc($2 / $3 * 100%),color-mix(in srgb,var(--ib-ink) 18%,transparent) 0);\"><div style=\"display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;border-radius:50%;background:var(--ib-bg);line-height:1.1;\"><b style=\"font-size:1.15em;\">$1</b><span style=\"font-size:.84em;color:var(--ib-soft);\">/ $3</span></div></div><div style=\"min-width:0;flex:1;\"><div style=\"font-weight:600;color:var(--ib-ta);padding-bottom:4px;margin-bottom:5px;border-bottom:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\">Cycle</div><b>$4</b> &ensp;$5<br>⟦k:Pregnancy⟧$6⟦/k⟧ &ensp; ⟦k:Risk⟧$7⟦/k⟧</div></div>",
   "trimStrings": [],
@@ -583,7 +583,7 @@
  },
  {
   "id": "bd280538-2cee-5eb2-b0d1-9389a7bcabef",
-  "scriptName": "Регкес фиолетово-сиреневый · 35 Cycle: pregnancy and risk",
+  "scriptName": "Amethyst · 35 Cycle: pregnancy and risk",
   "findRegex": "/⟦k:([^⟧]*)⟧([^⟦]+)⟦\\/k⟧/g",
   "replaceString": "<span style=\"color:var(--ib-soft);\">$1:</span> $2",
   "trimStrings": [],
@@ -600,7 +600,7 @@
  },
  {
   "id": "c778d158-ea97-5b1e-ba26-8c7806b9de2a",
-  "scriptName": "Регкес фиолетово-сиреневый · 35 Char stats",
+  "scriptName": "Amethyst · 35 Char stats",
   "findRegex": "/⟦cov:0⟧/g",
   "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #24153A 0%, #31204D 52%, #24153A 100%); border: 1px solid rgba(168, 85, 247, 0.65); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(168,85,247,0.22), 0 0 26px rgba(168,85,247,0.12), inset 0 0 18px rgba(233,216,255,0.06);\"> <summary style=\" background-color: #1A122B; background-image: radial-gradient(circle at 82% 20%, rgba(168,85,247,0.14) 0%, rgba(168,85,247,0) 38%), linear-gradient(90deg, #1A122B 0%, #24153A 43%, #31204D 70%, #1A122B 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E9D8FF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(233,216,255,0.22); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(168, 85, 247, 0.35); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(168,85,247,0.055), inset 105px 0 95px rgba(168,85,247,0.04); \"> <span> <span style=\"color: #C084FC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(192,132,252,0.4));\">✧</span> Character stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E9D8FF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(10, 6, 20, 0.28), rgba(10, 6, 20, 0.28)); color: #E9D8FF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
@@ -617,7 +617,7 @@
  },
  {
   "id": "f174522e-a6a4-5601-985b-de1bee9d18ec",
-  "scriptName": "Регкес фиолетово-сиреневый · 35 User stats",
+  "scriptName": "Amethyst · 35 User stats",
   "findRegex": "/⟦cov:1⟧/g",
   "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #24153A 0%, #31204D 52%, #24153A 100%); border: 1px solid rgba(168, 85, 247, 0.65); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(168,85,247,0.22), 0 0 26px rgba(168,85,247,0.12), inset 0 0 18px rgba(233,216,255,0.06);\"> <summary style=\" background-color: #1A122B; background-image: radial-gradient(circle at 82% 20%, rgba(168,85,247,0.14) 0%, rgba(168,85,247,0) 38%), linear-gradient(90deg, #1A122B 0%, #24153A 43%, #31204D 70%, #1A122B 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E9D8FF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(233,216,255,0.22); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(168, 85, 247, 0.35); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(168,85,247,0.055), inset 105px 0 95px rgba(168,85,247,0.04); \"> <span> <span style=\"color: #C084FC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(192,132,252,0.4));\">✧</span> {{user}}'s Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E9D8FF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(10, 6, 20, 0.28), rgba(10, 6, 20, 0.28)); color: #E9D8FF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
@@ -634,7 +634,7 @@
  },
  {
   "id": "e6ff7018-d361-5689-9812-495bf3835591",
-  "scriptName": "Регкес фиолетово-сиреневый · 35 General stats",
+  "scriptName": "Amethyst · 35 General stats",
   "findRegex": "/⟦cov:2⟧/g",
   "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #24153A 0%, #31204D 52%, #24153A 100%); border: 1px solid rgba(168, 85, 247, 0.65); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(168,85,247,0.22), 0 0 26px rgba(168,85,247,0.12), inset 0 0 18px rgba(233,216,255,0.06);\"> <summary style=\" background-color: #1A122B; background-image: radial-gradient(circle at 82% 20%, rgba(168,85,247,0.14) 0%, rgba(168,85,247,0) 38%), linear-gradient(90deg, #1A122B 0%, #24153A 43%, #31204D 70%, #1A122B 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E9D8FF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(233,216,255,0.22); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(168, 85, 247, 0.35); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(168,85,247,0.055), inset 105px 0 95px rgba(168,85,247,0.04); \"> <span> <span style=\"color: #C084FC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(192,132,252,0.4));\">✧</span> General Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E9D8FF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(10, 6, 20, 0.28), rgba(10, 6, 20, 0.28)); color: #E9D8FF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
@@ -651,7 +651,7 @@
  },
  {
   "id": "ad491724-5236-55be-bf16-b42f488313e6",
-  "scriptName": "Регкес фиолетово-сиреневый · 35 User horny",
+  "scriptName": "Amethyst · 35 User horny",
   "findRegex": "/⟦cov:3⟧/g",
   "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #24153A 0%, #31204D 52%, #24153A 100%); border: 1px solid rgba(168, 85, 247, 0.65); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(168,85,247,0.22), 0 0 26px rgba(168,85,247,0.12), inset 0 0 18px rgba(233,216,255,0.06);\"> <summary style=\" background-color: #1A122B; background-image: radial-gradient(circle at 82% 20%, rgba(168,85,247,0.14) 0%, rgba(168,85,247,0) 38%), linear-gradient(90deg, #1A122B 0%, #24153A 43%, #31204D 70%, #1A122B 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E9D8FF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(233,216,255,0.22); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(168, 85, 247, 0.35); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(168,85,247,0.055), inset 105px 0 95px rgba(168,85,247,0.04); \"> <span> <span style=\"color: #C084FC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(192,132,252,0.4));\">❤️</span> {{user}}'s Horny Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E9D8FF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(10, 6, 20, 0.28), rgba(10, 6, 20, 0.28)); color: #E9D8FF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
@@ -668,7 +668,7 @@
  },
  {
   "id": "d8c072d6-03d7-5e5b-a079-00d14584b876",
-  "scriptName": "Регкес фиолетово-сиреневый · 35 Chat horny",
+  "scriptName": "Amethyst · 35 Chat horny",
   "findRegex": "/⟦cov:4⟧/g",
   "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #24153A 0%, #31204D 52%, #24153A 100%); border: 1px solid rgba(168, 85, 247, 0.65); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(168,85,247,0.22), 0 0 26px rgba(168,85,247,0.12), inset 0 0 18px rgba(233,216,255,0.06);\"> <summary style=\" background-color: #1A122B; background-image: radial-gradient(circle at 82% 20%, rgba(168,85,247,0.14) 0%, rgba(168,85,247,0) 38%), linear-gradient(90deg, #1A122B 0%, #24153A 43%, #31204D 70%, #1A122B 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E9D8FF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(233,216,255,0.22); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(168, 85, 247, 0.35); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(168,85,247,0.055), inset 105px 0 95px rgba(168,85,247,0.04); \"> <span> <span style=\"color: #E879F9; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(232,121,249,0.38));\">❤️</span> Character horny stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E9D8FF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(10, 6, 20, 0.28), rgba(10, 6, 20, 0.28)); color: #E9D8FF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
@@ -685,7 +685,7 @@
  },
  {
   "id": "325eee8e-32c6-5f3c-bcaf-21bd7cbcdab3",
-  "scriptName": "Регкес фиолетово-сиреневый · 35 Ext",
+  "scriptName": "Amethyst · 35 Ext",
   "findRegex": "/⟦cov:5⟧/g",
   "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #24153A 0%, #31204D 52%, #24153A 100%); border: 1px solid rgba(168, 85, 247, 0.65); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(168,85,247,0.22), 0 0 26px rgba(168,85,247,0.12), inset 0 0 18px rgba(233,216,255,0.06);\"> <summary style=\" background-color: #1A122B; background-image: radial-gradient(circle at 82% 20%, rgba(168,85,247,0.14) 0%, rgba(168,85,247,0) 38%), linear-gradient(90deg, #1A122B 0%, #24153A 43%, #31204D 70%, #1A122B 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E9D8FF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(233,216,255,0.22); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(168, 85, 247, 0.35); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(168,85,247,0.055), inset 105px 0 95px rgba(168,85,247,0.04); \"> <span> <span style=\"color: #C084FC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(192,132,252,0.4));\">✦</span> EXT Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E9D8FF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(10, 6, 20, 0.28), rgba(10, 6, 20, 0.28)); color: #E9D8FF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
@@ -702,7 +702,7 @@
  },
  {
   "id": "136ed0d3-8c91-5260-b9d8-ad107d3912ca",
-  "scriptName": "Регкес фиолетово-сиреневый · 37 Style: section",
+  "scriptName": "Amethyst · 37 Style: section",
   "findRegex": "/⟦L:([^⟧]*)⟧/g",
   "replaceString": "<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);padding-bottom:4px;margin-bottom:5px;border-bottom:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\">$1</div>",
   "trimStrings": [],
@@ -719,7 +719,7 @@
  },
  {
   "id": "ffd93994-4214-51f4-ad59-15f667caa065",
-  "scriptName": "Регкес фиолетово-сиреневый · 38 Style: list items and scene footer",
+  "scriptName": "Amethyst · 38 Style: list items and scene footer",
   "findRegex": "/⟦(?:C|lo)\\|([^⟧]*)⟧/g",
   "replaceString": "<div style=\"$1\">",
   "trimStrings": [],
@@ -736,7 +736,7 @@
  },
  {
   "id": "59e4582f-8aaa-5664-bf1d-57a4539481fb",
-  "scriptName": "Регкес фиолетово-сиреневый · 39 Style: close tags",
+  "scriptName": "Amethyst · 39 Style: close tags",
   "findRegex": "/⟦\\/(?:L|C|lo)⟧/g",
   "replaceString": "</div>",
   "trimStrings": [],
@@ -753,7 +753,7 @@
  },
  {
   "id": "4c8ea37e-8068-5c63-9aa9-c783f7ec2649",
-  "scriptName": "Регкес фиолетово-сиреневый · 40 Line breaks",
+  "scriptName": "Amethyst · 40 Line breaks",
   "findRegex": "/\\s*\\n\\s*(?=(?:(?!⟦B⟧)[\\s\\S])*?⟦\\/B⟧)/g",
   "replaceString": "<br>",
   "trimStrings": [],
@@ -770,7 +770,7 @@
  },
  {
   "id": "6553da4f-90ab-5d04-8bd7-31400c393d2f",
-  "scriptName": "Регкес фиолетово-сиреневый · 41 Remove markers",
+  "scriptName": "Amethyst · 41 Remove markers",
   "findRegex": "/⟦[^⟧]*⟧/g",
   "replaceString": "",
   "trimStrings": [],
@@ -787,7 +787,7 @@
  },
  {
   "id": "5dcdfa02-81a9-592c-a86c-72868ad0fed4",
-  "scriptName": "Регкес фиолетово-сиреневый · 42 PALETTE",
+  "scriptName": "Amethyst · 42 PALETTE",
   "findRegex": "/IB_PALETTE/g",
   "replaceString": "--ib-a:#A78BFA;--ib-b:#DDD6FE;--ib-ink:#F3E8FF;--ib-bg:#24153A;--ib-bg2:#24153A",
   "trimStrings": [],

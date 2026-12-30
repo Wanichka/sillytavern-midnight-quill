@@ -1,7 +1,7 @@
 [
  {
   "id": "43fe0d34-6f85-542d-94ae-35a98e686046",
-  "scriptName": "Регекс оликовый и золотой · 01 Service: drop old infoblocks from prompt (depth 31+)",
+  "scriptName": "Olive Grove · 01 Service: drop old infoblocks from prompt (depth 31+)",
   "findRegex": "<infoblock>[\\s\\S]*?<\\/infoblock>",
   "replaceString": "",
   "trimStrings": [],
@@ -19,7 +19,7 @@
  },
  {
   "id": "777f0d12-0405-5969-9d98-441afc929028",
-  "scriptName": "Регекс оликовый и золотой · 02 Service: drop images from prompt",
+  "scriptName": "Olive Grove · 02 Service: drop images from prompt",
   "findRegex": "<img[^>]*>",
   "replaceString": " ",
   "trimStrings": [],
@@ -37,7 +37,7 @@
  },
  {
   "id": "55349d58-10a5-5cb0-9ead-57d72466123a",
-  "scriptName": "Регекс оликовый и золотой · 03 Service: invisible spaces",
+  "scriptName": "Olive Grove · 03 Service: invisible spaces",
   "findRegex": "/\\ㅤ/g",
   "replaceString": " ",
   "trimStrings": [],
@@ -56,7 +56,7 @@
  },
  {
   "id": "e7c4c15a-ecbf-55ee-81a7-bcba0faa4cb9",
-  "scriptName": "Регекс оликовый и золотой · 04 Placeholder while the block is streaming",
+  "scriptName": "Olive Grove · 04 Placeholder while the block is streaming",
   "findRegex": "/[\\s\\u3164]*(?:<(general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>(?![\\s\\S]*<\\/\\1>)[\\s\\S]*|<(?:general|user|char|ext)[a-z_]*)$/",
   "replaceString": "\n\n<div style=\"opacity:.7;\">writing infoblock…</div>",
   "trimStrings": [],
@@ -73,7 +73,7 @@
  },
  {
   "id": "33f9ea87-828c-5512-b7b2-2628aa5f5759",
-  "scriptName": "Регекс оликовый и золотой · 05 Order: user first",
+  "scriptName": "Olive Grove · 05 Order: user first",
   "findRegex": "/(<(?:general|char)_stats>[\\s\\S]*?)(<user_stats>[\\s\\S]*?<\\/user_stats>)/",
   "replaceString": "$2\n\n$1",
   "trimStrings": [],
@@ -90,7 +90,7 @@
  },
  {
   "id": "0feb3ad2-06fd-5b31-a7e4-4035e9b39181",
-  "scriptName": "Регекс оликовый и золотой · 06 Order: scene before characters",
+  "scriptName": "Olive Grove · 06 Order: scene before characters",
   "findRegex": "/(<char_stats>[\\s\\S]*?<\\/char_stats>)\\s*(<general_stats>[\\s\\S]*?<\\/general_stats>)/",
   "replaceString": "$2\n\n$1",
   "trimStrings": [],
@@ -107,7 +107,7 @@
  },
  {
   "id": "fa42c881-93d7-5491-9e5b-35bf0a7344e1",
-  "scriptName": "Регекс оликовый и золотой · 07 Cleanup: inline markup",
+  "scriptName": "Olive Grove · 07 Cleanup: inline markup",
   "findRegex": "/(?:<\\/?(?:i|b|u|s|em|strong|font|span|small|q|br|p)(?:\\s[^<>]*)?\\/?>|\\*+)(?=(?:(?!<(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)[\\s\\S])*<\\/(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)/gi",
   "replaceString": "",
   "trimStrings": [],
@@ -124,7 +124,7 @@
  },
  {
   "id": "0e895308-7138-5c9c-aa38-17d89ed52f64",
-  "scriptName": "Регекс оликовый и золотой · 08 Cleanup: stray < sign",
+  "scriptName": "Olive Grove · 08 Cleanup: stray < sign",
   "findRegex": "/<(?![\\/a-z])(?=(?:(?!<(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)[\\s\\S])*<\\/(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)/gi",
   "replaceString": "‹",
   "trimStrings": [],
@@ -141,7 +141,7 @@
  },
  {
   "id": "b5137b63-ec3f-56b0-ad7b-eaf6fef3b478",
-  "scriptName": "Регекс оликовый и золотой · 09 Cleanup: possessive names",
+  "scriptName": "Olive Grove · 09 Cleanup: possessive names",
   "findRegex": "/([^\\s:;<>=][^:;<>\\n=]{0,59}?)['’]s?\\s+(?:appearance|personality|outfit|mood|thoughts|arousal|fatigue|pain|cycle|likes|dislikes|skills|state|notes|penis|vagina|fetishes|erogenous zones|taboos|insertion|orgasm|vitality)\\s*:(?=[^<]*<\\/char_)/gi",
   "replaceString": "$1:",
   "trimStrings": [],
@@ -158,7 +158,7 @@
  },
  {
   "id": "61e3006e-e1e9-5a16-89a8-cbe0f7755d58",
-  "scriptName": "Регекс оликовый и золотой · 10 Cleanup: field prefixes",
+  "scriptName": "Olive Grove · 10 Cleanup: field prefixes",
   "findRegex": "/(<(?:basic_info|penis|vagina|fetishes|erogenous_zones|taboos|vitality|orgasm|insertion|amount_inside|phys_state|outfit|inventory|likes|dislikes|skills|user_notes|mood|positions|objects|char_(?!stats)\\w+|relationship)>)\\s*(?:[^:=<\\n]{0,50}['’]s?\\s+(?:penis|vagina|fetishes|erogenous zones|taboos|vitality|insertion|orgasm|personality|cycle)\\s*:|(?:[^:=<\\n]{0,50}['’]s?\\s+)?(?:appearance|current wardrobe selection|outfit|inventory|likes|dislikes|skills|state|notes|mood of the scene|mood|characters around|positions|objects|relationship with [^=:<\\n]{1,50}|thoughts|arousal|fatigue|pain|info)\\s*[:=–—-]|[^=:;<\\n]{1,60}=)\\s*/gi",
   "replaceString": "$1",
   "trimStrings": [],
@@ -175,7 +175,7 @@
  },
  {
   "id": "3f646b55-10a6-5b61-a359-29315bbd3ea2",
-  "scriptName": "Регекс оликовый и золотой · 11 Characters: first entry",
+  "scriptName": "Olive Grove · 11 Characters: first entry",
   "findRegex": "/<((?:char_(?!stats|around|horny)\\w+|relationship))>\\s*(?!trust|love|desire|hostility|jealousy|current dynamic)([^\\s:;<\\n⟦⟧][^:;<\\n⟦⟧]{0,59}?)\\s*:\\s*/gi",
   "replaceString": "<$1>⟦e:$1:$2⟧",
   "trimStrings": [],
@@ -192,7 +192,7 @@
  },
  {
   "id": "6c41c111-ce65-5af8-9307-5a8b23561158",
-  "scriptName": "Регекс оликовый и золотой · 12 Characters: entry without a name",
+  "scriptName": "Olive Grove · 12 Characters: entry without a name",
   "findRegex": "/<((?:char_(?!stats|around|horny)\\w+|relationship))>\\s*(?=[^\\s<⟦])/gi",
   "replaceString": "<$1>⟦e:$1:Other⟧",
   "trimStrings": [],
@@ -209,7 +209,7 @@
  },
  {
   "id": "6297b6e1-0b8d-5c5f-9ba7-29ddd6bd52a9",
-  "scriptName": "Регекс оликовый и золотой · 13 Characters: other entries",
+  "scriptName": "Olive Grove · 13 Characters: other entries",
   "findRegex": "/\\s*[;\\n]\\s*(?:[-•]\\s*)?([^\\s:;<\\n=⟦⟧][^:;<\\n=⟦⟧]{0,59}?)\\s*:\\s*(?=[^<]*<\\/((?:char_(?!stats|around|horny)\\w+|relationship))>)(?:(?=[^<]*<\\/(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?(?:⟦e:\\w+:\\1⟧|[;\\n]\\s*(?:[-•]\\s*)?\\1\\s*:))|(?<=(?:⟦e:\\w+:\\1⟧|[;\\n]\\s*(?:[-•]\\s*)?\\1\\s*:|<char_around>[^<]*\\1)[\\s\\S]*<\\/[\\s\\S]*))/gi",
   "replaceString": "⟦e:$2:$1⟧",
   "trimStrings": [],
@@ -226,7 +226,7 @@
  },
  {
   "id": "6a6640d0-ae49-5401-971f-4e995b282110",
-  "scriptName": "Регекс оликовый и золотой · 14 Characters: group by name",
+  "scriptName": "Olive Grove · 14 Characters: group by name",
   "findRegex": "/(?=⟦e:\\w+:([^⟧]+)⟧)(?<!⟦e:\\w+:\\1⟧(?:(?!<char_(?:stats|horny)>)[\\s\\S])*)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_info:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_personality:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:relationship:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_outfit:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_mood:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_thoughts:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_arousal:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_fatigue:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_pain:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_cycle:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_likes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_dislikes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_skills:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_state:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_notes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_penis:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_vagina:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_fetishes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_erogenous_zones:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_taboos:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_insertion:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_orgasm:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_vitality:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)/gi",
   "replaceString": "<details style=\"flex:1 1 100%;min-width:0;box-sizing:border-box;overflow:hidden;border-radius:14px;border:1px solid var(--ib-line);background:color-mix(in srgb,var(--ib-bg) 35%,transparent);\"><summary style=\"display:flex;align-items:center;gap:10px;min-height:44px;box-sizing:border-box;padding:6px 16px;cursor:pointer;list-style:none;\"><span style=\"flex:none;color:var(--ib-tb);line-height:1;\">›</span><span style=\"min-width:0;font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:1.18em;font-weight:700;line-height:1.4;color:var(--ib-tb);\">$1</span></summary><div style=\"display:flex;flex-wrap:wrap;gap:7px;padding:2px 8px 8px;\">⟦L:Appearance⟧$2⟦/L⟧⟦L:Personality⟧$3⟦/L⟧⟦L:Relationship⟧⟦R⟧$4⟦/R⟧⟦/L⟧⟦L:Outfit⟧$5⟦/L⟧⟦L:Mood⟧$6⟦/L⟧⟦L:Thoughts⟧$7⟦/L⟧⟦M:Arousal⟧$8⟦/M⟧⟦M:Fatigue⟧$9⟦/M⟧⟦M:Pain⟧$10⟦/M⟧⟦L:Cycle⟧⟦Y⟧$11⟦/Y⟧⟦/L⟧⟦L:Likes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$12⟦/C⟧⟦/L⟧⟦L:Dislikes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$13⟦/C⟧⟦/L⟧⟦L:Skills⟧⟦V⟧$14⟦/V⟧⟦/L⟧⟦L:Status⟧$15⟦/L⟧⟦L:State⟧$16⟦/L⟧⟦L:Penis⟧$17⟦/L⟧⟦L:Vagina⟧$18⟦/L⟧⟦L:Fetishes⟧$19⟦/L⟧⟦L:Erogenous zones⟧$20⟦/L⟧⟦L:Taboos⟧$21⟦/L⟧⟦M:Insertion⟧$22⟦/M⟧⟦M:Orgasm⟧$23⟦/M⟧⟦L:Vitality⟧$24⟦/L⟧</div></details>",
   "trimStrings": [],
@@ -243,7 +243,7 @@
  },
  {
   "id": "7a70db16-9fdf-5cf1-8925-998a85b39e6f",
-  "scriptName": "Регекс оликовый и золотой · 15 Characters: remove source",
+  "scriptName": "Olive Grove · 15 Characters: remove source",
   "findRegex": "/\\s*(?:⟦e:\\w+:[^⟧]*⟧[^<⟦]*|<\\/?(?:char_(?!stats|around|horny)\\w+|relationship)>)\\s*/gi",
   "replaceString": "",
   "trimStrings": [],
@@ -260,7 +260,7 @@
  },
  {
   "id": "eedb0f6c-6d7c-54fd-a647-fc28805afed7",
-  "scriptName": "Регекс оликовый и золотой · 16 Block: Characters",
+  "scriptName": "Olive Grove · 16 Block: Characters",
   "findRegex": "/[\\s\\u3164]*<char_stats>\\s*([\\s\\S]*?)\\s*<\\/char_stats>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:0⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -277,7 +277,7 @@
  },
  {
   "id": "0d38aebb-a075-59d8-bf1e-8d6f53735d1e",
-  "scriptName": "Регекс оликовый и золотой · 17 Block: User",
+  "scriptName": "Olive Grove · 17 Block: User",
   "findRegex": "/[\\s\\u3164]*<user_stats>(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<basic_info>\\s*([^<]*?)\\s*<\\/basic_info>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<outfit>\\s*([^<]*?)\\s*<\\/outfit>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<inventory>\\s*([^<]*?)\\s*<\\/inventory>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<arousal>\\s*([^<]*?)\\s*<\\/arousal>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<pain>\\s*([^<]*?)\\s*<\\/pain>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<fatigue>\\s*([^<]*?)\\s*<\\/fatigue>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<phys_state>\\s*([^<]*?)\\s*<\\/phys_state>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<cycle>\\s*([^<]*?)\\s*<\\/cycle>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<likes>\\s*([^<]*?)\\s*<\\/likes>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<dislikes>\\s*([^<]*?)\\s*<\\/dislikes>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<skills>\\s*([^<]*?)\\s*<\\/skills>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<user_notes>\\s*([^<]*?)\\s*<\\/user_notes>)?)[\\s\\S]*?<\\/user_stats>[\\s\\u3164]*/gi",
   "replaceString": "\n\n⟦B⟧⟦cov:1⟧⟦L:Appearance⟧$1⟦/L⟧⟦L:Outfit⟧$2⟦/L⟧⟦L:Inventory⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$3⟦/C⟧⟦/L⟧⟦M:Arousal⟧$4⟦/M⟧⟦M:Pain⟧$5⟦/M⟧⟦M:Fatigue⟧$6⟦/M⟧⟦M:Physical state⟧$7⟦/M⟧⟦L:Cycle⟧⟦Y⟧$8⟦/Y⟧⟦/L⟧⟦L:Likes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$9⟦/C⟧⟦/L⟧⟦L:Dislikes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$10⟦/C⟧⟦/L⟧⟦L:Skills⟧⟦V⟧$11⟦/V⟧⟦/L⟧⟦L:State⟧$12⟦/L⟧</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -294,7 +294,7 @@
  },
  {
   "id": "01e0804b-4a9c-5c91-9839-fea424037bb9",
-  "scriptName": "Регекс оликовый и золотой · 18 Block: Scene",
+  "scriptName": "Olive Grove · 18 Block: Scene",
   "findRegex": "/[\\s\\u3164]*<general_stats>(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<time>\\s*([^<]*?)\\s*<\\/time>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<location>\\s*([^<]*?)\\s*<\\/location>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<date>\\s*([^<]*?)\\s*<\\/date>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<weather>\\s*([^<]*?)\\s*<\\/weather>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<mood>\\s*([^<]*?)\\s*<\\/mood>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<char_around>\\s*([^<]*?)\\s*<\\/char_around>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<positions>\\s*([^<]*?)\\s*<\\/positions>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<objects>\\s*([^<]*?)\\s*<\\/objects>)?)[\\s\\S]*?<\\/general_stats>[\\s\\u3164]*/gi",
   "replaceString": "\n\n⟦B⟧⟦cov:2⟧<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);padding:0;\"><div style=\"display:flex;align-items:center;gap:16px;padding:9px 14px;\">⟦time⟧$1⟦/time⟧<div style=\"flex:1;min-width:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;\">⟦r:Location:700⟧$2⟦/r⟧⟦r:Date:400⟧$3⟦/r⟧</div></div>⟦lo|margin:0 14px;border-top:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);padding:9px 0 11px;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;⟧⟦r:Weather:400⟧$4⟦/r⟧⟦r:Mood:400⟧$5⟦/r⟧⟦/lo⟧</div>⟦L:Nearby⟧$6⟦/L⟧⟦L:Positions⟧$7⟦/L⟧⟦L:Objects⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$8⟦/C⟧⟦/L⟧</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -311,7 +311,7 @@
  },
  {
   "id": "cf231a18-f48f-5e3a-be8a-64324a22024f",
-  "scriptName": "Регекс оликовый и золотой · 19 Block: User · Horny",
+  "scriptName": "Olive Grove · 19 Block: User · Horny",
   "findRegex": "/[\\s\\u3164]*<user_horny>\\s*([\\s\\S]*?)\\s*<\\/user_horny>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:3⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -328,7 +328,7 @@
  },
  {
   "id": "cde26f97-80b5-508c-860d-ec5db22992c4",
-  "scriptName": "Регекс оликовый и золотой · 20 Block: Characters · Horny",
+  "scriptName": "Olive Grove · 20 Block: Characters · Horny",
   "findRegex": "/[\\s\\u3164]*<char_horny>\\s*([\\s\\S]*?)\\s*<\\/char_horny>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:4⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -345,7 +345,7 @@
  },
  {
   "id": "d761bc51-21e1-5335-ae32-2c4f30a9d4bb",
-  "scriptName": "Регекс оликовый и золотой · 21 Block: Ext",
+  "scriptName": "Olive Grove · 21 Block: Ext",
   "findRegex": "/[\\s\\u3164]*<ext_stats>\\s*([\\s\\S]*?)\\s*<\\/ext_stats>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:5⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -362,7 +362,7 @@
  },
  {
   "id": "d39f00ba-ab45-5304-accd-0ad66d83b93f",
-  "scriptName": "Регекс оликовый и золотой · 22 Fields: bars",
+  "scriptName": "Olive Grove · 22 Fields: bars",
   "findRegex": "/\\s*<(?=(?:orgasm|insertion|amount_inside|phys_state)>)([a-z]+)_?([a-z]*)>\\s*([^<]*?)[\\s.!?]*<\\/(?:orgasm|insertion|amount_inside|phys_state)>\\s*/gi",
   "replaceString": "⟦M:$1 $2⟧$3⟦/M⟧",
   "trimStrings": [],
@@ -379,7 +379,7 @@
  },
  {
   "id": "588b44aa-fc38-5a33-b575-a29ad760234c",
-  "scriptName": "Регекс оликовый и золотой · 23 Fields: text",
+  "scriptName": "Olive Grove · 23 Fields: text",
   "findRegex": "/\\s*<(?=(?:penis|vagina|fetishes|erogenous_zones|taboos|vitality)>)([a-z]+)_?([a-z]*)>\\s*([^<]*?)\\s*<\\/(?:penis|vagina|fetishes|erogenous_zones|taboos|vitality)>\\s*/gi",
   "replaceString": "⟦L:$1 $2⟧$3⟦/L⟧",
   "trimStrings": [],
@@ -396,7 +396,7 @@
  },
  {
   "id": "845e80c6-d956-5f04-bdc7-3fd2516c1ae9",
-  "scriptName": "Регекс оликовый и золотой · 24 Remove empty fields",
+  "scriptName": "Olive Grove · 24 Remove empty fields",
   "findRegex": "/⟦(\\w+)[^⟧]*⟧(?:\\s|⟦[^⟧]*⟧)*?⟦\\/\\1⟧/g",
   "replaceString": "",
   "trimStrings": [],
@@ -413,7 +413,7 @@
  },
  {
   "id": "e623a19f-4043-5ee1-9e23-cd8a7825c987",
-  "scriptName": "Регекс оликовый и золотой · 25 Scene: time",
+  "scriptName": "Olive Grove · 25 Scene: time",
   "findRegex": "/⟦time⟧(?:(\\d{1,2}[:.]\\d{2})|([^⟦]+))⟦\\/time⟧/g",
   "replaceString": "<div style=\"flex:none;max-width:30%;text-align:center;padding-right:16px;border-right:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\"><div style=\"font-weight:600;color:var(--ib-ta);\">Time</div><div style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:2.3em;line-height:1.15;color:var(--ib-tb);\">$1</div><div style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:1.35em;line-height:1.3;color:var(--ib-tb);\">$2</div></div>",
   "trimStrings": [],
@@ -430,7 +430,7 @@
  },
  {
   "id": "564a2710-5547-5ac9-a51c-dc4a1a338e68",
-  "scriptName": "Регекс оликовый и золотой · 26 Scene: rows",
+  "scriptName": "Olive Grove · 26 Scene: rows",
   "findRegex": "/⟦r:([^:⟧]*):(\\d+)⟧([^⟦]*)⟦\\/r⟧/g",
   "replaceString": "<div style=\"font-weight:600;color:var(--ib-ta);\">$1</div><div style=\"font-weight:$2;\">$3</div>",
   "trimStrings": [],
@@ -447,7 +447,7 @@
  },
  {
   "id": "0f97b80c-1da2-5192-bad0-a8b0b949bc8b",
-  "scriptName": "Регекс оликовый и золотой · 27 Lists: split items",
+  "scriptName": "Olive Grove · 27 Lists: split items",
   "findRegex": "/(?:;\\s+|\\s*\\n\\s*(?:[-•]\\s*)?)(?![^()⟦⟧]*\\))(?=[^⟦⟧]*⟦\\/C⟧)|,\\s+(?![^()⟦⟧]*\\))(?!(?:котор\\S*|когда|чтобы|если|что|где|но|а|как|пока|хотя|who|which|where|when|but|if|because)\\s)(?=[^⟦⟧;\\n]*⟦\\/C⟧)(?<=⟦C[^⟧]*⟧[^⟦⟧;\\n]*)/g",
   "replaceString": "</div> <div style=\"display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);\">",
   "trimStrings": [],
@@ -464,7 +464,7 @@
  },
  {
   "id": "cbe9e523-a4d0-501c-855b-e15f8c1fc48c",
-  "scriptName": "Регекс оликовый и золотой · 28 Lists: notes in brackets",
+  "scriptName": "Olive Grove · 28 Lists: notes in brackets",
   "findRegex": "/\\s*\\((?!--)([^()⟦⟧]*)\\)(?=[^⟦⟧]*⟦\\/C⟧)/g",
   "replaceString": " <span style=\"color:var(--ib-soft);font-size:.92em;\">$1</span>",
   "trimStrings": [],
@@ -481,7 +481,7 @@
  },
  {
   "id": "a2d6bf5b-d67c-5c0d-a16d-15ee92e02c48",
-  "scriptName": "Регекс оликовый и золотой · 29 Skills: notes in brackets",
+  "scriptName": "Olive Grove · 29 Skills: notes in brackets",
   "findRegex": "/\\(([^()⟦⟧]*)\\)(?=[^⟦⟧]*⟦\\/V⟧)/g",
   "replaceString": "<span style=\"color:var(--ib-soft);opacity:.85;\">($1)</span>",
   "trimStrings": [],
@@ -498,7 +498,7 @@
  },
  {
   "id": "0a320741-30ef-5532-a9b4-77b732c33a30",
-  "scriptName": "Регекс оликовый и золотой · 30 Bars: cm and ml",
+  "scriptName": "Olive Grove · 30 Bars: cm and ml",
   "findRegex": "/⟦M:([^⟧]*)⟧\\s*(\\d+(?:\\.\\d+)?)\\s*(cm|см|ml|мл)\\s*(?:\\/|out\\s+of|из)\\s*(\\d+(?:\\.\\d+)?)\\s*(?:cm|см|ml|мл)\\s*(?:\\(([^⟦]*)\\)|([^⟦]*?))\\s*⟦\\/M⟧/gi",
   "replaceString": "<div style=\"flex:1 1 190px;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"display:flex;align-items:center;gap:10px;\"><span style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 / $4 * 100%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b>$2 / $4 $3</b></div><div>$5$6</div></div>",
   "trimStrings": [],
@@ -515,7 +515,7 @@
  },
  {
   "id": "d10514ff-63ac-51ca-bf3b-a649b43c661d",
-  "scriptName": "Регекс оликовый и золотой · 31 Bars",
+  "scriptName": "Olive Grove · 31 Bars",
   "findRegex": "/⟦M:([^⟧]*)⟧\\s*(?:(\\d{1,3})(?!\\d)\\s*%?\\s*(?:\\/\\s*100\\s*%?)?\\s*(?:[-–—:,]\\s*)?)?(?:\\(([^⟦]*)\\)|([^⟦]*?))\\s*⟦\\/M⟧/g",
   "replaceString": "<div style=\"flex:1 1 190px;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"display:flex;align-items:center;gap:10px;\"><span style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 * 1%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b>$2</b></div><div>$3$4</div></div>",
   "trimStrings": [],
@@ -532,7 +532,7 @@
  },
  {
   "id": "94dd4a86-6110-5428-8e59-cc2321d2ebd9",
-  "scriptName": "Регекс оликовый и золотой · 32 Relationship: bars",
+  "scriptName": "Olive Grove · 32 Relationship: bars",
   "findRegex": "/\\s*((?:Trust|Love|Desire|Hostility|Jealousy)[^:\\n⟦⟧]{0,30}?)\\s*:\\s*\\[?\\s*(\\d{1,3})\\s*%?\\s*\\]?[ \\t]*(?:[-–—:][ \\t]*)?\\[?([^\\]\\n(;⟦]*?)\\]?[ \\t]*(?:\\([ \\t]*\\3[ \\t.!…]*\\)|\\(((?:(?!\\)\\s*;?\\s*(?:Trust|Love|Desire|Hostility|Jealousy|Current)[^:\\n⟦⟧\\[\\]()]{0,30}:)[^\\n⟦])*)\\))?[ \\t]*;?(?=\\s*(?:\\n|⟦|(?:Trust|Love|Desire|Hostility|Jealousy|Current)[^:\\n⟦⟧\\[\\]()]{0,30}:))(?=[^⟦⟧]*⟦\\/R⟧)/gi",
   "replaceString": "<div style=\"display:flex;flex-wrap:wrap;gap:0 12px;margin-top:3px;\"><span style=\"flex:0 0 226px;display:flex;align-items:center;gap:9px;height:1.5em;\"><span style=\"flex:none;width:122px;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 * 1%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b style=\"flex:none;width:2.6em;\">$2%</b></span><span style=\"flex:1 1 250px;min-width:0;\"><b>$3.</b> $4</span></div>",
   "trimStrings": [],
@@ -549,7 +549,7 @@
  },
  {
   "id": "fafe1b68-8c86-51d7-a6da-bf8b6c52f30a",
-  "scriptName": "Регекс оликовый и золотой · 33 Relationship: dynamic",
+  "scriptName": "Olive Grove · 33 Relationship: dynamic",
   "findRegex": "/\\s*Current Dynamic\\s*:\\s*\\[?([^\\]⟦]*?)\\]?\\s*(?=⟦\\/R⟧)/gi",
   "replaceString": "<div style=\"margin-top:4px;color:var(--ib-soft);\">$1</div>",
   "trimStrings": [],
@@ -566,7 +566,7 @@
  },
  {
   "id": "51ba40c8-00bb-5f80-a129-f9f38dba0653",
-  "scriptName": "Регекс оликовый и золотой · 34 Cycle: ring",
+  "scriptName": "Olive Grove · 34 Cycle: ring",
   "findRegex": "/⟦L:Cycle⟧⟦Y⟧\\s*(?:Day|Week)\\s*:\\s*((\\d{1,3})(?:\\s*\\+\\s*\\d)?)\\s*\\/\\s*([1-9]\\d*)\\s*[,;]?\\s*([^;(⟦]*?)\\s*(?:\\(([^;⟦]*)\\))?\\s*(?:;\\s*Pregnancy\\s*:\\s*(?:беременна\\s+\\2\\s+недел\\S*\\s+и\\s+\\d\\s+д\\S+\\s*(?=[^;⟦\\s]))?([^⟦]*?)\\s*)?(?:;\\s*Risk\\s*:\\s*([^⟦]*?)\\s*)?⟦\\/Y⟧⟦\\/L⟧/gi",
   "replaceString": "<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);display:flex;align-items:center;gap:14px;\"><div style=\"flex:none;width:62px;height:62px;border-radius:50%;padding:4px;box-sizing:border-box;background:conic-gradient(var(--ib-a) calc($2 / $3 * 100%),color-mix(in srgb,var(--ib-ink) 18%,transparent) 0);\"><div style=\"display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;border-radius:50%;background:var(--ib-bg);line-height:1.1;\"><b style=\"font-size:1.15em;\">$1</b><span style=\"font-size:.84em;color:var(--ib-soft);\">/ $3</span></div></div><div style=\"min-width:0;flex:1;\"><div style=\"font-weight:600;color:var(--ib-ta);padding-bottom:4px;margin-bottom:5px;border-bottom:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\">Cycle</div><b>$4</b> &ensp;$5<br>⟦k:Pregnancy⟧$6⟦/k⟧ &ensp; ⟦k:Risk⟧$7⟦/k⟧</div></div>",
   "trimStrings": [],
@@ -583,7 +583,7 @@
  },
  {
   "id": "b1d22533-6b52-540d-9e69-03cd6249aada",
-  "scriptName": "Регекс оликовый и золотой · 35 Cycle: pregnancy and risk",
+  "scriptName": "Olive Grove · 35 Cycle: pregnancy and risk",
   "findRegex": "/⟦k:([^⟧]*)⟧([^⟦]+)⟦\\/k⟧/g",
   "replaceString": "<span style=\"color:var(--ib-soft);\">$1:</span> $2",
   "trimStrings": [],
@@ -600,9 +600,9 @@
  },
  {
   "id": "820bfd61-78d4-550d-a0a3-6091c04c1256",
-  "scriptName": "Регекс оликовый и золотой · 35 Char stats",
+  "scriptName": "Olive Grove · 35 Char stats",
   "findRegex": "/⟦cov:0⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #1F261F 0%, #2A3328 52%, #1F261F 100%); border: 1px solid rgba(184, 132, 74, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(184,132,74,0.16), 0 0 26px rgba(184,132,74,0.08), inset 0 0 18px rgba(232,223,211,0.04);\"> <summary style=\" background-color: #141814; background-image: radial-gradient(circle at 82% 20%, rgba(184,132,74,0.14) 0%, rgba(184,132,74,0) 38%), linear-gradient(90deg, #141814 0%, #1F261F 43%, #2A3328 70%, #141814 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8DFD3; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,223,211,0.10); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(184, 132, 74, 0.30); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(184,132,74,0.055), inset 105px 0 95px rgba(184,132,74,0.04); \"> <span> <span style=\"color: #C9A56A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(201,165,106,0.20));\">✧</span> Character stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8DFD3;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(20, 24, 18, 0.34), rgba(20, 24, 18, 0.34)); color: #E8DFD3; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#1B2014,#30351C 55%,#454823); border: 1px solid rgba(184, 132, 74, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(184,132,74,0.16), 0 0 26px rgba(184,132,74,0.08), inset 0 0 18px rgba(232,223,211,0.04);\"> <summary style=\" background-color: #141814; background-image: radial-gradient(circle at 82% 20%, rgba(184,132,74,0.14) 0%, rgba(184,132,74,0) 38%), linear-gradient(100deg,#1B2014,#454823 48%,#66632C 83%,#454823); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8DFD3; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,223,211,0.10); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(184, 132, 74, 0.30); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(184,132,74,0.055), inset 105px 0 95px rgba(184,132,74,0.04); \"> <span> <span style=\"color: #C9A56A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(201,165,106,0.20));\">✧</span> Character stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8DFD3;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #E8DFD3; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -617,9 +617,9 @@
  },
  {
   "id": "da25ff8b-23d5-5ab6-ae03-b2b8ab0a89c4",
-  "scriptName": "Регекс оликовый и золотой · 35 User stats",
+  "scriptName": "Olive Grove · 35 User stats",
   "findRegex": "/⟦cov:1⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #1F261F 0%, #2A3328 52%, #1F261F 100%); border: 1px solid rgba(184, 132, 74, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(184,132,74,0.16), 0 0 26px rgba(184,132,74,0.08), inset 0 0 18px rgba(232,223,211,0.04);\"> <summary style=\" background-color: #141814; background-image: radial-gradient(circle at 82% 20%, rgba(184,132,74,0.14) 0%, rgba(184,132,74,0) 38%), linear-gradient(90deg, #141814 0%, #1F261F 43%, #2A3328 70%, #141814 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8DFD3; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,223,211,0.10); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(184, 132, 74, 0.30); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(184,132,74,0.055), inset 105px 0 95px rgba(184,132,74,0.04); \"> <span> <span style=\"color: #C9A56A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(201,165,106,0.20));\">✧</span> {{user}}'s Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8DFD3;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(20, 24, 18, 0.34), rgba(20, 24, 18, 0.34)); color: #E8DFD3; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#1B2014,#30351C 55%,#454823); border: 1px solid rgba(184, 132, 74, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(184,132,74,0.16), 0 0 26px rgba(184,132,74,0.08), inset 0 0 18px rgba(232,223,211,0.04);\"> <summary style=\" background-color: #141814; background-image: radial-gradient(circle at 82% 20%, rgba(184,132,74,0.14) 0%, rgba(184,132,74,0) 38%), linear-gradient(100deg,#1B2014,#454823 48%,#66632C 83%,#454823); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8DFD3; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,223,211,0.10); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(184, 132, 74, 0.30); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(184,132,74,0.055), inset 105px 0 95px rgba(184,132,74,0.04); \"> <span> <span style=\"color: #C9A56A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(201,165,106,0.20));\">✧</span> {{user}}'s Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8DFD3;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #E8DFD3; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -634,9 +634,9 @@
  },
  {
   "id": "ed8eba71-4521-566c-b81a-deab49fabf81",
-  "scriptName": "Регекс оликовый и золотой · 35 General stats",
+  "scriptName": "Olive Grove · 35 General stats",
   "findRegex": "/⟦cov:2⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #1F261F 0%, #2A3328 52%, #1F261F 100%); border: 1px solid rgba(184, 132, 74, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(184,132,74,0.16), 0 0 26px rgba(184,132,74,0.08), inset 0 0 18px rgba(232,223,211,0.04);\"> <summary style=\" background-color: #141814; background-image: radial-gradient(circle at 82% 20%, rgba(184,132,74,0.14) 0%, rgba(184,132,74,0) 38%), linear-gradient(90deg, #141814 0%, #1F261F 43%, #2A3328 70%, #141814 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8DFD3; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,223,211,0.10); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(184, 132, 74, 0.30); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(184,132,74,0.055), inset 105px 0 95px rgba(184,132,74,0.04); \"> <span> <span style=\"color: #C9A56A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(201,165,106,0.20));\">✧</span> General Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8DFD3;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(20, 24, 18, 0.34), rgba(20, 24, 18, 0.34)); color: #E8DFD3; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#1B2014,#30351C 55%,#454823); border: 1px solid rgba(184, 132, 74, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(184,132,74,0.16), 0 0 26px rgba(184,132,74,0.08), inset 0 0 18px rgba(232,223,211,0.04);\"> <summary style=\" background-color: #141814; background-image: radial-gradient(circle at 82% 20%, rgba(184,132,74,0.14) 0%, rgba(184,132,74,0) 38%), linear-gradient(100deg,#1B2014,#454823 48%,#66632C 83%,#454823); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8DFD3; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,223,211,0.10); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(184, 132, 74, 0.30); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(184,132,74,0.055), inset 105px 0 95px rgba(184,132,74,0.04); \"> <span> <span style=\"color: #C9A56A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(201,165,106,0.20));\">✧</span> General Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8DFD3;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #E8DFD3; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -651,9 +651,9 @@
  },
  {
   "id": "720e8c40-e4cf-5358-8ef2-3e5c350ce8cf",
-  "scriptName": "Регекс оликовый и золотой · 35 User horny",
+  "scriptName": "Olive Grove · 35 User horny",
   "findRegex": "/⟦cov:3⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #1F261F 0%, #2A3328 52%, #1F261F 100%); border: 1px solid rgba(184, 132, 74, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(184,132,74,0.16), 0 0 26px rgba(184,132,74,0.08), inset 0 0 18px rgba(232,223,211,0.04);\"> <summary style=\" background-color: #141814; background-image: radial-gradient(circle at 82% 20%, rgba(184,132,74,0.14) 0%, rgba(184,132,74,0) 38%), linear-gradient(90deg, #141814 0%, #1F261F 43%, #2A3328 70%, #141814 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8DFD3; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,223,211,0.10); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(184, 132, 74, 0.30); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(184,132,74,0.055), inset 105px 0 95px rgba(184,132,74,0.04); \"> <span> <span style=\"color: #C9A56A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(201,165,106,0.20));\">❤️</span> {{user}}'s Horny Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8DFD3;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(20, 24, 18, 0.34), rgba(20, 24, 18, 0.34)); color: #E8DFD3; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#1B2014,#30351C 55%,#454823); border: 1px solid rgba(184, 132, 74, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(184,132,74,0.16), 0 0 26px rgba(184,132,74,0.08), inset 0 0 18px rgba(232,223,211,0.04);\"> <summary style=\" background-color: #141814; background-image: radial-gradient(circle at 82% 20%, rgba(184,132,74,0.14) 0%, rgba(184,132,74,0) 38%), linear-gradient(100deg,#1B2014,#454823 48%,#66632C 83%,#454823); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8DFD3; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,223,211,0.10); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(184, 132, 74, 0.30); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(184,132,74,0.055), inset 105px 0 95px rgba(184,132,74,0.04); \"> <span> <span style=\"color: #C9A56A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(201,165,106,0.20));\">❤️</span> {{user}}'s Horny Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8DFD3;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #E8DFD3; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -668,9 +668,9 @@
  },
  {
   "id": "d7999699-9ff6-5297-92af-9c30a20c6e1c",
-  "scriptName": "Регекс оликовый и золотой · 35 Chat horny",
+  "scriptName": "Olive Grove · 35 Chat horny",
   "findRegex": "/⟦cov:4⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #1F261F 0%, #2A3328 52%, #1F261F 100%); border: 1px solid rgba(184, 132, 74, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(184,132,74,0.16), 0 0 26px rgba(184,132,74,0.08), inset 0 0 18px rgba(232,223,211,0.04);\"> <summary style=\" background-color: #141814; background-image: radial-gradient(circle at 82% 20%, rgba(184,132,74,0.14) 0%, rgba(184,132,74,0) 38%), linear-gradient(90deg, #141814 0%, #1F261F 43%, #2A3328 70%, #141814 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8DFD3; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,223,211,0.10); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(184, 132, 74, 0.30); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(184,132,74,0.055), inset 105px 0 95px rgba(184,132,74,0.04); \"> <span> <span style=\"color: #D4B06A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(212,176,106,0.18));\">❤️</span> Character horny stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8DFD3;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(20, 24, 18, 0.34), rgba(20, 24, 18, 0.34)); color: #E8DFD3; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#1B2014,#30351C 55%,#454823); border: 1px solid rgba(184, 132, 74, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(184,132,74,0.16), 0 0 26px rgba(184,132,74,0.08), inset 0 0 18px rgba(232,223,211,0.04);\"> <summary style=\" background-color: #141814; background-image: radial-gradient(circle at 82% 20%, rgba(184,132,74,0.14) 0%, rgba(184,132,74,0) 38%), linear-gradient(100deg,#1B2014,#454823 48%,#66632C 83%,#454823); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8DFD3; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,223,211,0.10); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(184, 132, 74, 0.30); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(184,132,74,0.055), inset 105px 0 95px rgba(184,132,74,0.04); \"> <span> <span style=\"color: #D4B06A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(212,176,106,0.18));\">❤️</span> Character horny stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8DFD3;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #E8DFD3; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -685,9 +685,9 @@
  },
  {
   "id": "9d0049ab-6e05-58f4-b4ee-e55e5b190465",
-  "scriptName": "Регекс оликовый и золотой · 35 Ext",
+  "scriptName": "Olive Grove · 35 Ext",
   "findRegex": "/⟦cov:5⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #1F261F 0%, #2A3328 52%, #1F261F 100%); border: 1px solid rgba(184, 132, 74, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(184,132,74,0.16), 0 0 26px rgba(184,132,74,0.08), inset 0 0 18px rgba(232,223,211,0.04);\"> <summary style=\" background-color: #141814; background-image: radial-gradient(circle at 82% 20%, rgba(184,132,74,0.14) 0%, rgba(184,132,74,0) 38%), linear-gradient(90deg, #141814 0%, #1F261F 43%, #2A3328 70%, #141814 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8DFD3; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,223,211,0.10); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(184, 132, 74, 0.30); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(184,132,74,0.055), inset 105px 0 95px rgba(184,132,74,0.04); \"> <span> <span style=\"color: #C9A56A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(201,165,106,0.20));\">✦</span> EXT Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8DFD3;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(20, 24, 18, 0.34), rgba(20, 24, 18, 0.34)); color: #E8DFD3; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#1B2014,#30351C 55%,#454823); border: 1px solid rgba(184, 132, 74, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(184,132,74,0.16), 0 0 26px rgba(184,132,74,0.08), inset 0 0 18px rgba(232,223,211,0.04);\"> <summary style=\" background-color: #141814; background-image: radial-gradient(circle at 82% 20%, rgba(184,132,74,0.14) 0%, rgba(184,132,74,0) 38%), linear-gradient(100deg,#1B2014,#454823 48%,#66632C 83%,#454823); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8DFD3; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,223,211,0.10); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(184, 132, 74, 0.30); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(184,132,74,0.055), inset 105px 0 95px rgba(184,132,74,0.04); \"> <span> <span style=\"color: #C9A56A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(201,165,106,0.20));\">✦</span> EXT Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8DFD3;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #E8DFD3; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -702,7 +702,7 @@
  },
  {
   "id": "49055b13-6fdc-50aa-a78b-d3f03df29b33",
-  "scriptName": "Регекс оликовый и золотой · 37 Style: section",
+  "scriptName": "Olive Grove · 37 Style: section",
   "findRegex": "/⟦L:([^⟧]*)⟧/g",
   "replaceString": "<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);padding-bottom:4px;margin-bottom:5px;border-bottom:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\">$1</div>",
   "trimStrings": [],
@@ -719,7 +719,7 @@
  },
  {
   "id": "e0af6e40-4860-5336-981c-6286043817b3",
-  "scriptName": "Регекс оликовый и золотой · 38 Style: list items and scene footer",
+  "scriptName": "Olive Grove · 38 Style: list items and scene footer",
   "findRegex": "/⟦(?:C|lo)\\|([^⟧]*)⟧/g",
   "replaceString": "<div style=\"$1\">",
   "trimStrings": [],
@@ -736,7 +736,7 @@
  },
  {
   "id": "b9c38681-eebd-5cc7-a7e2-7b6a4e704bdc",
-  "scriptName": "Регекс оликовый и золотой · 39 Style: close tags",
+  "scriptName": "Olive Grove · 39 Style: close tags",
   "findRegex": "/⟦\\/(?:L|C|lo)⟧/g",
   "replaceString": "</div>",
   "trimStrings": [],
@@ -753,7 +753,7 @@
  },
  {
   "id": "97f0903d-9433-5072-864d-55a76778b558",
-  "scriptName": "Регекс оликовый и золотой · 40 Line breaks",
+  "scriptName": "Olive Grove · 40 Line breaks",
   "findRegex": "/\\s*\\n\\s*(?=(?:(?!⟦B⟧)[\\s\\S])*?⟦\\/B⟧)/g",
   "replaceString": "<br>",
   "trimStrings": [],
@@ -770,7 +770,7 @@
  },
  {
   "id": "b14bbaea-db50-57a2-a36e-2399538eecb0",
-  "scriptName": "Регекс оликовый и золотой · 41 Remove markers",
+  "scriptName": "Olive Grove · 41 Remove markers",
   "findRegex": "/⟦[^⟧]*⟧/g",
   "replaceString": "",
   "trimStrings": [],
@@ -787,9 +787,9 @@
  },
  {
   "id": "2ebfdcab-ceeb-58b4-b7cf-3136f3f6c8d7",
-  "scriptName": "Регекс оликовый и золотой · 42 PALETTE",
+  "scriptName": "Olive Grove · 42 PALETTE",
   "findRegex": "/IB_PALETTE/g",
-  "replaceString": "--ib-a:#B8844A;--ib-b:#DDD3C3;--ib-ink:#F1E8DB;--ib-bg:#1F261F;--ib-bg2:#1F261F",
+  "replaceString": "--ib-a:#D7AC58;--ib-b:#F6DE9C;--ib-ink:#FFF6DD;--ib-bg:#1B2014;--ib-bg2:#454823",
   "trimStrings": [],
   "placement": [
    2

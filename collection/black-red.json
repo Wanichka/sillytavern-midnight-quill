@@ -1,7 +1,7 @@
 [
  {
   "id": "22f5fad8-e7bb-57a6-977a-7a3e81555e2f",
-  "scriptName": "Регекс чёрно-красный · 01 Service: drop old infoblocks from prompt (depth 31+)",
+  "scriptName": "Blood Moon · 01 Service: drop old infoblocks from prompt (depth 31+)",
   "findRegex": "<infoblock>[\\s\\S]*?<\\/infoblock>",
   "replaceString": "",
   "trimStrings": [],
@@ -19,7 +19,7 @@
  },
  {
   "id": "ebd1cf71-10e1-50a9-91c1-fb3398f67a80",
-  "scriptName": "Регекс чёрно-красный · 02 Service: drop images from prompt",
+  "scriptName": "Blood Moon · 02 Service: drop images from prompt",
   "findRegex": "<img[^>]*>",
   "replaceString": " ",
   "trimStrings": [],
@@ -37,7 +37,7 @@
  },
  {
   "id": "5a25bb43-7858-5bbf-98a1-e2a2d2119f3a",
-  "scriptName": "Регекс чёрно-красный · 03 Service: invisible spaces",
+  "scriptName": "Blood Moon · 03 Service: invisible spaces",
   "findRegex": "/\\ㅤ/g",
   "replaceString": " ",
   "trimStrings": [],
@@ -56,7 +56,7 @@
  },
  {
   "id": "493542de-ada1-5824-b999-574552698ecf",
-  "scriptName": "Регекс чёрно-красный · 04 Placeholder while the block is streaming",
+  "scriptName": "Blood Moon · 04 Placeholder while the block is streaming",
   "findRegex": "/[\\s\\u3164]*(?:<(general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>(?![\\s\\S]*<\\/\\1>)[\\s\\S]*|<(?:general|user|char|ext)[a-z_]*)$/",
   "replaceString": "\n\n<div style=\"opacity:.7;\">writing infoblock…</div>",
   "trimStrings": [],
@@ -73,7 +73,7 @@
  },
  {
   "id": "e0304a3b-dd6f-53d3-9354-1c1794ccfedd",
-  "scriptName": "Регекс чёрно-красный · 05 Order: user first",
+  "scriptName": "Blood Moon · 05 Order: user first",
   "findRegex": "/(<(?:general|char)_stats>[\\s\\S]*?)(<user_stats>[\\s\\S]*?<\\/user_stats>)/",
   "replaceString": "$2\n\n$1",
   "trimStrings": [],
@@ -90,7 +90,7 @@
  },
  {
   "id": "31b0ba5c-47f9-5dd0-a676-8a969bfe20c2",
-  "scriptName": "Регекс чёрно-красный · 06 Order: scene before characters",
+  "scriptName": "Blood Moon · 06 Order: scene before characters",
   "findRegex": "/(<char_stats>[\\s\\S]*?<\\/char_stats>)\\s*(<general_stats>[\\s\\S]*?<\\/general_stats>)/",
   "replaceString": "$2\n\n$1",
   "trimStrings": [],
@@ -107,7 +107,7 @@
  },
  {
   "id": "3f9eb971-7dd8-5ef5-99e0-cc2862bf2b7e",
-  "scriptName": "Регекс чёрно-красный · 07 Cleanup: inline markup",
+  "scriptName": "Blood Moon · 07 Cleanup: inline markup",
   "findRegex": "/(?:<\\/?(?:i|b|u|s|em|strong|font|span|small|q|br|p)(?:\\s[^<>]*)?\\/?>|\\*+)(?=(?:(?!<(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)[\\s\\S])*<\\/(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)/gi",
   "replaceString": "",
   "trimStrings": [],
@@ -124,7 +124,7 @@
  },
  {
   "id": "b5ec2991-ec1a-5f1a-affe-ec60ecacca93",
-  "scriptName": "Регекс чёрно-красный · 08 Cleanup: stray < sign",
+  "scriptName": "Blood Moon · 08 Cleanup: stray < sign",
   "findRegex": "/<(?![\\/a-z])(?=(?:(?!<(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)[\\s\\S])*<\\/(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)/gi",
   "replaceString": "‹",
   "trimStrings": [],
@@ -141,7 +141,7 @@
  },
  {
   "id": "632513c9-c7b8-5b23-afd9-61e56ae51735",
-  "scriptName": "Регекс чёрно-красный · 09 Cleanup: possessive names",
+  "scriptName": "Blood Moon · 09 Cleanup: possessive names",
   "findRegex": "/([^\\s:;<>=][^:;<>\\n=]{0,59}?)['’]s?\\s+(?:appearance|personality|outfit|mood|thoughts|arousal|fatigue|pain|cycle|likes|dislikes|skills|state|notes|penis|vagina|fetishes|erogenous zones|taboos|insertion|orgasm|vitality)\\s*:(?=[^<]*<\\/char_)/gi",
   "replaceString": "$1:",
   "trimStrings": [],
@@ -158,7 +158,7 @@
  },
  {
   "id": "1f66bc42-b7fb-5f11-b7fa-6c80dfa424b1",
-  "scriptName": "Регекс чёрно-красный · 10 Cleanup: field prefixes",
+  "scriptName": "Blood Moon · 10 Cleanup: field prefixes",
   "findRegex": "/(<(?:basic_info|penis|vagina|fetishes|erogenous_zones|taboos|vitality|orgasm|insertion|amount_inside|phys_state|outfit|inventory|likes|dislikes|skills|user_notes|mood|positions|objects|char_(?!stats)\\w+|relationship)>)\\s*(?:[^:=<\\n]{0,50}['’]s?\\s+(?:penis|vagina|fetishes|erogenous zones|taboos|vitality|insertion|orgasm|personality|cycle)\\s*:|(?:[^:=<\\n]{0,50}['’]s?\\s+)?(?:appearance|current wardrobe selection|outfit|inventory|likes|dislikes|skills|state|notes|mood of the scene|mood|characters around|positions|objects|relationship with [^=:<\\n]{1,50}|thoughts|arousal|fatigue|pain|info)\\s*[:=–—-]|[^=:;<\\n]{1,60}=)\\s*/gi",
   "replaceString": "$1",
   "trimStrings": [],
@@ -175,7 +175,7 @@
  },
  {
   "id": "b1dc02f4-a093-5cf3-aa50-87f9a2ac85c1",
-  "scriptName": "Регекс чёрно-красный · 11 Characters: first entry",
+  "scriptName": "Blood Moon · 11 Characters: first entry",
   "findRegex": "/<((?:char_(?!stats|around|horny)\\w+|relationship))>\\s*(?!trust|love|desire|hostility|jealousy|current dynamic)([^\\s:;<\\n⟦⟧][^:;<\\n⟦⟧]{0,59}?)\\s*:\\s*/gi",
   "replaceString": "<$1>⟦e:$1:$2⟧",
   "trimStrings": [],
@@ -192,7 +192,7 @@
  },
  {
   "id": "11dcf7e8-645d-5d6f-bdb3-00cb474baf0d",
-  "scriptName": "Регекс чёрно-красный · 12 Characters: entry without a name",
+  "scriptName": "Blood Moon · 12 Characters: entry without a name",
   "findRegex": "/<((?:char_(?!stats|around|horny)\\w+|relationship))>\\s*(?=[^\\s<⟦])/gi",
   "replaceString": "<$1>⟦e:$1:Other⟧",
   "trimStrings": [],
@@ -209,7 +209,7 @@
  },
  {
   "id": "12ad2601-9259-57e1-a24e-2e59ac88d8b1",
-  "scriptName": "Регекс чёрно-красный · 13 Characters: other entries",
+  "scriptName": "Blood Moon · 13 Characters: other entries",
   "findRegex": "/\\s*[;\\n]\\s*(?:[-•]\\s*)?([^\\s:;<\\n=⟦⟧][^:;<\\n=⟦⟧]{0,59}?)\\s*:\\s*(?=[^<]*<\\/((?:char_(?!stats|around|horny)\\w+|relationship))>)(?:(?=[^<]*<\\/(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?(?:⟦e:\\w+:\\1⟧|[;\\n]\\s*(?:[-•]\\s*)?\\1\\s*:))|(?<=(?:⟦e:\\w+:\\1⟧|[;\\n]\\s*(?:[-•]\\s*)?\\1\\s*:|<char_around>[^<]*\\1)[\\s\\S]*<\\/[\\s\\S]*))/gi",
   "replaceString": "⟦e:$2:$1⟧",
   "trimStrings": [],
@@ -226,7 +226,7 @@
  },
  {
   "id": "e5d4c327-bd19-5cd5-9f75-eda474b93453",
-  "scriptName": "Регекс чёрно-красный · 14 Characters: group by name",
+  "scriptName": "Blood Moon · 14 Characters: group by name",
   "findRegex": "/(?=⟦e:\\w+:([^⟧]+)⟧)(?<!⟦e:\\w+:\\1⟧(?:(?!<char_(?:stats|horny)>)[\\s\\S])*)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_info:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_personality:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:relationship:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_outfit:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_mood:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_thoughts:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_arousal:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_fatigue:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_pain:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_cycle:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_likes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_dislikes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_skills:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_state:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_notes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_penis:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_vagina:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_fetishes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_erogenous_zones:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_taboos:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_insertion:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_orgasm:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_vitality:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)/gi",
   "replaceString": "<details style=\"flex:1 1 100%;min-width:0;box-sizing:border-box;overflow:hidden;border-radius:14px;border:1px solid var(--ib-line);background:color-mix(in srgb,var(--ib-bg) 35%,transparent);\"><summary style=\"display:flex;align-items:center;gap:10px;min-height:44px;box-sizing:border-box;padding:6px 16px;cursor:pointer;list-style:none;\"><span style=\"flex:none;color:var(--ib-tb);line-height:1;\">›</span><span style=\"min-width:0;font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:1.18em;font-weight:700;line-height:1.4;color:var(--ib-tb);\">$1</span></summary><div style=\"display:flex;flex-wrap:wrap;gap:7px;padding:2px 8px 8px;\">⟦L:Appearance⟧$2⟦/L⟧⟦L:Personality⟧$3⟦/L⟧⟦L:Relationship⟧⟦R⟧$4⟦/R⟧⟦/L⟧⟦L:Outfit⟧$5⟦/L⟧⟦L:Mood⟧$6⟦/L⟧⟦L:Thoughts⟧$7⟦/L⟧⟦M:Arousal⟧$8⟦/M⟧⟦M:Fatigue⟧$9⟦/M⟧⟦M:Pain⟧$10⟦/M⟧⟦L:Cycle⟧⟦Y⟧$11⟦/Y⟧⟦/L⟧⟦L:Likes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$12⟦/C⟧⟦/L⟧⟦L:Dislikes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$13⟦/C⟧⟦/L⟧⟦L:Skills⟧⟦V⟧$14⟦/V⟧⟦/L⟧⟦L:Status⟧$15⟦/L⟧⟦L:State⟧$16⟦/L⟧⟦L:Penis⟧$17⟦/L⟧⟦L:Vagina⟧$18⟦/L⟧⟦L:Fetishes⟧$19⟦/L⟧⟦L:Erogenous zones⟧$20⟦/L⟧⟦L:Taboos⟧$21⟦/L⟧⟦M:Insertion⟧$22⟦/M⟧⟦M:Orgasm⟧$23⟦/M⟧⟦L:Vitality⟧$24⟦/L⟧</div></details>",
   "trimStrings": [],
@@ -243,7 +243,7 @@
  },
  {
   "id": "e82a6ec6-5fb8-52e6-b44a-7e7b843e2df3",
-  "scriptName": "Регекс чёрно-красный · 15 Characters: remove source",
+  "scriptName": "Blood Moon · 15 Characters: remove source",
   "findRegex": "/\\s*(?:⟦e:\\w+:[^⟧]*⟧[^<⟦]*|<\\/?(?:char_(?!stats|around|horny)\\w+|relationship)>)\\s*/gi",
   "replaceString": "",
   "trimStrings": [],
@@ -260,7 +260,7 @@
  },
  {
   "id": "00ec78a6-2702-5cf9-aeb7-e46e8928ecee",
-  "scriptName": "Регекс чёрно-красный · 16 Block: Characters",
+  "scriptName": "Blood Moon · 16 Block: Characters",
   "findRegex": "/[\\s\\u3164]*<char_stats>\\s*([\\s\\S]*?)\\s*<\\/char_stats>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:0⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -277,7 +277,7 @@
  },
  {
   "id": "9d198d23-3b69-52dd-9981-9d42f30a0aee",
-  "scriptName": "Регекс чёрно-красный · 17 Block: User",
+  "scriptName": "Blood Moon · 17 Block: User",
   "findRegex": "/[\\s\\u3164]*<user_stats>(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<basic_info>\\s*([^<]*?)\\s*<\\/basic_info>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<outfit>\\s*([^<]*?)\\s*<\\/outfit>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<inventory>\\s*([^<]*?)\\s*<\\/inventory>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<arousal>\\s*([^<]*?)\\s*<\\/arousal>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<pain>\\s*([^<]*?)\\s*<\\/pain>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<fatigue>\\s*([^<]*?)\\s*<\\/fatigue>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<phys_state>\\s*([^<]*?)\\s*<\\/phys_state>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<cycle>\\s*([^<]*?)\\s*<\\/cycle>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<likes>\\s*([^<]*?)\\s*<\\/likes>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<dislikes>\\s*([^<]*?)\\s*<\\/dislikes>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<skills>\\s*([^<]*?)\\s*<\\/skills>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<user_notes>\\s*([^<]*?)\\s*<\\/user_notes>)?)[\\s\\S]*?<\\/user_stats>[\\s\\u3164]*/gi",
   "replaceString": "\n\n⟦B⟧⟦cov:1⟧⟦L:Appearance⟧$1⟦/L⟧⟦L:Outfit⟧$2⟦/L⟧⟦L:Inventory⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$3⟦/C⟧⟦/L⟧⟦M:Arousal⟧$4⟦/M⟧⟦M:Pain⟧$5⟦/M⟧⟦M:Fatigue⟧$6⟦/M⟧⟦M:Physical state⟧$7⟦/M⟧⟦L:Cycle⟧⟦Y⟧$8⟦/Y⟧⟦/L⟧⟦L:Likes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$9⟦/C⟧⟦/L⟧⟦L:Dislikes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$10⟦/C⟧⟦/L⟧⟦L:Skills⟧⟦V⟧$11⟦/V⟧⟦/L⟧⟦L:State⟧$12⟦/L⟧</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -294,7 +294,7 @@
  },
  {
   "id": "9ff89bdb-a9a5-56b4-8b7d-7fdb0fab58fb",
-  "scriptName": "Регекс чёрно-красный · 18 Block: Scene",
+  "scriptName": "Blood Moon · 18 Block: Scene",
   "findRegex": "/[\\s\\u3164]*<general_stats>(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<time>\\s*([^<]*?)\\s*<\\/time>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<location>\\s*([^<]*?)\\s*<\\/location>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<date>\\s*([^<]*?)\\s*<\\/date>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<weather>\\s*([^<]*?)\\s*<\\/weather>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<mood>\\s*([^<]*?)\\s*<\\/mood>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<char_around>\\s*([^<]*?)\\s*<\\/char_around>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<positions>\\s*([^<]*?)\\s*<\\/positions>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<objects>\\s*([^<]*?)\\s*<\\/objects>)?)[\\s\\S]*?<\\/general_stats>[\\s\\u3164]*/gi",
   "replaceString": "\n\n⟦B⟧⟦cov:2⟧<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);padding:0;\"><div style=\"display:flex;align-items:center;gap:16px;padding:9px 14px;\">⟦time⟧$1⟦/time⟧<div style=\"flex:1;min-width:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;\">⟦r:Location:700⟧$2⟦/r⟧⟦r:Date:400⟧$3⟦/r⟧</div></div>⟦lo|margin:0 14px;border-top:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);padding:9px 0 11px;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;⟧⟦r:Weather:400⟧$4⟦/r⟧⟦r:Mood:400⟧$5⟦/r⟧⟦/lo⟧</div>⟦L:Nearby⟧$6⟦/L⟧⟦L:Positions⟧$7⟦/L⟧⟦L:Objects⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$8⟦/C⟧⟦/L⟧</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -311,7 +311,7 @@
  },
  {
   "id": "2d48c42b-cf61-5f70-bb23-194dc20da328",
-  "scriptName": "Регекс чёрно-красный · 19 Block: User · Horny",
+  "scriptName": "Blood Moon · 19 Block: User · Horny",
   "findRegex": "/[\\s\\u3164]*<user_horny>\\s*([\\s\\S]*?)\\s*<\\/user_horny>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:3⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -328,7 +328,7 @@
  },
  {
   "id": "3ba84b9b-9ff9-54e0-ab7b-250143178b57",
-  "scriptName": "Регекс чёрно-красный · 20 Block: Characters · Horny",
+  "scriptName": "Blood Moon · 20 Block: Characters · Horny",
   "findRegex": "/[\\s\\u3164]*<char_horny>\\s*([\\s\\S]*?)\\s*<\\/char_horny>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:4⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -345,7 +345,7 @@
  },
  {
   "id": "dfc8f2cd-382d-5220-ac01-90148005e511",
-  "scriptName": "Регекс чёрно-красный · 21 Block: Ext",
+  "scriptName": "Blood Moon · 21 Block: Ext",
   "findRegex": "/[\\s\\u3164]*<ext_stats>\\s*([\\s\\S]*?)\\s*<\\/ext_stats>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:5⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -362,7 +362,7 @@
  },
  {
   "id": "dc19f92a-1c66-5b3b-8855-b7861f9779cf",
-  "scriptName": "Регекс чёрно-красный · 22 Fields: bars",
+  "scriptName": "Blood Moon · 22 Fields: bars",
   "findRegex": "/\\s*<(?=(?:orgasm|insertion|amount_inside|phys_state)>)([a-z]+)_?([a-z]*)>\\s*([^<]*?)[\\s.!?]*<\\/(?:orgasm|insertion|amount_inside|phys_state)>\\s*/gi",
   "replaceString": "⟦M:$1 $2⟧$3⟦/M⟧",
   "trimStrings": [],
@@ -379,7 +379,7 @@
  },
  {
   "id": "964d6b68-8eb0-5487-88ae-53e270c8372c",
-  "scriptName": "Регекс чёрно-красный · 23 Fields: text",
+  "scriptName": "Blood Moon · 23 Fields: text",
   "findRegex": "/\\s*<(?=(?:penis|vagina|fetishes|erogenous_zones|taboos|vitality)>)([a-z]+)_?([a-z]*)>\\s*([^<]*?)\\s*<\\/(?:penis|vagina|fetishes|erogenous_zones|taboos|vitality)>\\s*/gi",
   "replaceString": "⟦L:$1 $2⟧$3⟦/L⟧",
   "trimStrings": [],
@@ -396,7 +396,7 @@
  },
  {
   "id": "f3018861-1842-50aa-8d08-df28bd5e409f",
-  "scriptName": "Регекс чёрно-красный · 24 Remove empty fields",
+  "scriptName": "Blood Moon · 24 Remove empty fields",
   "findRegex": "/⟦(\\w+)[^⟧]*⟧(?:\\s|⟦[^⟧]*⟧)*?⟦\\/\\1⟧/g",
   "replaceString": "",
   "trimStrings": [],
@@ -413,7 +413,7 @@
  },
  {
   "id": "1533919c-94bc-5b8e-9c2a-1b8ae6f9569f",
-  "scriptName": "Регекс чёрно-красный · 25 Scene: time",
+  "scriptName": "Blood Moon · 25 Scene: time",
   "findRegex": "/⟦time⟧(?:(\\d{1,2}[:.]\\d{2})|([^⟦]+))⟦\\/time⟧/g",
   "replaceString": "<div style=\"flex:none;max-width:30%;text-align:center;padding-right:16px;border-right:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\"><div style=\"font-weight:600;color:var(--ib-ta);\">Time</div><div style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:2.3em;line-height:1.15;color:var(--ib-tb);\">$1</div><div style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:1.35em;line-height:1.3;color:var(--ib-tb);\">$2</div></div>",
   "trimStrings": [],
@@ -430,7 +430,7 @@
  },
  {
   "id": "644d7b43-16a8-52ca-acea-f93b77305035",
-  "scriptName": "Регекс чёрно-красный · 26 Scene: rows",
+  "scriptName": "Blood Moon · 26 Scene: rows",
   "findRegex": "/⟦r:([^:⟧]*):(\\d+)⟧([^⟦]*)⟦\\/r⟧/g",
   "replaceString": "<div style=\"font-weight:600;color:var(--ib-ta);\">$1</div><div style=\"font-weight:$2;\">$3</div>",
   "trimStrings": [],
@@ -447,7 +447,7 @@
  },
  {
   "id": "7f35b106-a096-55ee-9866-34b99e475919",
-  "scriptName": "Регекс чёрно-красный · 27 Lists: split items",
+  "scriptName": "Blood Moon · 27 Lists: split items",
   "findRegex": "/(?:;\\s+|\\s*\\n\\s*(?:[-•]\\s*)?)(?![^()⟦⟧]*\\))(?=[^⟦⟧]*⟦\\/C⟧)|,\\s+(?![^()⟦⟧]*\\))(?!(?:котор\\S*|когда|чтобы|если|что|где|но|а|как|пока|хотя|who|which|where|when|but|if|because)\\s)(?=[^⟦⟧;\\n]*⟦\\/C⟧)(?<=⟦C[^⟧]*⟧[^⟦⟧;\\n]*)/g",
   "replaceString": "</div> <div style=\"display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);\">",
   "trimStrings": [],
@@ -464,7 +464,7 @@
  },
  {
   "id": "47ea0a18-6418-58c5-8f3b-9198e631558b",
-  "scriptName": "Регекс чёрно-красный · 28 Lists: notes in brackets",
+  "scriptName": "Blood Moon · 28 Lists: notes in brackets",
   "findRegex": "/\\s*\\((?!--)([^()⟦⟧]*)\\)(?=[^⟦⟧]*⟦\\/C⟧)/g",
   "replaceString": " <span style=\"color:var(--ib-soft);font-size:.92em;\">$1</span>",
   "trimStrings": [],
@@ -481,7 +481,7 @@
  },
  {
   "id": "54e433c5-f4f4-5c8c-a3c9-0423951b4d98",
-  "scriptName": "Регекс чёрно-красный · 29 Skills: notes in brackets",
+  "scriptName": "Blood Moon · 29 Skills: notes in brackets",
   "findRegex": "/\\(([^()⟦⟧]*)\\)(?=[^⟦⟧]*⟦\\/V⟧)/g",
   "replaceString": "<span style=\"color:var(--ib-soft);opacity:.85;\">($1)</span>",
   "trimStrings": [],
@@ -498,7 +498,7 @@
  },
  {
   "id": "71c0c350-f9c7-5802-9c26-1e95f1849ef6",
-  "scriptName": "Регекс чёрно-красный · 30 Bars: cm and ml",
+  "scriptName": "Blood Moon · 30 Bars: cm and ml",
   "findRegex": "/⟦M:([^⟧]*)⟧\\s*(\\d+(?:\\.\\d+)?)\\s*(cm|см|ml|мл)\\s*(?:\\/|out\\s+of|из)\\s*(\\d+(?:\\.\\d+)?)\\s*(?:cm|см|ml|мл)\\s*(?:\\(([^⟦]*)\\)|([^⟦]*?))\\s*⟦\\/M⟧/gi",
   "replaceString": "<div style=\"flex:1 1 190px;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"display:flex;align-items:center;gap:10px;\"><span style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 / $4 * 100%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b>$2 / $4 $3</b></div><div>$5$6</div></div>",
   "trimStrings": [],
@@ -515,7 +515,7 @@
  },
  {
   "id": "0e87b7c9-6b45-5c9e-8474-f65e8c2dcf72",
-  "scriptName": "Регекс чёрно-красный · 31 Bars",
+  "scriptName": "Blood Moon · 31 Bars",
   "findRegex": "/⟦M:([^⟧]*)⟧\\s*(?:(\\d{1,3})(?!\\d)\\s*%?\\s*(?:\\/\\s*100\\s*%?)?\\s*(?:[-–—:,]\\s*)?)?(?:\\(([^⟦]*)\\)|([^⟦]*?))\\s*⟦\\/M⟧/g",
   "replaceString": "<div style=\"flex:1 1 190px;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"display:flex;align-items:center;gap:10px;\"><span style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 * 1%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b>$2</b></div><div>$3$4</div></div>",
   "trimStrings": [],
@@ -532,7 +532,7 @@
  },
  {
   "id": "3b0e5dd8-c277-5595-9b25-bb47e2822645",
-  "scriptName": "Регекс чёрно-красный · 32 Relationship: bars",
+  "scriptName": "Blood Moon · 32 Relationship: bars",
   "findRegex": "/\\s*((?:Trust|Love|Desire|Hostility|Jealousy)[^:\\n⟦⟧]{0,30}?)\\s*:\\s*\\[?\\s*(\\d{1,3})\\s*%?\\s*\\]?[ \\t]*(?:[-–—:][ \\t]*)?\\[?([^\\]\\n(;⟦]*?)\\]?[ \\t]*(?:\\([ \\t]*\\3[ \\t.!…]*\\)|\\(((?:(?!\\)\\s*;?\\s*(?:Trust|Love|Desire|Hostility|Jealousy|Current)[^:\\n⟦⟧\\[\\]()]{0,30}:)[^\\n⟦])*)\\))?[ \\t]*;?(?=\\s*(?:\\n|⟦|(?:Trust|Love|Desire|Hostility|Jealousy|Current)[^:\\n⟦⟧\\[\\]()]{0,30}:))(?=[^⟦⟧]*⟦\\/R⟧)/gi",
   "replaceString": "<div style=\"display:flex;flex-wrap:wrap;gap:0 12px;margin-top:3px;\"><span style=\"flex:0 0 226px;display:flex;align-items:center;gap:9px;height:1.5em;\"><span style=\"flex:none;width:122px;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 * 1%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b style=\"flex:none;width:2.6em;\">$2%</b></span><span style=\"flex:1 1 250px;min-width:0;\"><b>$3.</b> $4</span></div>",
   "trimStrings": [],
@@ -549,7 +549,7 @@
  },
  {
   "id": "adedc86a-848f-5d3f-83ab-b865acb0b034",
-  "scriptName": "Регекс чёрно-красный · 33 Relationship: dynamic",
+  "scriptName": "Blood Moon · 33 Relationship: dynamic",
   "findRegex": "/\\s*Current Dynamic\\s*:\\s*\\[?([^\\]⟦]*?)\\]?\\s*(?=⟦\\/R⟧)/gi",
   "replaceString": "<div style=\"margin-top:4px;color:var(--ib-soft);\">$1</div>",
   "trimStrings": [],
@@ -566,7 +566,7 @@
  },
  {
   "id": "e2a5e8a1-4fe5-5f25-b8e8-1b7c0465db39",
-  "scriptName": "Регекс чёрно-красный · 34 Cycle: ring",
+  "scriptName": "Blood Moon · 34 Cycle: ring",
   "findRegex": "/⟦L:Cycle⟧⟦Y⟧\\s*(?:Day|Week)\\s*:\\s*((\\d{1,3})(?:\\s*\\+\\s*\\d)?)\\s*\\/\\s*([1-9]\\d*)\\s*[,;]?\\s*([^;(⟦]*?)\\s*(?:\\(([^;⟦]*)\\))?\\s*(?:;\\s*Pregnancy\\s*:\\s*(?:беременна\\s+\\2\\s+недел\\S*\\s+и\\s+\\d\\s+д\\S+\\s*(?=[^;⟦\\s]))?([^⟦]*?)\\s*)?(?:;\\s*Risk\\s*:\\s*([^⟦]*?)\\s*)?⟦\\/Y⟧⟦\\/L⟧/gi",
   "replaceString": "<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);display:flex;align-items:center;gap:14px;\"><div style=\"flex:none;width:62px;height:62px;border-radius:50%;padding:4px;box-sizing:border-box;background:conic-gradient(var(--ib-a) calc($2 / $3 * 100%),color-mix(in srgb,var(--ib-ink) 18%,transparent) 0);\"><div style=\"display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;border-radius:50%;background:var(--ib-bg);line-height:1.1;\"><b style=\"font-size:1.15em;\">$1</b><span style=\"font-size:.84em;color:var(--ib-soft);\">/ $3</span></div></div><div style=\"min-width:0;flex:1;\"><div style=\"font-weight:600;color:var(--ib-ta);padding-bottom:4px;margin-bottom:5px;border-bottom:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\">Cycle</div><b>$4</b> &ensp;$5<br>⟦k:Pregnancy⟧$6⟦/k⟧ &ensp; ⟦k:Risk⟧$7⟦/k⟧</div></div>",
   "trimStrings": [],
@@ -583,7 +583,7 @@
  },
  {
   "id": "e1856757-a430-528c-937e-cf98cb7b0fd3",
-  "scriptName": "Регекс чёрно-красный · 35 Cycle: pregnancy and risk",
+  "scriptName": "Blood Moon · 35 Cycle: pregnancy and risk",
   "findRegex": "/⟦k:([^⟧]*)⟧([^⟦]+)⟦\\/k⟧/g",
   "replaceString": "<span style=\"color:var(--ib-soft);\">$1:</span> $2",
   "trimStrings": [],
@@ -600,9 +600,9 @@
  },
  {
   "id": "876acd42-d63e-566a-ae54-94972e014805",
-  "scriptName": "Регекс чёрно-красный · 35 Char stats",
+  "scriptName": "Blood Moon · 35 Char stats",
   "findRegex": "/⟦cov:0⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #0A0A0B 0%, #141416 52%, #0A0A0B 100%); border: 1px solid rgba(179, 32, 32, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(179,32,32,0.18), 0 0 26px rgba(179,32,32,0.10), inset 0 0 18px rgba(242,238,238,0.04);\"> <summary style=\" background-color: #101113; background-image: radial-gradient(circle at 82% 20%, rgba(179,32,32,0.14) 0%, rgba(179,32,32,0) 38%), linear-gradient(90deg, #101113 0%, #0A0A0B 43%, #141416 70%, #101113 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #FFFFFF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(242,238,238,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(179, 32, 32, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(179,32,32,0.055), inset 105px 0 95px rgba(179,32,32,0.04); \"> <span> <span style=\"color: #D13A3A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(209,58,58,0.30));\">✧</span> Character stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #FFFFFF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.30)); color: #FFFFFF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#100D12,#260F18 55%,#520F21); border: 1px solid rgba(179, 32, 32, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(179,32,32,0.18), 0 0 26px rgba(179,32,32,0.10), inset 0 0 18px rgba(242,238,238,0.04);\"> <summary style=\" background-color: #101113; background-image: radial-gradient(circle at 82% 20%, rgba(179,32,32,0.14) 0%, rgba(179,32,32,0) 38%), linear-gradient(100deg,#100D12,#520F21 48%,#A21C34 83%,#520F21); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #FFFFFF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(242,238,238,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(179, 32, 32, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(179,32,32,0.055), inset 105px 0 95px rgba(179,32,32,0.04); \"> <span> <span style=\"color: #D13A3A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(209,58,58,0.30));\">✧</span> Character stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #FFFFFF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #FFFFFF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -617,9 +617,9 @@
  },
  {
   "id": "9ebfe018-b12c-5dfe-9293-f826369ad78d",
-  "scriptName": "Регекс чёрно-красный · 35 User stats",
+  "scriptName": "Blood Moon · 35 User stats",
   "findRegex": "/⟦cov:1⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #0A0A0B 0%, #141416 52%, #0A0A0B 100%); border: 1px solid rgba(179, 32, 32, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(179,32,32,0.18), 0 0 26px rgba(179,32,32,0.10), inset 0 0 18px rgba(242,238,238,0.04);\"> <summary style=\" background-color: #101113; background-image: radial-gradient(circle at 82% 20%, rgba(179,32,32,0.14) 0%, rgba(179,32,32,0) 38%), linear-gradient(90deg, #101113 0%, #0A0A0B 43%, #141416 70%, #101113 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #FFFFFF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(242,238,238,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(179, 32, 32, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(179,32,32,0.055), inset 105px 0 95px rgba(179,32,32,0.04); \"> <span> <span style=\"color: #D13A3A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(209,58,58,0.30));\">✧</span> {{user}}'s Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #FFFFFF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.30)); color: #FFFFFF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#100D12,#260F18 55%,#520F21); border: 1px solid rgba(179, 32, 32, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(179,32,32,0.18), 0 0 26px rgba(179,32,32,0.10), inset 0 0 18px rgba(242,238,238,0.04);\"> <summary style=\" background-color: #101113; background-image: radial-gradient(circle at 82% 20%, rgba(179,32,32,0.14) 0%, rgba(179,32,32,0) 38%), linear-gradient(100deg,#100D12,#520F21 48%,#A21C34 83%,#520F21); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #FFFFFF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(242,238,238,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(179, 32, 32, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(179,32,32,0.055), inset 105px 0 95px rgba(179,32,32,0.04); \"> <span> <span style=\"color: #D13A3A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(209,58,58,0.30));\">✧</span> {{user}}'s Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #FFFFFF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #FFFFFF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -634,9 +634,9 @@
  },
  {
   "id": "acb81ca7-a75e-5df8-8231-48504446860b",
-  "scriptName": "Регекс чёрно-красный · 35 General stats",
+  "scriptName": "Blood Moon · 35 General stats",
   "findRegex": "/⟦cov:2⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #0A0A0B 0%, #141416 52%, #0A0A0B 100%); border: 1px solid rgba(179, 32, 32, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(179,32,32,0.18), 0 0 26px rgba(179,32,32,0.10), inset 0 0 18px rgba(242,238,238,0.04);\"> <summary style=\" background-color: #101113; background-image: radial-gradient(circle at 82% 20%, rgba(179,32,32,0.14) 0%, rgba(179,32,32,0) 38%), linear-gradient(90deg, #101113 0%, #0A0A0B 43%, #141416 70%, #101113 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #FFFFFF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(242,238,238,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(179, 32, 32, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(179,32,32,0.055), inset 105px 0 95px rgba(179,32,32,0.04); \"> <span> <span style=\"color: #D13A3A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(209,58,58,0.30));\">✧</span> General Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #FFFFFF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.30)); color: #FFFFFF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#100D12,#260F18 55%,#520F21); border: 1px solid rgba(179, 32, 32, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(179,32,32,0.18), 0 0 26px rgba(179,32,32,0.10), inset 0 0 18px rgba(242,238,238,0.04);\"> <summary style=\" background-color: #101113; background-image: radial-gradient(circle at 82% 20%, rgba(179,32,32,0.14) 0%, rgba(179,32,32,0) 38%), linear-gradient(100deg,#100D12,#520F21 48%,#A21C34 83%,#520F21); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #FFFFFF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(242,238,238,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(179, 32, 32, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(179,32,32,0.055), inset 105px 0 95px rgba(179,32,32,0.04); \"> <span> <span style=\"color: #D13A3A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(209,58,58,0.30));\">✧</span> General Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #FFFFFF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #FFFFFF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -651,9 +651,9 @@
  },
  {
   "id": "1d0ca710-1cc5-5eaf-915a-b658ea1de3ea",
-  "scriptName": "Регекс чёрно-красный · 35 User horny",
+  "scriptName": "Blood Moon · 35 User horny",
   "findRegex": "/⟦cov:3⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #0A0A0B 0%, #141416 52%, #0A0A0B 100%); border: 1px solid rgba(179, 32, 32, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(179,32,32,0.18), 0 0 26px rgba(179,32,32,0.10), inset 0 0 18px rgba(242,238,238,0.04);\"> <summary style=\" background-color: #101113; background-image: radial-gradient(circle at 82% 20%, rgba(179,32,32,0.14) 0%, rgba(179,32,32,0) 38%), linear-gradient(90deg, #101113 0%, #0A0A0B 43%, #141416 70%, #101113 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #FFFFFF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(242,238,238,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(179, 32, 32, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(179,32,32,0.055), inset 105px 0 95px rgba(179,32,32,0.04); \"> <span> <span style=\"color: #D13A3A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(209,58,58,0.30));\">❤️</span> {{user}}'s Horny Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #FFFFFF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.30)); color: #FFFFFF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#100D12,#260F18 55%,#520F21); border: 1px solid rgba(179, 32, 32, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(179,32,32,0.18), 0 0 26px rgba(179,32,32,0.10), inset 0 0 18px rgba(242,238,238,0.04);\"> <summary style=\" background-color: #101113; background-image: radial-gradient(circle at 82% 20%, rgba(179,32,32,0.14) 0%, rgba(179,32,32,0) 38%), linear-gradient(100deg,#100D12,#520F21 48%,#A21C34 83%,#520F21); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #FFFFFF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(242,238,238,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(179, 32, 32, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(179,32,32,0.055), inset 105px 0 95px rgba(179,32,32,0.04); \"> <span> <span style=\"color: #D13A3A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(209,58,58,0.30));\">❤️</span> {{user}}'s Horny Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #FFFFFF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #FFFFFF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -668,9 +668,9 @@
  },
  {
   "id": "8f858c10-4106-5f04-a899-9e6f706c5cc7",
-  "scriptName": "Регекс чёрно-красный · 35 Chat horny",
+  "scriptName": "Blood Moon · 35 Chat horny",
   "findRegex": "/⟦cov:4⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #0A0A0B 0%, #141416 52%, #0A0A0B 100%); border: 1px solid rgba(179, 32, 32, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(179,32,32,0.18), 0 0 26px rgba(179,32,32,0.10), inset 0 0 18px rgba(242,238,238,0.04);\"> <summary style=\" background-color: #101113; background-image: radial-gradient(circle at 82% 20%, rgba(179,32,32,0.14) 0%, rgba(179,32,32,0) 38%), linear-gradient(90deg, #101113 0%, #0A0A0B 43%, #141416 70%, #101113 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #FFFFFF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(242,238,238,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(179, 32, 32, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(179,32,32,0.055), inset 105px 0 95px rgba(179,32,32,0.04); \"> <span> <span style=\"color: #E05A5A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(224,90,90,0.28));\">❤️</span> Character horny stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #FFFFFF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.30)); color: #FFFFFF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#100D12,#260F18 55%,#520F21); border: 1px solid rgba(179, 32, 32, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(179,32,32,0.18), 0 0 26px rgba(179,32,32,0.10), inset 0 0 18px rgba(242,238,238,0.04);\"> <summary style=\" background-color: #101113; background-image: radial-gradient(circle at 82% 20%, rgba(179,32,32,0.14) 0%, rgba(179,32,32,0) 38%), linear-gradient(100deg,#100D12,#520F21 48%,#A21C34 83%,#520F21); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #FFFFFF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(242,238,238,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(179, 32, 32, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(179,32,32,0.055), inset 105px 0 95px rgba(179,32,32,0.04); \"> <span> <span style=\"color: #E05A5A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(224,90,90,0.28));\">❤️</span> Character horny stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #FFFFFF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #FFFFFF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -685,9 +685,9 @@
  },
  {
   "id": "5daae5ec-5552-5123-bb04-30c4a6bdf5e8",
-  "scriptName": "Регекс чёрно-красный · 35 Ext",
+  "scriptName": "Blood Moon · 35 Ext",
   "findRegex": "/⟦cov:5⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #0A0A0B 0%, #141416 52%, #0A0A0B 100%); border: 1px solid rgba(179, 32, 32, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(179,32,32,0.18), 0 0 26px rgba(179,32,32,0.10), inset 0 0 18px rgba(242,238,238,0.04);\"> <summary style=\" background-color: #101113; background-image: radial-gradient(circle at 82% 20%, rgba(179,32,32,0.14) 0%, rgba(179,32,32,0) 38%), linear-gradient(90deg, #101113 0%, #0A0A0B 43%, #141416 70%, #101113 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #FFFFFF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(242,238,238,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(179, 32, 32, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(179,32,32,0.055), inset 105px 0 95px rgba(179,32,32,0.04); \"> <span> <span style=\"color: #D13A3A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(209,58,58,0.30));\">✦</span> EXT Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #FFFFFF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.30)); color: #FFFFFF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#100D12,#260F18 55%,#520F21); border: 1px solid rgba(179, 32, 32, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(179,32,32,0.18), 0 0 26px rgba(179,32,32,0.10), inset 0 0 18px rgba(242,238,238,0.04);\"> <summary style=\" background-color: #101113; background-image: radial-gradient(circle at 82% 20%, rgba(179,32,32,0.14) 0%, rgba(179,32,32,0) 38%), linear-gradient(100deg,#100D12,#520F21 48%,#A21C34 83%,#520F21); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #FFFFFF; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(242,238,238,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(179, 32, 32, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(179,32,32,0.055), inset 105px 0 95px rgba(179,32,32,0.04); \"> <span> <span style=\"color: #D13A3A; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(209,58,58,0.30));\">✦</span> EXT Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #FFFFFF;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #FFFFFF; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -702,7 +702,7 @@
  },
  {
   "id": "9b76d189-0f53-5f98-8bad-5a27fb3f4f74",
-  "scriptName": "Регекс чёрно-красный · 37 Style: section",
+  "scriptName": "Blood Moon · 37 Style: section",
   "findRegex": "/⟦L:([^⟧]*)⟧/g",
   "replaceString": "<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);padding-bottom:4px;margin-bottom:5px;border-bottom:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\">$1</div>",
   "trimStrings": [],
@@ -719,7 +719,7 @@
  },
  {
   "id": "945c3e17-2a3a-5be3-af4b-d31d709dfa6d",
-  "scriptName": "Регекс чёрно-красный · 38 Style: list items and scene footer",
+  "scriptName": "Blood Moon · 38 Style: list items and scene footer",
   "findRegex": "/⟦(?:C|lo)\\|([^⟧]*)⟧/g",
   "replaceString": "<div style=\"$1\">",
   "trimStrings": [],
@@ -736,7 +736,7 @@
  },
  {
   "id": "3c64cfce-9453-5edf-9c9b-033f54310b41",
-  "scriptName": "Регекс чёрно-красный · 39 Style: close tags",
+  "scriptName": "Blood Moon · 39 Style: close tags",
   "findRegex": "/⟦\\/(?:L|C|lo)⟧/g",
   "replaceString": "</div>",
   "trimStrings": [],
@@ -753,7 +753,7 @@
  },
  {
   "id": "7d99f383-63af-5881-a2b9-d5b1d08a87f8",
-  "scriptName": "Регекс чёрно-красный · 40 Line breaks",
+  "scriptName": "Blood Moon · 40 Line breaks",
   "findRegex": "/\\s*\\n\\s*(?=(?:(?!⟦B⟧)[\\s\\S])*?⟦\\/B⟧)/g",
   "replaceString": "<br>",
   "trimStrings": [],
@@ -770,7 +770,7 @@
  },
  {
   "id": "961f0e37-6846-5327-b1f8-c21519e723f3",
-  "scriptName": "Регекс чёрно-красный · 41 Remove markers",
+  "scriptName": "Blood Moon · 41 Remove markers",
   "findRegex": "/⟦[^⟧]*⟧/g",
   "replaceString": "",
   "trimStrings": [],
@@ -787,9 +787,9 @@
  },
  {
   "id": "fa0e6160-56a8-5276-a8c1-fb10f98f6d1f",
-  "scriptName": "Регекс чёрно-красный · 42 PALETTE",
+  "scriptName": "Blood Moon · 42 PALETTE",
   "findRegex": "/IB_PALETTE/g",
-  "replaceString": "--ib-a:#FFFFFF;--ib-b:#DDD6D6;--ib-ink:#FFFFFF;--ib-bg:#0A0A0B;--ib-bg2:#0A0A0B",
+  "replaceString": "--ib-a:#FF8187;--ib-b:#C82943;--ib-ink:#FFF1EE;--ib-bg:#100D12;--ib-bg2:#520F21",
   "trimStrings": [],
   "placement": [
    2

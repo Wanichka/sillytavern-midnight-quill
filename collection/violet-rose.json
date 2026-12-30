@@ -1,7 +1,7 @@
 [
  {
   "id": "00065427-8cb7-5276-a9de-880c5254832d",
-  "scriptName": "Регекс фиолетово-розовый · 01 Service: drop old infoblocks from prompt (depth 31+)",
+  "scriptName": "Wild Orchid · 01 Service: drop old infoblocks from prompt (depth 31+)",
   "findRegex": "<infoblock>[\\s\\S]*?<\\/infoblock>",
   "replaceString": "",
   "trimStrings": [],
@@ -19,7 +19,7 @@
  },
  {
   "id": "8557bf19-fc33-51da-8252-85fb31abbea9",
-  "scriptName": "Регекс фиолетово-розовый · 02 Service: drop images from prompt",
+  "scriptName": "Wild Orchid · 02 Service: drop images from prompt",
   "findRegex": "<img[^>]*>",
   "replaceString": " ",
   "trimStrings": [],
@@ -37,7 +37,7 @@
  },
  {
   "id": "f3a655cb-b1ff-5f7f-a5be-3d476fca4b72",
-  "scriptName": "Регекс фиолетово-розовый · 03 Service: invisible spaces",
+  "scriptName": "Wild Orchid · 03 Service: invisible spaces",
   "findRegex": "/\\ㅤ/g",
   "replaceString": " ",
   "trimStrings": [],
@@ -56,7 +56,7 @@
  },
  {
   "id": "4df2e9ea-f0d5-5f04-970a-8f80b9013dd2",
-  "scriptName": "Регекс фиолетово-розовый · 04 Placeholder while the block is streaming",
+  "scriptName": "Wild Orchid · 04 Placeholder while the block is streaming",
   "findRegex": "/[\\s\\u3164]*(?:<(general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>(?![\\s\\S]*<\\/\\1>)[\\s\\S]*|<(?:general|user|char|ext)[a-z_]*)$/",
   "replaceString": "\n\n<div style=\"opacity:.7;\">writing infoblock…</div>",
   "trimStrings": [],
@@ -73,7 +73,7 @@
  },
  {
   "id": "dd6a70d4-fd9c-57a5-ab57-fec1cf145b5e",
-  "scriptName": "Регекс фиолетово-розовый · 05 Order: user first",
+  "scriptName": "Wild Orchid · 05 Order: user first",
   "findRegex": "/(<(?:general|char)_stats>[\\s\\S]*?)(<user_stats>[\\s\\S]*?<\\/user_stats>)/",
   "replaceString": "$2\n\n$1",
   "trimStrings": [],
@@ -90,7 +90,7 @@
  },
  {
   "id": "81f2b8a0-4cf7-58af-bccb-33880961de05",
-  "scriptName": "Регекс фиолетово-розовый · 06 Order: scene before characters",
+  "scriptName": "Wild Orchid · 06 Order: scene before characters",
   "findRegex": "/(<char_stats>[\\s\\S]*?<\\/char_stats>)\\s*(<general_stats>[\\s\\S]*?<\\/general_stats>)/",
   "replaceString": "$2\n\n$1",
   "trimStrings": [],
@@ -107,7 +107,7 @@
  },
  {
   "id": "5fe5759b-4baa-5d52-8c30-67f368eff6e0",
-  "scriptName": "Регекс фиолетово-розовый · 07 Cleanup: inline markup",
+  "scriptName": "Wild Orchid · 07 Cleanup: inline markup",
   "findRegex": "/(?:<\\/?(?:i|b|u|s|em|strong|font|span|small|q|br|p)(?:\\s[^<>]*)?\\/?>|\\*+)(?=(?:(?!<(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)[\\s\\S])*<\\/(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)/gi",
   "replaceString": "",
   "trimStrings": [],
@@ -124,7 +124,7 @@
  },
  {
   "id": "62749b61-587a-5009-8bfd-146fd368b0f0",
-  "scriptName": "Регекс фиолетово-розовый · 08 Cleanup: stray < sign",
+  "scriptName": "Wild Orchid · 08 Cleanup: stray < sign",
   "findRegex": "/<(?![\\/a-z])(?=(?:(?!<(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)[\\s\\S])*<\\/(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)/gi",
   "replaceString": "‹",
   "trimStrings": [],
@@ -141,7 +141,7 @@
  },
  {
   "id": "03ca7480-dce5-57cc-8f5d-8d22099f6b39",
-  "scriptName": "Регекс фиолетово-розовый · 09 Cleanup: possessive names",
+  "scriptName": "Wild Orchid · 09 Cleanup: possessive names",
   "findRegex": "/([^\\s:;<>=][^:;<>\\n=]{0,59}?)['’]s?\\s+(?:appearance|personality|outfit|mood|thoughts|arousal|fatigue|pain|cycle|likes|dislikes|skills|state|notes|penis|vagina|fetishes|erogenous zones|taboos|insertion|orgasm|vitality)\\s*:(?=[^<]*<\\/char_)/gi",
   "replaceString": "$1:",
   "trimStrings": [],
@@ -158,7 +158,7 @@
  },
  {
   "id": "bfbf4dc5-1f66-5b59-ba0d-dfda331460ee",
-  "scriptName": "Регекс фиолетово-розовый · 10 Cleanup: field prefixes",
+  "scriptName": "Wild Orchid · 10 Cleanup: field prefixes",
   "findRegex": "/(<(?:basic_info|penis|vagina|fetishes|erogenous_zones|taboos|vitality|orgasm|insertion|amount_inside|phys_state|outfit|inventory|likes|dislikes|skills|user_notes|mood|positions|objects|char_(?!stats)\\w+|relationship)>)\\s*(?:[^:=<\\n]{0,50}['’]s?\\s+(?:penis|vagina|fetishes|erogenous zones|taboos|vitality|insertion|orgasm|personality|cycle)\\s*:|(?:[^:=<\\n]{0,50}['’]s?\\s+)?(?:appearance|current wardrobe selection|outfit|inventory|likes|dislikes|skills|state|notes|mood of the scene|mood|characters around|positions|objects|relationship with [^=:<\\n]{1,50}|thoughts|arousal|fatigue|pain|info)\\s*[:=–—-]|[^=:;<\\n]{1,60}=)\\s*/gi",
   "replaceString": "$1",
   "trimStrings": [],
@@ -175,7 +175,7 @@
  },
  {
   "id": "b33b9e4c-5b38-5f28-9d3a-417a6c719dd7",
-  "scriptName": "Регекс фиолетово-розовый · 11 Characters: first entry",
+  "scriptName": "Wild Orchid · 11 Characters: first entry",
   "findRegex": "/<((?:char_(?!stats|around|horny)\\w+|relationship))>\\s*(?!trust|love|desire|hostility|jealousy|current dynamic)([^\\s:;<\\n⟦⟧][^:;<\\n⟦⟧]{0,59}?)\\s*:\\s*/gi",
   "replaceString": "<$1>⟦e:$1:$2⟧",
   "trimStrings": [],
@@ -192,7 +192,7 @@
  },
  {
   "id": "45b0c9a2-8336-5cf7-994a-ed80f147edf3",
-  "scriptName": "Регекс фиолетово-розовый · 12 Characters: entry without a name",
+  "scriptName": "Wild Orchid · 12 Characters: entry without a name",
   "findRegex": "/<((?:char_(?!stats|around|horny)\\w+|relationship))>\\s*(?=[^\\s<⟦])/gi",
   "replaceString": "<$1>⟦e:$1:Other⟧",
   "trimStrings": [],
@@ -209,7 +209,7 @@
  },
  {
   "id": "db4b88e1-c7b4-596e-85d2-e07f494bd549",
-  "scriptName": "Регекс фиолетово-розовый · 13 Characters: other entries",
+  "scriptName": "Wild Orchid · 13 Characters: other entries",
   "findRegex": "/\\s*[;\\n]\\s*(?:[-•]\\s*)?([^\\s:;<\\n=⟦⟧][^:;<\\n=⟦⟧]{0,59}?)\\s*:\\s*(?=[^<]*<\\/((?:char_(?!stats|around|horny)\\w+|relationship))>)(?:(?=[^<]*<\\/(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?(?:⟦e:\\w+:\\1⟧|[;\\n]\\s*(?:[-•]\\s*)?\\1\\s*:))|(?<=(?:⟦e:\\w+:\\1⟧|[;\\n]\\s*(?:[-•]\\s*)?\\1\\s*:|<char_around>[^<]*\\1)[\\s\\S]*<\\/[\\s\\S]*))/gi",
   "replaceString": "⟦e:$2:$1⟧",
   "trimStrings": [],
@@ -226,7 +226,7 @@
  },
  {
   "id": "53de450f-64e3-562c-ad77-e0d97bc5ed02",
-  "scriptName": "Регекс фиолетово-розовый · 14 Characters: group by name",
+  "scriptName": "Wild Orchid · 14 Characters: group by name",
   "findRegex": "/(?=⟦e:\\w+:([^⟧]+)⟧)(?<!⟦e:\\w+:\\1⟧(?:(?!<char_(?:stats|horny)>)[\\s\\S])*)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_info:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_personality:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:relationship:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_outfit:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_mood:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_thoughts:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_arousal:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_fatigue:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_pain:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_cycle:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_likes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_dislikes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_skills:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_state:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_notes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_penis:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_vagina:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_fetishes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_erogenous_zones:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_taboos:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_insertion:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_orgasm:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_vitality:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)/gi",
   "replaceString": "<details style=\"flex:1 1 100%;min-width:0;box-sizing:border-box;overflow:hidden;border-radius:14px;border:1px solid var(--ib-line);background:color-mix(in srgb,var(--ib-bg) 35%,transparent);\"><summary style=\"display:flex;align-items:center;gap:10px;min-height:44px;box-sizing:border-box;padding:6px 16px;cursor:pointer;list-style:none;\"><span style=\"flex:none;color:var(--ib-tb);line-height:1;\">›</span><span style=\"min-width:0;font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:1.18em;font-weight:700;line-height:1.4;color:var(--ib-tb);\">$1</span></summary><div style=\"display:flex;flex-wrap:wrap;gap:7px;padding:2px 8px 8px;\">⟦L:Appearance⟧$2⟦/L⟧⟦L:Personality⟧$3⟦/L⟧⟦L:Relationship⟧⟦R⟧$4⟦/R⟧⟦/L⟧⟦L:Outfit⟧$5⟦/L⟧⟦L:Mood⟧$6⟦/L⟧⟦L:Thoughts⟧$7⟦/L⟧⟦M:Arousal⟧$8⟦/M⟧⟦M:Fatigue⟧$9⟦/M⟧⟦M:Pain⟧$10⟦/M⟧⟦L:Cycle⟧⟦Y⟧$11⟦/Y⟧⟦/L⟧⟦L:Likes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$12⟦/C⟧⟦/L⟧⟦L:Dislikes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$13⟦/C⟧⟦/L⟧⟦L:Skills⟧⟦V⟧$14⟦/V⟧⟦/L⟧⟦L:Status⟧$15⟦/L⟧⟦L:State⟧$16⟦/L⟧⟦L:Penis⟧$17⟦/L⟧⟦L:Vagina⟧$18⟦/L⟧⟦L:Fetishes⟧$19⟦/L⟧⟦L:Erogenous zones⟧$20⟦/L⟧⟦L:Taboos⟧$21⟦/L⟧⟦M:Insertion⟧$22⟦/M⟧⟦M:Orgasm⟧$23⟦/M⟧⟦L:Vitality⟧$24⟦/L⟧</div></details>",
   "trimStrings": [],
@@ -243,7 +243,7 @@
  },
  {
   "id": "c90c3475-0103-5756-8f88-83c1de18ed00",
-  "scriptName": "Регекс фиолетово-розовый · 15 Characters: remove source",
+  "scriptName": "Wild Orchid · 15 Characters: remove source",
   "findRegex": "/\\s*(?:⟦e:\\w+:[^⟧]*⟧[^<⟦]*|<\\/?(?:char_(?!stats|around|horny)\\w+|relationship)>)\\s*/gi",
   "replaceString": "",
   "trimStrings": [],
@@ -260,7 +260,7 @@
  },
  {
   "id": "fbe33b36-2396-5dd4-ac3d-5f1d7ea2adb3",
-  "scriptName": "Регекс фиолетово-розовый · 16 Block: Characters",
+  "scriptName": "Wild Orchid · 16 Block: Characters",
   "findRegex": "/[\\s\\u3164]*<char_stats>\\s*([\\s\\S]*?)\\s*<\\/char_stats>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:0⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -277,7 +277,7 @@
  },
  {
   "id": "41e2fcd0-e3f3-5c7d-a439-2c085b743058",
-  "scriptName": "Регекс фиолетово-розовый · 17 Block: User",
+  "scriptName": "Wild Orchid · 17 Block: User",
   "findRegex": "/[\\s\\u3164]*<user_stats>(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<basic_info>\\s*([^<]*?)\\s*<\\/basic_info>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<outfit>\\s*([^<]*?)\\s*<\\/outfit>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<inventory>\\s*([^<]*?)\\s*<\\/inventory>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<arousal>\\s*([^<]*?)\\s*<\\/arousal>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<pain>\\s*([^<]*?)\\s*<\\/pain>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<fatigue>\\s*([^<]*?)\\s*<\\/fatigue>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<phys_state>\\s*([^<]*?)\\s*<\\/phys_state>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<cycle>\\s*([^<]*?)\\s*<\\/cycle>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<likes>\\s*([^<]*?)\\s*<\\/likes>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<dislikes>\\s*([^<]*?)\\s*<\\/dislikes>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<skills>\\s*([^<]*?)\\s*<\\/skills>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<user_notes>\\s*([^<]*?)\\s*<\\/user_notes>)?)[\\s\\S]*?<\\/user_stats>[\\s\\u3164]*/gi",
   "replaceString": "\n\n⟦B⟧⟦cov:1⟧⟦L:Appearance⟧$1⟦/L⟧⟦L:Outfit⟧$2⟦/L⟧⟦L:Inventory⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$3⟦/C⟧⟦/L⟧⟦M:Arousal⟧$4⟦/M⟧⟦M:Pain⟧$5⟦/M⟧⟦M:Fatigue⟧$6⟦/M⟧⟦M:Physical state⟧$7⟦/M⟧⟦L:Cycle⟧⟦Y⟧$8⟦/Y⟧⟦/L⟧⟦L:Likes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$9⟦/C⟧⟦/L⟧⟦L:Dislikes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$10⟦/C⟧⟦/L⟧⟦L:Skills⟧⟦V⟧$11⟦/V⟧⟦/L⟧⟦L:State⟧$12⟦/L⟧</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -294,7 +294,7 @@
  },
  {
   "id": "8a81f429-7d80-59f8-9347-9fd17327e7e3",
-  "scriptName": "Регекс фиолетово-розовый · 18 Block: Scene",
+  "scriptName": "Wild Orchid · 18 Block: Scene",
   "findRegex": "/[\\s\\u3164]*<general_stats>(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<time>\\s*([^<]*?)\\s*<\\/time>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<location>\\s*([^<]*?)\\s*<\\/location>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<date>\\s*([^<]*?)\\s*<\\/date>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<weather>\\s*([^<]*?)\\s*<\\/weather>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<mood>\\s*([^<]*?)\\s*<\\/mood>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<char_around>\\s*([^<]*?)\\s*<\\/char_around>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<positions>\\s*([^<]*?)\\s*<\\/positions>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<objects>\\s*([^<]*?)\\s*<\\/objects>)?)[\\s\\S]*?<\\/general_stats>[\\s\\u3164]*/gi",
   "replaceString": "\n\n⟦B⟧⟦cov:2⟧<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);padding:0;\"><div style=\"display:flex;align-items:center;gap:16px;padding:9px 14px;\">⟦time⟧$1⟦/time⟧<div style=\"flex:1;min-width:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;\">⟦r:Location:700⟧$2⟦/r⟧⟦r:Date:400⟧$3⟦/r⟧</div></div>⟦lo|margin:0 14px;border-top:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);padding:9px 0 11px;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;⟧⟦r:Weather:400⟧$4⟦/r⟧⟦r:Mood:400⟧$5⟦/r⟧⟦/lo⟧</div>⟦L:Nearby⟧$6⟦/L⟧⟦L:Positions⟧$7⟦/L⟧⟦L:Objects⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$8⟦/C⟧⟦/L⟧</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -311,7 +311,7 @@
  },
  {
   "id": "8f37ac5c-26d4-5021-ab3d-4faaef5c9e25",
-  "scriptName": "Регекс фиолетово-розовый · 19 Block: User · Horny",
+  "scriptName": "Wild Orchid · 19 Block: User · Horny",
   "findRegex": "/[\\s\\u3164]*<user_horny>\\s*([\\s\\S]*?)\\s*<\\/user_horny>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:3⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -328,7 +328,7 @@
  },
  {
   "id": "31b159db-69e8-56d0-82a7-1409dfb43094",
-  "scriptName": "Регекс фиолетово-розовый · 20 Block: Characters · Horny",
+  "scriptName": "Wild Orchid · 20 Block: Characters · Horny",
   "findRegex": "/[\\s\\u3164]*<char_horny>\\s*([\\s\\S]*?)\\s*<\\/char_horny>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:4⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -345,7 +345,7 @@
  },
  {
   "id": "765ae0d2-8f10-598e-94c5-c22b4fe09485",
-  "scriptName": "Регекс фиолетово-розовый · 21 Block: Ext",
+  "scriptName": "Wild Orchid · 21 Block: Ext",
   "findRegex": "/[\\s\\u3164]*<ext_stats>\\s*([\\s\\S]*?)\\s*<\\/ext_stats>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:5⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -362,7 +362,7 @@
  },
  {
   "id": "10d230f7-77c7-5cd2-9511-e66af6719fde",
-  "scriptName": "Регекс фиолетово-розовый · 22 Fields: bars",
+  "scriptName": "Wild Orchid · 22 Fields: bars",
   "findRegex": "/\\s*<(?=(?:orgasm|insertion|amount_inside|phys_state)>)([a-z]+)_?([a-z]*)>\\s*([^<]*?)[\\s.!?]*<\\/(?:orgasm|insertion|amount_inside|phys_state)>\\s*/gi",
   "replaceString": "⟦M:$1 $2⟧$3⟦/M⟧",
   "trimStrings": [],
@@ -379,7 +379,7 @@
  },
  {
   "id": "78452146-9fee-5aad-979d-df57e6c05986",
-  "scriptName": "Регекс фиолетово-розовый · 23 Fields: text",
+  "scriptName": "Wild Orchid · 23 Fields: text",
   "findRegex": "/\\s*<(?=(?:penis|vagina|fetishes|erogenous_zones|taboos|vitality)>)([a-z]+)_?([a-z]*)>\\s*([^<]*?)\\s*<\\/(?:penis|vagina|fetishes|erogenous_zones|taboos|vitality)>\\s*/gi",
   "replaceString": "⟦L:$1 $2⟧$3⟦/L⟧",
   "trimStrings": [],
@@ -396,7 +396,7 @@
  },
  {
   "id": "88eed4ba-a65b-5a8d-91bd-fbc1a17eec5a",
-  "scriptName": "Регекс фиолетово-розовый · 24 Remove empty fields",
+  "scriptName": "Wild Orchid · 24 Remove empty fields",
   "findRegex": "/⟦(\\w+)[^⟧]*⟧(?:\\s|⟦[^⟧]*⟧)*?⟦\\/\\1⟧/g",
   "replaceString": "",
   "trimStrings": [],
@@ -413,7 +413,7 @@
  },
  {
   "id": "055f745d-aafb-512c-8ff4-30695cb6bcf0",
-  "scriptName": "Регекс фиолетово-розовый · 25 Scene: time",
+  "scriptName": "Wild Orchid · 25 Scene: time",
   "findRegex": "/⟦time⟧(?:(\\d{1,2}[:.]\\d{2})|([^⟦]+))⟦\\/time⟧/g",
   "replaceString": "<div style=\"flex:none;max-width:30%;text-align:center;padding-right:16px;border-right:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\"><div style=\"font-weight:600;color:var(--ib-ta);\">Time</div><div style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:2.3em;line-height:1.15;color:var(--ib-tb);\">$1</div><div style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:1.35em;line-height:1.3;color:var(--ib-tb);\">$2</div></div>",
   "trimStrings": [],
@@ -430,7 +430,7 @@
  },
  {
   "id": "126ce4b3-6ee7-52ef-b813-99e70a8fb0b7",
-  "scriptName": "Регекс фиолетово-розовый · 26 Scene: rows",
+  "scriptName": "Wild Orchid · 26 Scene: rows",
   "findRegex": "/⟦r:([^:⟧]*):(\\d+)⟧([^⟦]*)⟦\\/r⟧/g",
   "replaceString": "<div style=\"font-weight:600;color:var(--ib-ta);\">$1</div><div style=\"font-weight:$2;\">$3</div>",
   "trimStrings": [],
@@ -447,7 +447,7 @@
  },
  {
   "id": "326aa789-6ea3-5c22-b9b5-dc69b3f8add9",
-  "scriptName": "Регекс фиолетово-розовый · 27 Lists: split items",
+  "scriptName": "Wild Orchid · 27 Lists: split items",
   "findRegex": "/(?:;\\s+|\\s*\\n\\s*(?:[-•]\\s*)?)(?![^()⟦⟧]*\\))(?=[^⟦⟧]*⟦\\/C⟧)|,\\s+(?![^()⟦⟧]*\\))(?!(?:котор\\S*|когда|чтобы|если|что|где|но|а|как|пока|хотя|who|which|where|when|but|if|because)\\s)(?=[^⟦⟧;\\n]*⟦\\/C⟧)(?<=⟦C[^⟧]*⟧[^⟦⟧;\\n]*)/g",
   "replaceString": "</div> <div style=\"display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);\">",
   "trimStrings": [],
@@ -464,7 +464,7 @@
  },
  {
   "id": "b277bccf-d69c-5a84-8563-37d437057f53",
-  "scriptName": "Регекс фиолетово-розовый · 28 Lists: notes in brackets",
+  "scriptName": "Wild Orchid · 28 Lists: notes in brackets",
   "findRegex": "/\\s*\\((?!--)([^()⟦⟧]*)\\)(?=[^⟦⟧]*⟦\\/C⟧)/g",
   "replaceString": " <span style=\"color:var(--ib-soft);font-size:.92em;\">$1</span>",
   "trimStrings": [],
@@ -481,7 +481,7 @@
  },
  {
   "id": "458e1c35-103b-5f2d-8ef7-89ca739ed0d7",
-  "scriptName": "Регекс фиолетово-розовый · 29 Skills: notes in brackets",
+  "scriptName": "Wild Orchid · 29 Skills: notes in brackets",
   "findRegex": "/\\(([^()⟦⟧]*)\\)(?=[^⟦⟧]*⟦\\/V⟧)/g",
   "replaceString": "<span style=\"color:var(--ib-soft);opacity:.85;\">($1)</span>",
   "trimStrings": [],
@@ -498,7 +498,7 @@
  },
  {
   "id": "25bd8c77-e700-5ffd-b0c5-b119cb39f7d5",
-  "scriptName": "Регекс фиолетово-розовый · 30 Bars: cm and ml",
+  "scriptName": "Wild Orchid · 30 Bars: cm and ml",
   "findRegex": "/⟦M:([^⟧]*)⟧\\s*(\\d+(?:\\.\\d+)?)\\s*(cm|см|ml|мл)\\s*(?:\\/|out\\s+of|из)\\s*(\\d+(?:\\.\\d+)?)\\s*(?:cm|см|ml|мл)\\s*(?:\\(([^⟦]*)\\)|([^⟦]*?))\\s*⟦\\/M⟧/gi",
   "replaceString": "<div style=\"flex:1 1 190px;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"display:flex;align-items:center;gap:10px;\"><span style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 / $4 * 100%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b>$2 / $4 $3</b></div><div>$5$6</div></div>",
   "trimStrings": [],
@@ -515,7 +515,7 @@
  },
  {
   "id": "18ee3c50-1c91-597f-825a-9d0c0b7b227d",
-  "scriptName": "Регекс фиолетово-розовый · 31 Bars",
+  "scriptName": "Wild Orchid · 31 Bars",
   "findRegex": "/⟦M:([^⟧]*)⟧\\s*(?:(\\d{1,3})(?!\\d)\\s*%?\\s*(?:\\/\\s*100\\s*%?)?\\s*(?:[-–—:,]\\s*)?)?(?:\\(([^⟦]*)\\)|([^⟦]*?))\\s*⟦\\/M⟧/g",
   "replaceString": "<div style=\"flex:1 1 190px;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"display:flex;align-items:center;gap:10px;\"><span style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 * 1%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b>$2</b></div><div>$3$4</div></div>",
   "trimStrings": [],
@@ -532,7 +532,7 @@
  },
  {
   "id": "7e3467e1-260e-5244-99f0-d4255e359ce5",
-  "scriptName": "Регекс фиолетово-розовый · 32 Relationship: bars",
+  "scriptName": "Wild Orchid · 32 Relationship: bars",
   "findRegex": "/\\s*((?:Trust|Love|Desire|Hostility|Jealousy)[^:\\n⟦⟧]{0,30}?)\\s*:\\s*\\[?\\s*(\\d{1,3})\\s*%?\\s*\\]?[ \\t]*(?:[-–—:][ \\t]*)?\\[?([^\\]\\n(;⟦]*?)\\]?[ \\t]*(?:\\([ \\t]*\\3[ \\t.!…]*\\)|\\(((?:(?!\\)\\s*;?\\s*(?:Trust|Love|Desire|Hostility|Jealousy|Current)[^:\\n⟦⟧\\[\\]()]{0,30}:)[^\\n⟦])*)\\))?[ \\t]*;?(?=\\s*(?:\\n|⟦|(?:Trust|Love|Desire|Hostility|Jealousy|Current)[^:\\n⟦⟧\\[\\]()]{0,30}:))(?=[^⟦⟧]*⟦\\/R⟧)/gi",
   "replaceString": "<div style=\"display:flex;flex-wrap:wrap;gap:0 12px;margin-top:3px;\"><span style=\"flex:0 0 226px;display:flex;align-items:center;gap:9px;height:1.5em;\"><span style=\"flex:none;width:122px;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 * 1%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b style=\"flex:none;width:2.6em;\">$2%</b></span><span style=\"flex:1 1 250px;min-width:0;\"><b>$3.</b> $4</span></div>",
   "trimStrings": [],
@@ -549,7 +549,7 @@
  },
  {
   "id": "17b1e245-5eee-5fb0-bbfd-53131a9bdf59",
-  "scriptName": "Регекс фиолетово-розовый · 33 Relationship: dynamic",
+  "scriptName": "Wild Orchid · 33 Relationship: dynamic",
   "findRegex": "/\\s*Current Dynamic\\s*:\\s*\\[?([^\\]⟦]*?)\\]?\\s*(?=⟦\\/R⟧)/gi",
   "replaceString": "<div style=\"margin-top:4px;color:var(--ib-soft);\">$1</div>",
   "trimStrings": [],
@@ -566,7 +566,7 @@
  },
  {
   "id": "4a775632-c978-59a7-a884-696d34d3d7b0",
-  "scriptName": "Регекс фиолетово-розовый · 34 Cycle: ring",
+  "scriptName": "Wild Orchid · 34 Cycle: ring",
   "findRegex": "/⟦L:Cycle⟧⟦Y⟧\\s*(?:Day|Week)\\s*:\\s*((\\d{1,3})(?:\\s*\\+\\s*\\d)?)\\s*\\/\\s*([1-9]\\d*)\\s*[,;]?\\s*([^;(⟦]*?)\\s*(?:\\(([^;⟦]*)\\))?\\s*(?:;\\s*Pregnancy\\s*:\\s*(?:беременна\\s+\\2\\s+недел\\S*\\s+и\\s+\\d\\s+д\\S+\\s*(?=[^;⟦\\s]))?([^⟦]*?)\\s*)?(?:;\\s*Risk\\s*:\\s*([^⟦]*?)\\s*)?⟦\\/Y⟧⟦\\/L⟧/gi",
   "replaceString": "<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);display:flex;align-items:center;gap:14px;\"><div style=\"flex:none;width:62px;height:62px;border-radius:50%;padding:4px;box-sizing:border-box;background:conic-gradient(var(--ib-a) calc($2 / $3 * 100%),color-mix(in srgb,var(--ib-ink) 18%,transparent) 0);\"><div style=\"display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;border-radius:50%;background:var(--ib-bg);line-height:1.1;\"><b style=\"font-size:1.15em;\">$1</b><span style=\"font-size:.84em;color:var(--ib-soft);\">/ $3</span></div></div><div style=\"min-width:0;flex:1;\"><div style=\"font-weight:600;color:var(--ib-ta);padding-bottom:4px;margin-bottom:5px;border-bottom:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\">Cycle</div><b>$4</b> &ensp;$5<br>⟦k:Pregnancy⟧$6⟦/k⟧ &ensp; ⟦k:Risk⟧$7⟦/k⟧</div></div>",
   "trimStrings": [],
@@ -583,7 +583,7 @@
  },
  {
   "id": "6f2ddc19-2118-5344-b688-2d68d15c62d4",
-  "scriptName": "Регекс фиолетово-розовый · 35 Cycle: pregnancy and risk",
+  "scriptName": "Wild Orchid · 35 Cycle: pregnancy and risk",
   "findRegex": "/⟦k:([^⟧]*)⟧([^⟦]+)⟦\\/k⟧/g",
   "replaceString": "<span style=\"color:var(--ib-soft);\">$1:</span> $2",
   "trimStrings": [],
@@ -600,7 +600,7 @@
  },
  {
   "id": "445752a7-fecb-5af4-b627-f29e9dab4220",
-  "scriptName": "Регекс фиолетово-розовый · 35 Char stats",
+  "scriptName": "Wild Orchid · 35 Char stats",
   "findRegex": "/⟦cov:0⟧/g",
   "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #3A2A3D 0%, #5A3F60 52%, #3A2A3D 100%); border: 1px solid rgba(217, 143, 174, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(217,143,174,0.18), 0 0 26px rgba(217,143,174,0.10), inset 0 0 18px rgba(248,238,245,0.06);\"> <summary style=\" background-color: #2A1F2B; background-image: radial-gradient(circle at 82% 20%, rgba(217,143,174,0.14) 0%, rgba(217,143,174,0) 38%), linear-gradient(90deg, #2A1F2B 0%, #3A2A3D 43%, #5A3F60 70%, #2A1F2B 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #F8EEF5; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(248,238,245,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(217, 143, 174, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(217,143,174,0.055), inset 105px 0 95px rgba(217,143,174,0.04); \"> <span> <span style=\"color: #F0B7CC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(240,183,204,0.32));\">✧</span> Character stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #F8EEF5;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(28, 18, 30, 0.34), rgba(28, 18, 30, 0.34)); color: #F8EEF5; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
@@ -617,7 +617,7 @@
  },
  {
   "id": "45b584d2-a029-5526-9bd4-8205059eb947",
-  "scriptName": "Регекс фиолетово-розовый · 35 User stats",
+  "scriptName": "Wild Orchid · 35 User stats",
   "findRegex": "/⟦cov:1⟧/g",
   "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #3A2A3D 0%, #5A3F60 52%, #3A2A3D 100%); border: 1px solid rgba(217, 143, 174, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(217,143,174,0.18), 0 0 26px rgba(217,143,174,0.10), inset 0 0 18px rgba(248,238,245,0.06);\"> <summary style=\" background-color: #2A1F2B; background-image: radial-gradient(circle at 82% 20%, rgba(217,143,174,0.14) 0%, rgba(217,143,174,0) 38%), linear-gradient(90deg, #2A1F2B 0%, #3A2A3D 43%, #5A3F60 70%, #2A1F2B 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #F8EEF5; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(248,238,245,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(217, 143, 174, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(217,143,174,0.055), inset 105px 0 95px rgba(217,143,174,0.04); \"> <span> <span style=\"color: #F0B7CC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(240,183,204,0.32));\">✧</span> {{user}}'s Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #F8EEF5;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(28, 18, 30, 0.34), rgba(28, 18, 30, 0.34)); color: #F8EEF5; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
@@ -634,7 +634,7 @@
  },
  {
   "id": "e45f3ce2-a531-5718-a8d8-3741f38ee360",
-  "scriptName": "Регекс фиолетово-розовый · 35 General stats",
+  "scriptName": "Wild Orchid · 35 General stats",
   "findRegex": "/⟦cov:2⟧/g",
   "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #3A2A3D 0%, #5A3F60 52%, #3A2A3D 100%); border: 1px solid rgba(217, 143, 174, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(217,143,174,0.18), 0 0 26px rgba(217,143,174,0.10), inset 0 0 18px rgba(248,238,245,0.06);\"> <summary style=\" background-color: #2A1F2B; background-image: radial-gradient(circle at 82% 20%, rgba(217,143,174,0.14) 0%, rgba(217,143,174,0) 38%), linear-gradient(90deg, #2A1F2B 0%, #3A2A3D 43%, #5A3F60 70%, #2A1F2B 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #F8EEF5; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(248,238,245,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(217, 143, 174, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(217,143,174,0.055), inset 105px 0 95px rgba(217,143,174,0.04); \"> <span> <span style=\"color: #F0B7CC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(240,183,204,0.32));\">✧</span> General Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #F8EEF5;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(28, 18, 30, 0.34), rgba(28, 18, 30, 0.34)); color: #F8EEF5; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
@@ -651,7 +651,7 @@
  },
  {
   "id": "8c9f7c65-c8d2-5565-b9c2-7120484583fd",
-  "scriptName": "Регекс фиолетово-розовый · 35 User horny",
+  "scriptName": "Wild Orchid · 35 User horny",
   "findRegex": "/⟦cov:3⟧/g",
   "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #3A2A3D 0%, #5A3F60 52%, #3A2A3D 100%); border: 1px solid rgba(217, 143, 174, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(217,143,174,0.18), 0 0 26px rgba(217,143,174,0.10), inset 0 0 18px rgba(248,238,245,0.06);\"> <summary style=\" background-color: #2A1F2B; background-image: radial-gradient(circle at 82% 20%, rgba(217,143,174,0.14) 0%, rgba(217,143,174,0) 38%), linear-gradient(90deg, #2A1F2B 0%, #3A2A3D 43%, #5A3F60 70%, #2A1F2B 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #F8EEF5; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(248,238,245,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(217, 143, 174, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(217,143,174,0.055), inset 105px 0 95px rgba(217,143,174,0.04); \"> <span> <span style=\"color: #F0B7CC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(240,183,204,0.32));\">❤️</span> {{user}}'s Horny Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #F8EEF5;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(28, 18, 30, 0.34), rgba(28, 18, 30, 0.34)); color: #F8EEF5; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
@@ -668,7 +668,7 @@
  },
  {
   "id": "80eb163c-3cc2-5c5e-82bd-0f82e4cfcca3",
-  "scriptName": "Регекс фиолетово-розовый · 35 Chat horny",
+  "scriptName": "Wild Orchid · 35 Chat horny",
   "findRegex": "/⟦cov:4⟧/g",
   "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #3A2A3D 0%, #5A3F60 52%, #3A2A3D 100%); border: 1px solid rgba(217, 143, 174, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(217,143,174,0.18), 0 0 26px rgba(217,143,174,0.10), inset 0 0 18px rgba(248,238,245,0.06);\"> <summary style=\" background-color: #2A1F2B; background-image: radial-gradient(circle at 82% 20%, rgba(217,143,174,0.14) 0%, rgba(217,143,174,0) 38%), linear-gradient(90deg, #2A1F2B 0%, #3A2A3D 43%, #5A3F60 70%, #2A1F2B 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #F8EEF5; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(248,238,245,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(217, 143, 174, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(217,143,174,0.055), inset 105px 0 95px rgba(217,143,174,0.04); \"> <span> <span style=\"color: #F6C7D9; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(246,199,217,0.30));\">❤️</span> Character horny stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #F8EEF5;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(28, 18, 30, 0.34), rgba(28, 18, 30, 0.34)); color: #F8EEF5; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
@@ -685,7 +685,7 @@
  },
  {
   "id": "b4894d1b-d4f9-5a62-bf79-fe90c832f466",
-  "scriptName": "Регекс фиолетово-розовый · 35 Ext",
+  "scriptName": "Wild Orchid · 35 Ext",
   "findRegex": "/⟦cov:5⟧/g",
   "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #3A2A3D 0%, #5A3F60 52%, #3A2A3D 100%); border: 1px solid rgba(217, 143, 174, 0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(217,143,174,0.18), 0 0 26px rgba(217,143,174,0.10), inset 0 0 18px rgba(248,238,245,0.06);\"> <summary style=\" background-color: #2A1F2B; background-image: radial-gradient(circle at 82% 20%, rgba(217,143,174,0.14) 0%, rgba(217,143,174,0) 38%), linear-gradient(90deg, #2A1F2B 0%, #3A2A3D 43%, #5A3F60 70%, #2A1F2B 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #F8EEF5; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(248,238,245,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(217, 143, 174, 0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(217,143,174,0.055), inset 105px 0 95px rgba(217,143,174,0.04); \"> <span> <span style=\"color: #F0B7CC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(240,183,204,0.32));\">✦</span> EXT Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #F8EEF5;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(28, 18, 30, 0.34), rgba(28, 18, 30, 0.34)); color: #F8EEF5; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
@@ -702,7 +702,7 @@
  },
  {
   "id": "7d1c46d8-f85c-54cf-961c-ebac0d8cc710",
-  "scriptName": "Регекс фиолетово-розовый · 37 Style: section",
+  "scriptName": "Wild Orchid · 37 Style: section",
   "findRegex": "/⟦L:([^⟧]*)⟧/g",
   "replaceString": "<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);padding-bottom:4px;margin-bottom:5px;border-bottom:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\">$1</div>",
   "trimStrings": [],
@@ -719,7 +719,7 @@
  },
  {
   "id": "5d440fb7-862e-56db-83f3-fa397d807b6d",
-  "scriptName": "Регекс фиолетово-розовый · 38 Style: list items and scene footer",
+  "scriptName": "Wild Orchid · 38 Style: list items and scene footer",
   "findRegex": "/⟦(?:C|lo)\\|([^⟧]*)⟧/g",
   "replaceString": "<div style=\"$1\">",
   "trimStrings": [],
@@ -736,7 +736,7 @@
  },
  {
   "id": "57a0ea72-4655-52fa-a411-8024520c37a8",
-  "scriptName": "Регекс фиолетово-розовый · 39 Style: close tags",
+  "scriptName": "Wild Orchid · 39 Style: close tags",
   "findRegex": "/⟦\\/(?:L|C|lo)⟧/g",
   "replaceString": "</div>",
   "trimStrings": [],
@@ -753,7 +753,7 @@
  },
  {
   "id": "a44b8ed2-c96e-5b55-86ff-db718cdbeefd",
-  "scriptName": "Регекс фиолетово-розовый · 40 Line breaks",
+  "scriptName": "Wild Orchid · 40 Line breaks",
   "findRegex": "/\\s*\\n\\s*(?=(?:(?!⟦B⟧)[\\s\\S])*?⟦\\/B⟧)/g",
   "replaceString": "<br>",
   "trimStrings": [],
@@ -770,7 +770,7 @@
  },
  {
   "id": "6aee0e6d-b39a-5e13-9a28-155fe2d7b422",
-  "scriptName": "Регекс фиолетово-розовый · 41 Remove markers",
+  "scriptName": "Wild Orchid · 41 Remove markers",
   "findRegex": "/⟦[^⟧]*⟧/g",
   "replaceString": "",
   "trimStrings": [],
@@ -787,7 +787,7 @@
  },
  {
   "id": "f9e2cb1b-47bc-5eb1-b756-8128b2f6ae7c",
-  "scriptName": "Регекс фиолетово-розовый · 42 PALETTE",
+  "scriptName": "Wild Orchid · 42 PALETTE",
   "findRegex": "/IB_PALETTE/g",
   "replaceString": "--ib-a:#D98FAE;--ib-b:#F2E3EC;--ib-ink:#FFF7FB;--ib-bg:#3A2A3D;--ib-bg2:#3A2A3D",
   "trimStrings": [],

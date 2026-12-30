@@ -19,7 +19,7 @@ const sample=`<general_stats>
 <char_skills>Robin: ${t('Cartography','Картография')}</char_skills>
 </char_stats>`
 function source(row){
- if(!cache.has(row.id))cache.set(row.id,fetch('collection/'+row.id+'.json?v=19').then(r=>r.json()).then(async json=>{
+ if(!cache.has(row.id))cache.set(row.id,fetch('collection/'+row.id+'.json?v=20').then(r=>r.json()).then(async json=>{
  let html=RegexPreview.buildPreview(json,{sample,user:'Player',char:'Character'}).html
  return `<!doctype html><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';img-src data:;base-uri 'none';form-action 'none'"><style>
  *{box-sizing:border-box}body{margin:0;padding:2px;color:#eee;font:14px/1.35 "Segoe UI",sans-serif;display:grid;gap:8px;overflow-wrap:anywhere}summary{cursor:pointer;list-style:none}details{margin:0!important;min-width:0}summary::-webkit-details-marker{display:none}html{overflow:hidden;color-scheme:dark;background:#1a1b2b}
@@ -43,7 +43,7 @@ function frameFor(row,big=false){
 function download(path,label,name){
  const link=make('a',label);link.href=path;link.download=name;return link
 }
-function jsonLink(row){return download('collection/'+row.id+'.json?v=19','↓ JSON',row.name[lang]+'.json')}
+function jsonLink(row){return download('collection/'+row.id+'.json?v=20','↓ JSON',row.name[lang]+'.json')}
 const closeButton=$('#dismiss')
 function show(row){
  const content=zoom.querySelector('section'),bar=make('div','','sample-bar')
@@ -66,7 +66,7 @@ const lazy=new IntersectionObserver(entries=>{for(const entry of entries)if(entr
 for(const row of collection){
  const tile=make('section','','sample'),bar=make('div','','sample-bar'),title=make('button',row.name[lang])
  tile.id=row.id;tile.dataset.kind=row.folder
- tile.dataset.query=[...row.name,...palettes.map(a=>a[row.folder])].join(' ').toLowerCase()
+ tile.dataset.query=[...row.name,...row.aliases,...palettes.map(a=>a[row.folder])].join(' ').toLowerCase()
  title.onclick=()=>openTheme(row)
  const preview=make('div','','preview'),large=make('button','','expand')
  large.setAttribute('aria-label',t('Preview ','Открыть тему ')+row.name[lang])

@@ -1,7 +1,7 @@
 [
  {
   "id": "36bf4edc-a756-53cd-9164-b83bad2e0a9f",
-  "scriptName": "Пыльно-фиолетовый · 01 Service: drop old infoblocks from prompt (depth 31+)",
+  "scriptName": "Lilac Mist · 01 Service: drop old infoblocks from prompt (depth 31+)",
   "findRegex": "<infoblock>[\\s\\S]*?<\\/infoblock>",
   "replaceString": "",
   "trimStrings": [],
@@ -19,7 +19,7 @@
  },
  {
   "id": "975d6f02-e3b2-57b2-8737-9172d0101a3a",
-  "scriptName": "Пыльно-фиолетовый · 02 Service: drop images from prompt",
+  "scriptName": "Lilac Mist · 02 Service: drop images from prompt",
   "findRegex": "<img[^>]*>",
   "replaceString": " ",
   "trimStrings": [],
@@ -37,7 +37,7 @@
  },
  {
   "id": "8e477aeb-892b-5867-b908-05784f0ad1df",
-  "scriptName": "Пыльно-фиолетовый · 03 Service: invisible spaces",
+  "scriptName": "Lilac Mist · 03 Service: invisible spaces",
   "findRegex": "/\\ㅤ/g",
   "replaceString": " ",
   "trimStrings": [],
@@ -56,7 +56,7 @@
  },
  {
   "id": "5a132ea2-5d5b-5bcd-afd6-198c575ec47e",
-  "scriptName": "Пыльно-фиолетовый · 04 Placeholder while the block is streaming",
+  "scriptName": "Lilac Mist · 04 Placeholder while the block is streaming",
   "findRegex": "/[\\s\\u3164]*(?:<(general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>(?![\\s\\S]*<\\/\\1>)[\\s\\S]*|<(?:general|user|char|ext)[a-z_]*)$/",
   "replaceString": "\n\n<div style=\"opacity:.7;\">writing infoblock…</div>",
   "trimStrings": [],
@@ -73,7 +73,7 @@
  },
  {
   "id": "9556581a-8401-53d7-bc70-93239ba630aa",
-  "scriptName": "Пыльно-фиолетовый · 05 Order: user first",
+  "scriptName": "Lilac Mist · 05 Order: user first",
   "findRegex": "/(<(?:general|char)_stats>[\\s\\S]*?)(<user_stats>[\\s\\S]*?<\\/user_stats>)/",
   "replaceString": "$2\n\n$1",
   "trimStrings": [],
@@ -90,7 +90,7 @@
  },
  {
   "id": "132ecb1c-6366-5501-a3cd-1cfb35f08c77",
-  "scriptName": "Пыльно-фиолетовый · 06 Order: scene before characters",
+  "scriptName": "Lilac Mist · 06 Order: scene before characters",
   "findRegex": "/(<char_stats>[\\s\\S]*?<\\/char_stats>)\\s*(<general_stats>[\\s\\S]*?<\\/general_stats>)/",
   "replaceString": "$2\n\n$1",
   "trimStrings": [],
@@ -107,7 +107,7 @@
  },
  {
   "id": "0a6b33de-dd68-5737-b3f9-c0136ed35be9",
-  "scriptName": "Пыльно-фиолетовый · 07 Cleanup: inline markup",
+  "scriptName": "Lilac Mist · 07 Cleanup: inline markup",
   "findRegex": "/(?:<\\/?(?:i|b|u|s|em|strong|font|span|small|q|br|p)(?:\\s[^<>]*)?\\/?>|\\*+)(?=(?:(?!<(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)[\\s\\S])*<\\/(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)/gi",
   "replaceString": "",
   "trimStrings": [],
@@ -124,7 +124,7 @@
  },
  {
   "id": "89784535-eacf-5300-8f5e-42246086f306",
-  "scriptName": "Пыльно-фиолетовый · 08 Cleanup: stray < sign",
+  "scriptName": "Lilac Mist · 08 Cleanup: stray < sign",
   "findRegex": "/<(?![\\/a-z])(?=(?:(?!<(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)[\\s\\S])*<\\/(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)/gi",
   "replaceString": "‹",
   "trimStrings": [],
@@ -141,7 +141,7 @@
  },
  {
   "id": "8dbc4698-f5e8-540d-8c5a-4799868d4464",
-  "scriptName": "Пыльно-фиолетовый · 09 Cleanup: possessive names",
+  "scriptName": "Lilac Mist · 09 Cleanup: possessive names",
   "findRegex": "/([^\\s:;<>=][^:;<>\\n=]{0,59}?)['’]s?\\s+(?:appearance|personality|outfit|mood|thoughts|arousal|fatigue|pain|cycle|likes|dislikes|skills|state|notes|penis|vagina|fetishes|erogenous zones|taboos|insertion|orgasm|vitality)\\s*:(?=[^<]*<\\/char_)/gi",
   "replaceString": "$1:",
   "trimStrings": [],
@@ -158,7 +158,7 @@
  },
  {
   "id": "a5351bf0-2f35-563f-a55e-6aa79ff53280",
-  "scriptName": "Пыльно-фиолетовый · 10 Cleanup: field prefixes",
+  "scriptName": "Lilac Mist · 10 Cleanup: field prefixes",
   "findRegex": "/(<(?:basic_info|penis|vagina|fetishes|erogenous_zones|taboos|vitality|orgasm|insertion|amount_inside|phys_state|outfit|inventory|likes|dislikes|skills|user_notes|mood|positions|objects|char_(?!stats)\\w+|relationship)>)\\s*(?:[^:=<\\n]{0,50}['’]s?\\s+(?:penis|vagina|fetishes|erogenous zones|taboos|vitality|insertion|orgasm|personality|cycle)\\s*:|(?:[^:=<\\n]{0,50}['’]s?\\s+)?(?:appearance|current wardrobe selection|outfit|inventory|likes|dislikes|skills|state|notes|mood of the scene|mood|characters around|positions|objects|relationship with [^=:<\\n]{1,50}|thoughts|arousal|fatigue|pain|info)\\s*[:=–—-]|[^=:;<\\n]{1,60}=)\\s*/gi",
   "replaceString": "$1",
   "trimStrings": [],
@@ -175,7 +175,7 @@
  },
  {
   "id": "50f12bd2-0b5c-5b71-b594-8e01b550dd6d",
-  "scriptName": "Пыльно-фиолетовый · 11 Characters: first entry",
+  "scriptName": "Lilac Mist · 11 Characters: first entry",
   "findRegex": "/<((?:char_(?!stats|around|horny)\\w+|relationship))>\\s*(?!trust|love|desire|hostility|jealousy|current dynamic)([^\\s:;<\\n⟦⟧][^:;<\\n⟦⟧]{0,59}?)\\s*:\\s*/gi",
   "replaceString": "<$1>⟦e:$1:$2⟧",
   "trimStrings": [],
@@ -192,7 +192,7 @@
  },
  {
   "id": "1bac6569-65fa-568a-ad62-017539867c7c",
-  "scriptName": "Пыльно-фиолетовый · 12 Characters: entry without a name",
+  "scriptName": "Lilac Mist · 12 Characters: entry without a name",
   "findRegex": "/<((?:char_(?!stats|around|horny)\\w+|relationship))>\\s*(?=[^\\s<⟦])/gi",
   "replaceString": "<$1>⟦e:$1:Other⟧",
   "trimStrings": [],
@@ -209,7 +209,7 @@
  },
  {
   "id": "4e119c12-b2e8-525d-9c3e-7a2c593950f6",
-  "scriptName": "Пыльно-фиолетовый · 13 Characters: other entries",
+  "scriptName": "Lilac Mist · 13 Characters: other entries",
   "findRegex": "/\\s*[;\\n]\\s*(?:[-•]\\s*)?([^\\s:;<\\n=⟦⟧][^:;<\\n=⟦⟧]{0,59}?)\\s*:\\s*(?=[^<]*<\\/((?:char_(?!stats|around|horny)\\w+|relationship))>)(?:(?=[^<]*<\\/(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?(?:⟦e:\\w+:\\1⟧|[;\\n]\\s*(?:[-•]\\s*)?\\1\\s*:))|(?<=(?:⟦e:\\w+:\\1⟧|[;\\n]\\s*(?:[-•]\\s*)?\\1\\s*:|<char_around>[^<]*\\1)[\\s\\S]*<\\/[\\s\\S]*))/gi",
   "replaceString": "⟦e:$2:$1⟧",
   "trimStrings": [],
@@ -226,7 +226,7 @@
  },
  {
   "id": "e7379d78-a46e-560e-b77b-11ed400d0dd2",
-  "scriptName": "Пыльно-фиолетовый · 14 Characters: group by name",
+  "scriptName": "Lilac Mist · 14 Characters: group by name",
   "findRegex": "/(?=⟦e:\\w+:([^⟧]+)⟧)(?<!⟦e:\\w+:\\1⟧(?:(?!<char_(?:stats|horny)>)[\\s\\S])*)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_info:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_personality:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:relationship:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_outfit:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_mood:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_thoughts:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_arousal:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_fatigue:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_pain:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_cycle:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_likes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_dislikes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_skills:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_state:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_notes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_penis:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_vagina:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_fetishes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_erogenous_zones:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_taboos:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_insertion:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_orgasm:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_vitality:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)/gi",
   "replaceString": "<details style=\"flex:1 1 100%;min-width:0;box-sizing:border-box;overflow:hidden;border-radius:14px;border:1px solid var(--ib-line);background:color-mix(in srgb,var(--ib-bg) 35%,transparent);\"><summary style=\"display:flex;align-items:center;gap:10px;min-height:44px;box-sizing:border-box;padding:6px 16px;cursor:pointer;list-style:none;\"><span style=\"flex:none;color:var(--ib-tb);line-height:1;\">›</span><span style=\"min-width:0;font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:1.18em;font-weight:700;line-height:1.4;color:var(--ib-tb);\">$1</span></summary><div style=\"display:flex;flex-wrap:wrap;gap:7px;padding:2px 8px 8px;\">⟦L:Appearance⟧$2⟦/L⟧⟦L:Personality⟧$3⟦/L⟧⟦L:Relationship⟧⟦R⟧$4⟦/R⟧⟦/L⟧⟦L:Outfit⟧$5⟦/L⟧⟦L:Mood⟧$6⟦/L⟧⟦L:Thoughts⟧$7⟦/L⟧⟦M:Arousal⟧$8⟦/M⟧⟦M:Fatigue⟧$9⟦/M⟧⟦M:Pain⟧$10⟦/M⟧⟦L:Cycle⟧⟦Y⟧$11⟦/Y⟧⟦/L⟧⟦L:Likes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$12⟦/C⟧⟦/L⟧⟦L:Dislikes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$13⟦/C⟧⟦/L⟧⟦L:Skills⟧⟦V⟧$14⟦/V⟧⟦/L⟧⟦L:Status⟧$15⟦/L⟧⟦L:State⟧$16⟦/L⟧⟦L:Penis⟧$17⟦/L⟧⟦L:Vagina⟧$18⟦/L⟧⟦L:Fetishes⟧$19⟦/L⟧⟦L:Erogenous zones⟧$20⟦/L⟧⟦L:Taboos⟧$21⟦/L⟧⟦M:Insertion⟧$22⟦/M⟧⟦M:Orgasm⟧$23⟦/M⟧⟦L:Vitality⟧$24⟦/L⟧</div></details>",
   "trimStrings": [],
@@ -243,7 +243,7 @@
  },
  {
   "id": "483bfb5b-4f3e-51dd-80ca-274cd0b33d97",
-  "scriptName": "Пыльно-фиолетовый · 15 Characters: remove source",
+  "scriptName": "Lilac Mist · 15 Characters: remove source",
   "findRegex": "/\\s*(?:⟦e:\\w+:[^⟧]*⟧[^<⟦]*|<\\/?(?:char_(?!stats|around|horny)\\w+|relationship)>)\\s*/gi",
   "replaceString": "",
   "trimStrings": [],
@@ -260,7 +260,7 @@
  },
  {
   "id": "e7eed9b7-636f-5a26-b227-50627ad5d459",
-  "scriptName": "Пыльно-фиолетовый · 16 Block: Characters",
+  "scriptName": "Lilac Mist · 16 Block: Characters",
   "findRegex": "/[\\s\\u3164]*<char_stats>\\s*([\\s\\S]*?)\\s*<\\/char_stats>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:0⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -277,7 +277,7 @@
  },
  {
   "id": "f8539bc3-201b-5250-b29d-95ededb05828",
-  "scriptName": "Пыльно-фиолетовый · 17 Block: User",
+  "scriptName": "Lilac Mist · 17 Block: User",
   "findRegex": "/[\\s\\u3164]*<user_stats>(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<basic_info>\\s*([^<]*?)\\s*<\\/basic_info>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<outfit>\\s*([^<]*?)\\s*<\\/outfit>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<inventory>\\s*([^<]*?)\\s*<\\/inventory>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<arousal>\\s*([^<]*?)\\s*<\\/arousal>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<pain>\\s*([^<]*?)\\s*<\\/pain>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<fatigue>\\s*([^<]*?)\\s*<\\/fatigue>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<phys_state>\\s*([^<]*?)\\s*<\\/phys_state>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<cycle>\\s*([^<]*?)\\s*<\\/cycle>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<likes>\\s*([^<]*?)\\s*<\\/likes>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<dislikes>\\s*([^<]*?)\\s*<\\/dislikes>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<skills>\\s*([^<]*?)\\s*<\\/skills>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<user_notes>\\s*([^<]*?)\\s*<\\/user_notes>)?)[\\s\\S]*?<\\/user_stats>[\\s\\u3164]*/gi",
   "replaceString": "\n\n⟦B⟧⟦cov:1⟧⟦L:Appearance⟧$1⟦/L⟧⟦L:Outfit⟧$2⟦/L⟧⟦L:Inventory⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$3⟦/C⟧⟦/L⟧⟦M:Arousal⟧$4⟦/M⟧⟦M:Pain⟧$5⟦/M⟧⟦M:Fatigue⟧$6⟦/M⟧⟦M:Physical state⟧$7⟦/M⟧⟦L:Cycle⟧⟦Y⟧$8⟦/Y⟧⟦/L⟧⟦L:Likes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$9⟦/C⟧⟦/L⟧⟦L:Dislikes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$10⟦/C⟧⟦/L⟧⟦L:Skills⟧⟦V⟧$11⟦/V⟧⟦/L⟧⟦L:State⟧$12⟦/L⟧</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -294,7 +294,7 @@
  },
  {
   "id": "b00da473-84c0-504f-8daa-9c547ab93374",
-  "scriptName": "Пыльно-фиолетовый · 18 Block: Scene",
+  "scriptName": "Lilac Mist · 18 Block: Scene",
   "findRegex": "/[\\s\\u3164]*<general_stats>(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<time>\\s*([^<]*?)\\s*<\\/time>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<location>\\s*([^<]*?)\\s*<\\/location>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<date>\\s*([^<]*?)\\s*<\\/date>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<weather>\\s*([^<]*?)\\s*<\\/weather>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<mood>\\s*([^<]*?)\\s*<\\/mood>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<char_around>\\s*([^<]*?)\\s*<\\/char_around>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<positions>\\s*([^<]*?)\\s*<\\/positions>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<objects>\\s*([^<]*?)\\s*<\\/objects>)?)[\\s\\S]*?<\\/general_stats>[\\s\\u3164]*/gi",
   "replaceString": "\n\n⟦B⟧⟦cov:2⟧<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);padding:0;\"><div style=\"display:flex;align-items:center;gap:16px;padding:9px 14px;\">⟦time⟧$1⟦/time⟧<div style=\"flex:1;min-width:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;\">⟦r:Location:700⟧$2⟦/r⟧⟦r:Date:400⟧$3⟦/r⟧</div></div>⟦lo|margin:0 14px;border-top:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);padding:9px 0 11px;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;⟧⟦r:Weather:400⟧$4⟦/r⟧⟦r:Mood:400⟧$5⟦/r⟧⟦/lo⟧</div>⟦L:Nearby⟧$6⟦/L⟧⟦L:Positions⟧$7⟦/L⟧⟦L:Objects⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$8⟦/C⟧⟦/L⟧</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -311,7 +311,7 @@
  },
  {
   "id": "4ea61a73-72a2-54ac-a492-f9edff1dd5bc",
-  "scriptName": "Пыльно-фиолетовый · 19 Block: User · Horny",
+  "scriptName": "Lilac Mist · 19 Block: User · Horny",
   "findRegex": "/[\\s\\u3164]*<user_horny>\\s*([\\s\\S]*?)\\s*<\\/user_horny>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:3⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -328,7 +328,7 @@
  },
  {
   "id": "f5baa882-0102-5180-b0bf-35825743503a",
-  "scriptName": "Пыльно-фиолетовый · 20 Block: Characters · Horny",
+  "scriptName": "Lilac Mist · 20 Block: Characters · Horny",
   "findRegex": "/[\\s\\u3164]*<char_horny>\\s*([\\s\\S]*?)\\s*<\\/char_horny>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:4⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -345,7 +345,7 @@
  },
  {
   "id": "251f5305-9a4f-5f0e-b30a-ee68cc02084b",
-  "scriptName": "Пыльно-фиолетовый · 21 Block: Ext",
+  "scriptName": "Lilac Mist · 21 Block: Ext",
   "findRegex": "/[\\s\\u3164]*<ext_stats>\\s*([\\s\\S]*?)\\s*<\\/ext_stats>[\\s\\u3164]*/g",
   "replaceString": "\n\n⟦B⟧⟦cov:5⟧$1</div></details></div>⟦/B⟧\n\n",
   "trimStrings": [],
@@ -362,7 +362,7 @@
  },
  {
   "id": "0a0009e2-3ee4-55f1-a452-e53870c1798d",
-  "scriptName": "Пыльно-фиолетовый · 22 Fields: bars",
+  "scriptName": "Lilac Mist · 22 Fields: bars",
   "findRegex": "/\\s*<(?=(?:orgasm|insertion|amount_inside|phys_state)>)([a-z]+)_?([a-z]*)>\\s*([^<]*?)[\\s.!?]*<\\/(?:orgasm|insertion|amount_inside|phys_state)>\\s*/gi",
   "replaceString": "⟦M:$1 $2⟧$3⟦/M⟧",
   "trimStrings": [],
@@ -379,7 +379,7 @@
  },
  {
   "id": "c728fd4d-29c4-5410-9ec1-8aed6bff92dd",
-  "scriptName": "Пыльно-фиолетовый · 23 Fields: text",
+  "scriptName": "Lilac Mist · 23 Fields: text",
   "findRegex": "/\\s*<(?=(?:penis|vagina|fetishes|erogenous_zones|taboos|vitality)>)([a-z]+)_?([a-z]*)>\\s*([^<]*?)\\s*<\\/(?:penis|vagina|fetishes|erogenous_zones|taboos|vitality)>\\s*/gi",
   "replaceString": "⟦L:$1 $2⟧$3⟦/L⟧",
   "trimStrings": [],
@@ -396,7 +396,7 @@
  },
  {
   "id": "23509da9-90f2-5515-89d1-fdd9046d0196",
-  "scriptName": "Пыльно-фиолетовый · 24 Remove empty fields",
+  "scriptName": "Lilac Mist · 24 Remove empty fields",
   "findRegex": "/⟦(\\w+)[^⟧]*⟧(?:\\s|⟦[^⟧]*⟧)*?⟦\\/\\1⟧/g",
   "replaceString": "",
   "trimStrings": [],
@@ -413,7 +413,7 @@
  },
  {
   "id": "472c86e9-610b-57d6-be9a-73ba83526e87",
-  "scriptName": "Пыльно-фиолетовый · 25 Scene: time",
+  "scriptName": "Lilac Mist · 25 Scene: time",
   "findRegex": "/⟦time⟧(?:(\\d{1,2}[:.]\\d{2})|([^⟦]+))⟦\\/time⟧/g",
   "replaceString": "<div style=\"flex:none;max-width:30%;text-align:center;padding-right:16px;border-right:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\"><div style=\"font-weight:600;color:var(--ib-ta);\">Time</div><div style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:2.3em;line-height:1.15;color:var(--ib-tb);\">$1</div><div style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:1.35em;line-height:1.3;color:var(--ib-tb);\">$2</div></div>",
   "trimStrings": [],
@@ -430,7 +430,7 @@
  },
  {
   "id": "855d5f68-298d-5f4e-87b4-3b473af7f9ea",
-  "scriptName": "Пыльно-фиолетовый · 26 Scene: rows",
+  "scriptName": "Lilac Mist · 26 Scene: rows",
   "findRegex": "/⟦r:([^:⟧]*):(\\d+)⟧([^⟦]*)⟦\\/r⟧/g",
   "replaceString": "<div style=\"font-weight:600;color:var(--ib-ta);\">$1</div><div style=\"font-weight:$2;\">$3</div>",
   "trimStrings": [],
@@ -447,7 +447,7 @@
  },
  {
   "id": "06111bb5-fff0-5ae8-bc80-a4a63cb09182",
-  "scriptName": "Пыльно-фиолетовый · 27 Lists: split items",
+  "scriptName": "Lilac Mist · 27 Lists: split items",
   "findRegex": "/(?:;\\s+|\\s*\\n\\s*(?:[-•]\\s*)?)(?![^()⟦⟧]*\\))(?=[^⟦⟧]*⟦\\/C⟧)|,\\s+(?![^()⟦⟧]*\\))(?!(?:котор\\S*|когда|чтобы|если|что|где|но|а|как|пока|хотя|who|which|where|when|but|if|because)\\s)(?=[^⟦⟧;\\n]*⟦\\/C⟧)(?<=⟦C[^⟧]*⟧[^⟦⟧;\\n]*)/g",
   "replaceString": "</div> <div style=\"display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);\">",
   "trimStrings": [],
@@ -464,7 +464,7 @@
  },
  {
   "id": "ac36ae17-82ed-5808-9137-d8c3e2eb438a",
-  "scriptName": "Пыльно-фиолетовый · 28 Lists: notes in brackets",
+  "scriptName": "Lilac Mist · 28 Lists: notes in brackets",
   "findRegex": "/\\s*\\((?!--)([^()⟦⟧]*)\\)(?=[^⟦⟧]*⟦\\/C⟧)/g",
   "replaceString": " <span style=\"color:var(--ib-soft);font-size:.92em;\">$1</span>",
   "trimStrings": [],
@@ -481,7 +481,7 @@
  },
  {
   "id": "2b5f3f45-497d-5db2-af36-4520adb95546",
-  "scriptName": "Пыльно-фиолетовый · 29 Skills: notes in brackets",
+  "scriptName": "Lilac Mist · 29 Skills: notes in brackets",
   "findRegex": "/\\(([^()⟦⟧]*)\\)(?=[^⟦⟧]*⟦\\/V⟧)/g",
   "replaceString": "<span style=\"color:var(--ib-soft);opacity:.85;\">($1)</span>",
   "trimStrings": [],
@@ -498,7 +498,7 @@
  },
  {
   "id": "775d9016-d281-55cc-b797-7ba6a1dd6551",
-  "scriptName": "Пыльно-фиолетовый · 30 Bars: cm and ml",
+  "scriptName": "Lilac Mist · 30 Bars: cm and ml",
   "findRegex": "/⟦M:([^⟧]*)⟧\\s*(\\d+(?:\\.\\d+)?)\\s*(cm|см|ml|мл)\\s*(?:\\/|out\\s+of|из)\\s*(\\d+(?:\\.\\d+)?)\\s*(?:cm|см|ml|мл)\\s*(?:\\(([^⟦]*)\\)|([^⟦]*?))\\s*⟦\\/M⟧/gi",
   "replaceString": "<div style=\"flex:1 1 190px;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"display:flex;align-items:center;gap:10px;\"><span style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 / $4 * 100%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b>$2 / $4 $3</b></div><div>$5$6</div></div>",
   "trimStrings": [],
@@ -515,7 +515,7 @@
  },
  {
   "id": "58fff08f-757e-55f6-a119-4d59c9670a2b",
-  "scriptName": "Пыльно-фиолетовый · 31 Bars",
+  "scriptName": "Lilac Mist · 31 Bars",
   "findRegex": "/⟦M:([^⟧]*)⟧\\s*(?:(\\d{1,3})(?!\\d)\\s*%?\\s*(?:\\/\\s*100\\s*%?)?\\s*(?:[-–—:,]\\s*)?)?(?:\\(([^⟦]*)\\)|([^⟦]*?))\\s*⟦\\/M⟧/g",
   "replaceString": "<div style=\"flex:1 1 190px;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"display:flex;align-items:center;gap:10px;\"><span style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 * 1%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b>$2</b></div><div>$3$4</div></div>",
   "trimStrings": [],
@@ -532,7 +532,7 @@
  },
  {
   "id": "eb0355f9-428e-5021-9d83-7267daf0b12c",
-  "scriptName": "Пыльно-фиолетовый · 32 Relationship: bars",
+  "scriptName": "Lilac Mist · 32 Relationship: bars",
   "findRegex": "/\\s*((?:Trust|Love|Desire|Hostility|Jealousy)[^:\\n⟦⟧]{0,30}?)\\s*:\\s*\\[?\\s*(\\d{1,3})\\s*%?\\s*\\]?[ \\t]*(?:[-–—:][ \\t]*)?\\[?([^\\]\\n(;⟦]*?)\\]?[ \\t]*(?:\\([ \\t]*\\3[ \\t.!…]*\\)|\\(((?:(?!\\)\\s*;?\\s*(?:Trust|Love|Desire|Hostility|Jealousy|Current)[^:\\n⟦⟧\\[\\]()]{0,30}:)[^\\n⟦])*)\\))?[ \\t]*;?(?=\\s*(?:\\n|⟦|(?:Trust|Love|Desire|Hostility|Jealousy|Current)[^:\\n⟦⟧\\[\\]()]{0,30}:))(?=[^⟦⟧]*⟦\\/R⟧)/gi",
   "replaceString": "<div style=\"display:flex;flex-wrap:wrap;gap:0 12px;margin-top:3px;\"><span style=\"flex:0 0 226px;display:flex;align-items:center;gap:9px;height:1.5em;\"><span style=\"flex:none;width:122px;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 * 1%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b style=\"flex:none;width:2.6em;\">$2%</b></span><span style=\"flex:1 1 250px;min-width:0;\"><b>$3.</b> $4</span></div>",
   "trimStrings": [],
@@ -549,7 +549,7 @@
  },
  {
   "id": "3e203378-7249-51ca-9638-d91ebbc85928",
-  "scriptName": "Пыльно-фиолетовый · 33 Relationship: dynamic",
+  "scriptName": "Lilac Mist · 33 Relationship: dynamic",
   "findRegex": "/\\s*Current Dynamic\\s*:\\s*\\[?([^\\]⟦]*?)\\]?\\s*(?=⟦\\/R⟧)/gi",
   "replaceString": "<div style=\"margin-top:4px;color:var(--ib-soft);\">$1</div>",
   "trimStrings": [],
@@ -566,7 +566,7 @@
  },
  {
   "id": "bef465f5-0e9c-5283-ae21-4a2e20dab17c",
-  "scriptName": "Пыльно-фиолетовый · 34 Cycle: ring",
+  "scriptName": "Lilac Mist · 34 Cycle: ring",
   "findRegex": "/⟦L:Cycle⟧⟦Y⟧\\s*(?:Day|Week)\\s*:\\s*((\\d{1,3})(?:\\s*\\+\\s*\\d)?)\\s*\\/\\s*([1-9]\\d*)\\s*[,;]?\\s*([^;(⟦]*?)\\s*(?:\\(([^;⟦]*)\\))?\\s*(?:;\\s*Pregnancy\\s*:\\s*(?:беременна\\s+\\2\\s+недел\\S*\\s+и\\s+\\d\\s+д\\S+\\s*(?=[^;⟦\\s]))?([^⟦]*?)\\s*)?(?:;\\s*Risk\\s*:\\s*([^⟦]*?)\\s*)?⟦\\/Y⟧⟦\\/L⟧/gi",
   "replaceString": "<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);display:flex;align-items:center;gap:14px;\"><div style=\"flex:none;width:62px;height:62px;border-radius:50%;padding:4px;box-sizing:border-box;background:conic-gradient(var(--ib-a) calc($2 / $3 * 100%),color-mix(in srgb,var(--ib-ink) 18%,transparent) 0);\"><div style=\"display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;border-radius:50%;background:var(--ib-bg);line-height:1.1;\"><b style=\"font-size:1.15em;\">$1</b><span style=\"font-size:.84em;color:var(--ib-soft);\">/ $3</span></div></div><div style=\"min-width:0;flex:1;\"><div style=\"font-weight:600;color:var(--ib-ta);padding-bottom:4px;margin-bottom:5px;border-bottom:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\">Cycle</div><b>$4</b> &ensp;$5<br>⟦k:Pregnancy⟧$6⟦/k⟧ &ensp; ⟦k:Risk⟧$7⟦/k⟧</div></div>",
   "trimStrings": [],
@@ -583,7 +583,7 @@
  },
  {
   "id": "44dcf56e-534d-50f8-961d-77c48f2b22d2",
-  "scriptName": "Пыльно-фиолетовый · 35 Cycle: pregnancy and risk",
+  "scriptName": "Lilac Mist · 35 Cycle: pregnancy and risk",
   "findRegex": "/⟦k:([^⟧]*)⟧([^⟦]+)⟦\\/k⟧/g",
   "replaceString": "<span style=\"color:var(--ib-soft);\">$1:</span> $2",
   "trimStrings": [],
@@ -600,9 +600,9 @@
  },
  {
   "id": "8b54d1ea-5927-55d8-ac12-44031fca5ed3",
-  "scriptName": "Пыльно-фиолетовый · 35 Char stats",
+  "scriptName": "Lilac Mist · 35 Char stats",
   "findRegex": "/⟦cov:0⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #3C2C38 0%, #53404E 52%, #3C2C38 100%); border: 1px solid rgba(201,156,170,0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(201,156,170,0.18), 0 0 26px rgba(201,156,170,0.10), inset 0 0 18px rgba(239,227,222,0.06);\"> <summary style=\" background-color: #241C23; background-image: radial-gradient(circle at 82% 20%, rgba(201,156,170,0.14) 0%, rgba(201,156,170,0) 38%), linear-gradient(90deg, #241C23 0%, #3C2C38 43%, #53404E 70%, #241C23 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #EFE3DE; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(239,227,222,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(201,156,170,0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(201,156,170,0.055), inset 105px 0 95px rgba(201,156,170,0.04); \"> <span> <span style=\"color: #DDB1BC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(221,177,188,0.30));\">✧</span> Character stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #EFE3DE;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(36, 28, 35, 0.52), rgba(36, 28, 35, 0.52)); color: #EFE3DE; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#292537,#40374F 55%,#504560); border: 1px solid rgba(201,156,170,0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(201,156,170,0.18), 0 0 26px rgba(201,156,170,0.10), inset 0 0 18px rgba(239,227,222,0.06);\"> <summary style=\" background-color: #241C23; background-image: radial-gradient(circle at 82% 20%, rgba(201,156,170,0.14) 0%, rgba(201,156,170,0) 38%), linear-gradient(100deg,#292537,#504560 48%,#74618B 83%,#504560); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #EFE3DE; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(239,227,222,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(201,156,170,0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(201,156,170,0.055), inset 105px 0 95px rgba(201,156,170,0.04); \"> <span> <span style=\"color: #DDB1BC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(221,177,188,0.30));\">✧</span> Character stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #EFE3DE;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #EFE3DE; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -617,9 +617,9 @@
  },
  {
   "id": "4dc9e4c6-d48f-5809-aa82-acaed723d29d",
-  "scriptName": "Пыльно-фиолетовый · 35 User stats",
+  "scriptName": "Lilac Mist · 35 User stats",
   "findRegex": "/⟦cov:1⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #3C2C38 0%, #53404E 52%, #3C2C38 100%); border: 1px solid rgba(201,156,170,0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(201,156,170,0.18), 0 0 26px rgba(201,156,170,0.10), inset 0 0 18px rgba(239,227,222,0.06);\"> <summary style=\" background-color: #241C23; background-image: radial-gradient(circle at 82% 20%, rgba(201,156,170,0.14) 0%, rgba(201,156,170,0) 38%), linear-gradient(90deg, #241C23 0%, #3C2C38 43%, #53404E 70%, #241C23 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #EFE3DE; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(239,227,222,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(201,156,170,0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(201,156,170,0.055), inset 105px 0 95px rgba(201,156,170,0.04); \"> <span> <span style=\"color: #DDB1BC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(221,177,188,0.30));\">✧</span> {{user}}'s Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #EFE3DE;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(36, 28, 35, 0.52), rgba(36, 28, 35, 0.52)); color: #EFE3DE; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#292537,#40374F 55%,#504560); border: 1px solid rgba(201,156,170,0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(201,156,170,0.18), 0 0 26px rgba(201,156,170,0.10), inset 0 0 18px rgba(239,227,222,0.06);\"> <summary style=\" background-color: #241C23; background-image: radial-gradient(circle at 82% 20%, rgba(201,156,170,0.14) 0%, rgba(201,156,170,0) 38%), linear-gradient(100deg,#292537,#504560 48%,#74618B 83%,#504560); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #EFE3DE; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(239,227,222,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(201,156,170,0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(201,156,170,0.055), inset 105px 0 95px rgba(201,156,170,0.04); \"> <span> <span style=\"color: #DDB1BC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(221,177,188,0.30));\">✧</span> {{user}}'s Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #EFE3DE;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #EFE3DE; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -634,9 +634,9 @@
  },
  {
   "id": "74d6ddf2-b5c5-50c8-aaf3-46beae98fed1",
-  "scriptName": "Пыльно-фиолетовый · 35 General stats",
+  "scriptName": "Lilac Mist · 35 General stats",
   "findRegex": "/⟦cov:2⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #3C2C38 0%, #53404E 52%, #3C2C38 100%); border: 1px solid rgba(201,156,170,0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(201,156,170,0.18), 0 0 26px rgba(201,156,170,0.10), inset 0 0 18px rgba(239,227,222,0.06);\"> <summary style=\" background-color: #241C23; background-image: radial-gradient(circle at 82% 20%, rgba(201,156,170,0.14) 0%, rgba(201,156,170,0) 38%), linear-gradient(90deg, #241C23 0%, #3C2C38 43%, #53404E 70%, #241C23 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #EFE3DE; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(239,227,222,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(201,156,170,0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(201,156,170,0.055), inset 105px 0 95px rgba(201,156,170,0.04); \"> <span> <span style=\"color: #DDB1BC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(221,177,188,0.30));\">✧</span> General Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #EFE3DE;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(36, 28, 35, 0.52), rgba(36, 28, 35, 0.52)); color: #EFE3DE; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#292537,#40374F 55%,#504560); border: 1px solid rgba(201,156,170,0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(201,156,170,0.18), 0 0 26px rgba(201,156,170,0.10), inset 0 0 18px rgba(239,227,222,0.06);\"> <summary style=\" background-color: #241C23; background-image: radial-gradient(circle at 82% 20%, rgba(201,156,170,0.14) 0%, rgba(201,156,170,0) 38%), linear-gradient(100deg,#292537,#504560 48%,#74618B 83%,#504560); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #EFE3DE; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(239,227,222,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(201,156,170,0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(201,156,170,0.055), inset 105px 0 95px rgba(201,156,170,0.04); \"> <span> <span style=\"color: #DDB1BC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(221,177,188,0.30));\">✧</span> General Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #EFE3DE;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #EFE3DE; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -651,9 +651,9 @@
  },
  {
   "id": "ab4034b3-0ead-57d6-949e-af73ac139add",
-  "scriptName": "Пыльно-фиолетовый · 35 User horny",
+  "scriptName": "Lilac Mist · 35 User horny",
   "findRegex": "/⟦cov:3⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #3C2C38 0%, #53404E 52%, #3C2C38 100%); border: 1px solid rgba(201,156,170,0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(201,156,170,0.18), 0 0 26px rgba(201,156,170,0.10), inset 0 0 18px rgba(239,227,222,0.06);\"> <summary style=\" background-color: #241C23; background-image: radial-gradient(circle at 82% 20%, rgba(201,156,170,0.14) 0%, rgba(201,156,170,0) 38%), linear-gradient(90deg, #241C23 0%, #3C2C38 43%, #53404E 70%, #241C23 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #EFE3DE; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(239,227,222,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(201,156,170,0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(201,156,170,0.055), inset 105px 0 95px rgba(201,156,170,0.04); \"> <span> <span style=\"color: #DDB1BC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(221,177,188,0.30));\">❤️</span> {{user}}'s Horny Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #EFE3DE;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(36, 28, 35, 0.52), rgba(36, 28, 35, 0.52)); color: #EFE3DE; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#292537,#40374F 55%,#504560); border: 1px solid rgba(201,156,170,0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(201,156,170,0.18), 0 0 26px rgba(201,156,170,0.10), inset 0 0 18px rgba(239,227,222,0.06);\"> <summary style=\" background-color: #241C23; background-image: radial-gradient(circle at 82% 20%, rgba(201,156,170,0.14) 0%, rgba(201,156,170,0) 38%), linear-gradient(100deg,#292537,#504560 48%,#74618B 83%,#504560); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #EFE3DE; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(239,227,222,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(201,156,170,0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(201,156,170,0.055), inset 105px 0 95px rgba(201,156,170,0.04); \"> <span> <span style=\"color: #DDB1BC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(221,177,188,0.30));\">❤️</span> {{user}}'s Horny Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #EFE3DE;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #EFE3DE; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -668,9 +668,9 @@
  },
  {
   "id": "be35b5a3-1177-5bc8-bd3d-d07f198f1786",
-  "scriptName": "Пыльно-фиолетовый · 35 Chat horny",
+  "scriptName": "Lilac Mist · 35 Chat horny",
   "findRegex": "/⟦cov:4⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #3C2C38 0%, #53404E 52%, #3C2C38 100%); border: 1px solid rgba(201,156,170,0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(201,156,170,0.18), 0 0 26px rgba(201,156,170,0.10), inset 0 0 18px rgba(239,227,222,0.06);\"> <summary style=\" background-color: #241C23; background-image: radial-gradient(circle at 82% 20%, rgba(201,156,170,0.14) 0%, rgba(201,156,170,0) 38%), linear-gradient(90deg, #241C23 0%, #3C2C38 43%, #53404E 70%, #241C23 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #EFE3DE; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(239,227,222,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(201,156,170,0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(201,156,170,0.055), inset 105px 0 95px rgba(201,156,170,0.04); \"> <span> <span style=\"color: #E8C2CB; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(232,194,203,0.28));\">❤️</span> Character horny stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #EFE3DE;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(36, 28, 35, 0.52), rgba(36, 28, 35, 0.52)); color: #EFE3DE; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#292537,#40374F 55%,#504560); border: 1px solid rgba(201,156,170,0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(201,156,170,0.18), 0 0 26px rgba(201,156,170,0.10), inset 0 0 18px rgba(239,227,222,0.06);\"> <summary style=\" background-color: #241C23; background-image: radial-gradient(circle at 82% 20%, rgba(201,156,170,0.14) 0%, rgba(201,156,170,0) 38%), linear-gradient(100deg,#292537,#504560 48%,#74618B 83%,#504560); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #EFE3DE; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(239,227,222,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(201,156,170,0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(201,156,170,0.055), inset 105px 0 95px rgba(201,156,170,0.04); \"> <span> <span style=\"color: #E8C2CB; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(232,194,203,0.28));\">❤️</span> Character horny stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #EFE3DE;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #EFE3DE; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -685,9 +685,9 @@
  },
  {
   "id": "95ed4e27-d957-527b-a20f-b34fac709c53",
-  "scriptName": "Пыльно-фиолетовый · 35 Ext",
+  "scriptName": "Lilac Mist · 35 Ext",
   "findRegex": "/⟦cov:5⟧/g",
-  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #3C2C38 0%, #53404E 52%, #3C2C38 100%); border: 1px solid rgba(201,156,170,0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(201,156,170,0.18), 0 0 26px rgba(201,156,170,0.10), inset 0 0 18px rgba(239,227,222,0.06);\"> <summary style=\" background-color: #241C23; background-image: radial-gradient(circle at 82% 20%, rgba(201,156,170,0.14) 0%, rgba(201,156,170,0) 38%), linear-gradient(90deg, #241C23 0%, #3C2C38 43%, #53404E 70%, #241C23 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #EFE3DE; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(239,227,222,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(201,156,170,0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(201,156,170,0.055), inset 105px 0 95px rgba(201,156,170,0.04); \"> <span> <span style=\"color: #DDB1BC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(221,177,188,0.30));\">✦</span> EXT Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #EFE3DE;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(36, 28, 35, 0.52), rgba(36, 28, 35, 0.52)); color: #EFE3DE; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:linear-gradient(105deg,#ffffff0b,#ffffff14);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg,#292537,#40374F 55%,#504560); border: 1px solid rgba(201,156,170,0.55); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(201,156,170,0.18), 0 0 26px rgba(201,156,170,0.10), inset 0 0 18px rgba(239,227,222,0.06);\"> <summary style=\" background-color: #241C23; background-image: radial-gradient(circle at 82% 20%, rgba(201,156,170,0.14) 0%, rgba(201,156,170,0) 38%), linear-gradient(100deg,#292537,#504560 48%,#74618B 83%,#504560); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #EFE3DE; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(239,227,222,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(201,156,170,0.28); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(201,156,170,0.055), inset 105px 0 95px rgba(201,156,170,0.04); \"> <span> <span style=\"color: #DDB1BC; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(221,177,188,0.30));\">✦</span> EXT Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #EFE3DE;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(160deg,#00000018,#00000030); color: #EFE3DE; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
   "trimStrings": [],
   "placement": [
    2
@@ -702,7 +702,7 @@
  },
  {
   "id": "6773146c-f834-58ca-ba48-865696635cea",
-  "scriptName": "Пыльно-фиолетовый · 37 Style: section",
+  "scriptName": "Lilac Mist · 37 Style: section",
   "findRegex": "/⟦L:([^⟧]*)⟧/g",
   "replaceString": "<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);padding-bottom:4px;margin-bottom:5px;border-bottom:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\">$1</div>",
   "trimStrings": [],
@@ -719,7 +719,7 @@
  },
  {
   "id": "e27c05a3-dad8-54e9-ac29-f7512ca45f10",
-  "scriptName": "Пыльно-фиолетовый · 38 Style: list items and scene footer",
+  "scriptName": "Lilac Mist · 38 Style: list items and scene footer",
   "findRegex": "/⟦(?:C|lo)\\|([^⟧]*)⟧/g",
   "replaceString": "<div style=\"$1\">",
   "trimStrings": [],
@@ -736,7 +736,7 @@
  },
  {
   "id": "7ccdd8ac-c300-555d-ab38-e81b275cbc66",
-  "scriptName": "Пыльно-фиолетовый · 39 Style: close tags",
+  "scriptName": "Lilac Mist · 39 Style: close tags",
   "findRegex": "/⟦\\/(?:L|C|lo)⟧/g",
   "replaceString": "</div>",
   "trimStrings": [],
@@ -753,7 +753,7 @@
  },
  {
   "id": "f5232958-ed7e-5f47-a40a-e7487baf39e0",
-  "scriptName": "Пыльно-фиолетовый · 40 Line breaks",
+  "scriptName": "Lilac Mist · 40 Line breaks",
   "findRegex": "/\\s*\\n\\s*(?=(?:(?!⟦B⟧)[\\s\\S])*?⟦\\/B⟧)/g",
   "replaceString": "<br>",
   "trimStrings": [],
@@ -770,7 +770,7 @@
  },
  {
   "id": "51a860c3-eb04-57ea-bb32-c246144690be",
-  "scriptName": "Пыльно-фиолетовый · 41 Remove markers",
+  "scriptName": "Lilac Mist · 41 Remove markers",
   "findRegex": "/⟦[^⟧]*⟧/g",
   "replaceString": "",
   "trimStrings": [],
@@ -787,9 +787,9 @@
  },
  {
   "id": "5721353b-7489-58ff-b9b9-f67ffde6a7d5",
-  "scriptName": "Пыльно-фиолетовый · 42 PALETTE",
+  "scriptName": "Lilac Mist · 42 PALETTE",
   "findRegex": "/IB_PALETTE/g",
-  "replaceString": "--ib-a:#C99CAA;--ib-b:#E7D6D2;--ib-ink:#F8F0EC;--ib-bg:#3C2C38;--ib-bg2:#3C2C38",
+  "replaceString": "--ib-a:#C5AFDF;--ib-b:#E5D6F1;--ib-ink:#F7F1FF;--ib-bg:#292537;--ib-bg2:#504560",
   "trimStrings": [],
   "placement": [
    2

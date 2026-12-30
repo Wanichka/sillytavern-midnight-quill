@@ -1,1 +1,296 @@
-const palettes=[["Light blue", "Green", "Brown", "Unusual", "Pink & purple", "Blue", "Warm", "Black"], ["Голубые", "Зелёные", "Коричневые", "Необычные", "Розовые и фиолетовые", "Синий", "Тёплые", "Чёрные"]], collection=[{"id": "deep-glow", "name": ["Deep glow", "Глубинное свечение"], "folder": 0, "images": [], "count": 47}, {"id": "turquoise", "name": ["Turquoise", "Голубо-зелёный"], "folder": 0, "images": [], "count": 47}, {"id": "sea-cliff", "name": ["Sea cliff", "Морской утёс"], "folder": 0, "images": [], "count": 47}, {"id": "rosewood", "name": ["Rosewood", "Древесно-розовый"], "folder": 1, "images": [], "count": 47}, {"id": "emerald-silver", "name": ["Emerald & silver", "Изумрудно-серебряный"], "folder": 1, "images": [], "count": 47}, {"id": "woodland-violet", "name": ["Woodland violet", "Коричнево-зелёный с фиолетовым"], "folder": 1, "images": [], "count": 47}, {"id": "moss-bark", "name": ["Moss & bark", "Коричнево-зелёный"], "folder": 1, "images": [], "count": 47}, {"id": "forest-aurora", "name": ["Forest aurora", "Лесное северное сияние"], "folder": 1, "images": [], "count": 47}, {"id": "olive-gold", "name": ["Olive & gold", "Оливковый и золотой"], "folder": 1, "images": [], "count": 47}, {"id": "koi-pond", "name": ["Koi pond", "Пруд с кои"], "folder": 1, "images": [], "count": 47}, {"id": "summer-coffee", "name": ["Summer coffee", "Летний кофе"], "folder": 2, "images": [], "count": 47}, {"id": "cosmos", "name": ["Cosmos", "Космический"], "folder": 3, "images": [], "count": 42}, {"id": "another-pink", "name": ["Another pink", "Ещё один розовый"], "folder": 4, "images": [], "count": 47}, {"id": "dusty-violet", "name": ["Dusty violet", "Пыльно-фиолетовый"], "folder": 4, "images": [], "count": 47}, {"id": "cosmos-soft-glow", "name": ["Cosmos · soft glow", "Космический · мягкое свечение"], "folder": 4, "images": [], "count": 47}, {"id": "dusty-rose", "name": ["Dusty rose", "Пыльно-розовый"], "folder": 4, "images": [], "count": 47}, {"id": "cherry-blossom", "name": ["Cherry blossom", "С сакурой"], "folder": 4, "images": [], "count": 47}, {"id": "violet-rose", "name": ["Violet rose", "Фиолетово-розовый"], "folder": 4, "images": [], "count": 47}, {"id": "lilac", "name": ["Lilac", "Фиолетово-сиреневый"], "folder": 4, "images": [], "count": 47}, {"id": "plum-rose", "name": ["Plum rose", "Сливово-розовый"], "folder": 4, "images": [], "count": 47}, {"id": "dark-violet", "name": ["Dark violet", "Тёмный фиолетовый"], "folder": 4, "images": [], "count": 47}, {"id": "pink-violet", "name": ["Pink violet", "Розово-фиолетовый"], "folder": 4, "images": [], "count": 47}, {"id": "coral-reef", "name": ["Coral reef", "Коралловый риф"], "folder": 5, "images": [], "count": 47}, {"id": "golden-coffee", "name": ["Golden coffee", "Кофейно-золотой"], "folder": 6, "images": [], "count": 47}, {"id": "black-red", "name": ["Black & red", "Чёрно-красный"], "folder": 7, "images": [], "count": 47}]
+const palettes=[["Light blue", "Green", "Brown", "Unusual", "Pink & purple", "Blue", "Warm", "Black"], ["Голубые", "Зелёные", "Коричневые", "Необычные", "Розовые и фиолетовые", "Синий", "Тёплые", "Чёрные"]], collection=[
+ {
+  "id": "deep-glow",
+  "name": [
+   "Abyssal Glow",
+   "Глубинное свечение"
+  ],
+  "folder": 0,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Deep glow",
+   "Глубинное свечение"
+  ]
+ },
+ {
+  "id": "turquoise",
+  "name": [
+   "Sea Glass",
+   "Морское стекло"
+  ],
+  "folder": 0,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Turquoise",
+   "Голубо-зелёный"
+  ]
+ },
+ {
+  "id": "sea-cliff",
+  "name": [
+   "Sea Cliff",
+   "Морской утёс"
+  ],
+  "folder": 0,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Sea cliff",
+   "Морской утёс"
+  ]
+ },
+ {
+  "id": "rosewood",
+  "name": [
+   "Rosewood",
+   "Палисандр"
+  ],
+  "folder": 1,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Rosewood",
+   "Древесно-розовый"
+  ]
+ },
+ {
+  "id": "emerald-silver",
+  "name": [
+   "Silver Fir",
+   "Серебряная пихта"
+  ],
+  "folder": 1,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Emerald & silver",
+   "Изумрудно-серебряный"
+  ]
+ },
+ {
+  "id": "woodland-violet",
+  "name": [
+   "Woodland Violet",
+   "Лесная фиалка"
+  ],
+  "folder": 1,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Woodland violet",
+   "Коричнево-зелёный с фиолетовым"
+  ]
+ },
+ {
+  "id": "forest-aurora",
+  "name": [
+   "Forest Aurora",
+   "Лесное северное сияние"
+  ],
+  "folder": 1,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Forest aurora",
+   "Лесное северное сияние"
+  ]
+ },
+ {
+  "id": "olive-gold",
+  "name": [
+   "Olive Grove",
+   "Оливковая роща"
+  ],
+  "folder": 1,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Olive & gold",
+   "Оливковый и золотой"
+  ]
+ },
+ {
+  "id": "koi-pond",
+  "name": [
+   "Koi Pond",
+   "Пруд с кои"
+  ],
+  "folder": 1,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Koi pond",
+   "Пруд с кои"
+  ]
+ },
+ {
+  "id": "summer-coffee",
+  "name": [
+   "Summer Coffee",
+   "Летний кофе"
+  ],
+  "folder": 2,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Summer coffee",
+   "Летний кофе"
+  ]
+ },
+ {
+  "id": "cosmos",
+  "name": [
+   "Cosmos",
+   "Космос"
+  ],
+  "folder": 3,
+  "images": [],
+  "count": 42,
+  "aliases": [
+   "Cosmos",
+   "Космический"
+  ]
+ },
+ {
+  "id": "dusty-violet",
+  "name": [
+   "Lilac Mist",
+   "Сиреневая дымка"
+  ],
+  "folder": 4,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Dusty violet",
+   "Пыльно-фиолетовый"
+  ]
+ },
+ {
+  "id": "cosmos-soft-glow",
+  "name": [
+   "Stardust",
+   "Звёздная пыль"
+  ],
+  "folder": 4,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Cosmos · soft glow",
+   "Космический · мягкое свечение"
+  ]
+ },
+ {
+  "id": "dusty-rose",
+  "name": [
+   "Dusty Rose",
+   "Пыльная роза"
+  ],
+  "folder": 4,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Dusty rose",
+   "Пыльно-розовый"
+  ]
+ },
+ {
+  "id": "cherry-blossom",
+  "name": [
+   "Cherry Blossom",
+   "Цветение сакуры"
+  ],
+  "folder": 4,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Cherry blossom",
+   "С сакурой"
+  ]
+ },
+ {
+  "id": "violet-rose",
+  "name": [
+   "Wild Orchid",
+   "Дикая орхидея"
+  ],
+  "folder": 4,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Violet rose",
+   "Фиолетово-розовый"
+  ]
+ },
+ {
+  "id": "lilac",
+  "name": [
+   "Amethyst",
+   "Аметист"
+  ],
+  "folder": 4,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Lilac",
+   "Фиолетово-сиреневый"
+  ]
+ },
+ {
+  "id": "dark-violet",
+  "name": [
+   "Midnight Iris",
+   "Полуночный ирис"
+  ],
+  "folder": 4,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Dark violet",
+   "Тёмный фиолетовый"
+  ]
+ },
+ {
+  "id": "coral-reef",
+  "name": [
+   "Coral Reef",
+   "Коралловый риф"
+  ],
+  "folder": 5,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Coral reef",
+   "Коралловый риф"
+  ]
+ },
+ {
+  "id": "golden-coffee",
+  "name": [
+   "Amber Mocha",
+   "Янтарный мокко"
+  ],
+  "folder": 6,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Golden coffee",
+   "Кофейно-золотой"
+  ]
+ },
+ {
+  "id": "black-red",
+  "name": [
+   "Blood Moon",
+   "Кровавая луна"
+  ],
+  "folder": 7,
+  "images": [],
+  "count": 47,
+  "aliases": [
+   "Black & red",
+   "Чёрно-красный"
+  ]
+ }
+]
