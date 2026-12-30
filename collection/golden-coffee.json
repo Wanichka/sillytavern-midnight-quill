@@ -1,578 +1,805 @@
 [
-    {
-        "id": "f359e4b5-e658-42dc-b1d4-df16221907a0",
-        "scriptName": "Hide thinking gemini",
-        "findRegex": "<thinking>[\\s\\S]*?<\\/thinking>",
-        "replaceString": "",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": true,
-        "markdownOnly": false,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "f438e672-210f-4af3-81b2-c898c21c3521",
-        "scriptName": "User stats ",
-        "findRegex": "<user_stats>",
-        "replaceString": "<details style=\"\n    background: linear-gradient(135deg, #4A231A 0%, #5A2A1F 52%, #4A231A 100%);\n    border: 1px solid rgba(168, 106, 58, 0.7);\n    border-radius: 12px; \n    margin-bottom: 10px; \n    overflow: hidden;\n    box-shadow: 0 0 12px rgba(168,106,58,0.18), 0 0 26px rgba(168,106,58,0.08), inset 0 0 18px rgba(232,216,188,0.04);\">\n  <summary style=\"\n    background-color: #3A1C14;\n    background-image:\n    radial-gradient(circle at 82% 20%, rgba(168,106,58,0.14) 0%, rgba(168,106,58,0) 38%),\n    linear-gradient(90deg, #3A1C14 0%, #4A231A 43%, #5A2A1F 70%, #3A1C14 100%);\n    background-repeat: no-repeat, no-repeat;\n    background-size: 100% 100%, 100% 100%;\n    background-position: 0 0, 0 0;\n    color: #E8D8BC;\n    padding: 10px 12px;\n    font-weight: bold;\n    font-size: 0.95em;\n    font-family: 'Georgia', serif;\n    letter-spacing: 0.03em;\n    text-shadow: 0 0 8px rgba(232,216,188,0.18);\n    cursor: pointer;\n    list-style: none;\n    border-bottom: 1px solid rgba(168, 106, 58, 0.35);\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n    margin: 0;\n    box-shadow: inset -135px 0 105px rgba(168,106,58,0.055), inset 105px 0 95px rgba(168,106,58,0.04);\n  \">\n<span>\n        <span style=\"color: #D6A85F; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(214,168,95,0.35));\">✧</span> \n        {{user}}'s Stats\n</span>\n    <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8D8BC;\">▼</span>\n  </summary>\n  \n  <div style=\"\n    padding: 0 10px 10px 10px; \n    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2));\n    color: #E8D8BC;\n    display: flow-root;\n  \">",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "af5b9e81-238f-4f6c-a055-af7d98f53bd9",
-        "scriptName": "User horny",
-        "findRegex": "<user_horny>",
-        "replaceString": "<details style=\"\n    background: linear-gradient(135deg, #4A231A 0%, #5A2A1F 52%, #4A231A 100%);\n    border: 1px solid rgba(168, 106, 58, 0.7);\n    border-radius: 12px; \n    margin-bottom: 10px; \n    overflow: hidden;\n    box-shadow: 0 0 12px rgba(168,106,58,0.18), 0 0 26px rgba(168,106,58,0.08), inset 0 0 18px rgba(232,216,188,0.04);\">\n  <summary style=\"\n    background-color: #3A1C14;\n    background-image:\n    radial-gradient(circle at 82% 20%, rgba(168,106,58,0.14) 0%, rgba(168,106,58,0) 38%),\n    linear-gradient(90deg, #3A1C14 0%, #4A231A 43%, #5A2A1F 70%, #3A1C14 100%);\n    background-repeat: no-repeat, no-repeat;\n    background-size: 100% 100%, 100% 100%;\n    background-position: 0 0, 0 0;\n    color: #E8D8BC;\n    padding: 10px 12px;\n    font-weight: bold;\n    font-size: 0.95em;\n    font-family: 'Georgia', serif;\n    letter-spacing: 0.03em;\n    text-shadow: 0 0 8px rgba(232,216,188,0.18);\n    cursor: pointer;\n    list-style: none;\n    border-bottom: 1px solid rgba(168, 106, 58, 0.35);\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n    margin: 0;\n    box-shadow: inset -135px 0 105px rgba(168,106,58,0.055), inset 105px 0 95px rgba(168,106,58,0.04);\n  \">\n    <span>\n        <span style=\"color: #D6A85F; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(214,168,95,0.35));\">❤️</span> \n        {{user}}'s Horny Stats\n    </span>\n    <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8D8BC;\">▼</span>\n  </summary>\n\n  <div style=\"\n    padding: 0 10px 10px 10px; \n    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2));\n    color: #E8D8BC;\n    display: flow-root;\n  \">",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "14dd8a29-c291-4525-a5b7-ba0672cee7e2",
-        "scriptName": "General stats",
-        "findRegex": "<general_stats>",
-        "replaceString": "<details style=\"\n    background: linear-gradient(135deg, #4A231A 0%, #5A2A1F 52%, #4A231A 100%);\n    border: 1px solid rgba(168, 106, 58, 0.7);\n    border-radius: 12px; \n    margin-bottom: 10px; \n    overflow: hidden;\n    box-shadow: 0 0 12px rgba(168,106,58,0.18), 0 0 26px rgba(168,106,58,0.08), inset 0 0 18px rgba(232,216,188,0.04);\">\n  <summary style=\"\n    background-color: #3A1C14;\n    background-image:\n    radial-gradient(circle at 82% 20%, rgba(168,106,58,0.14) 0%, rgba(168,106,58,0) 38%),\n    linear-gradient(90deg, #3A1C14 0%, #4A231A 43%, #5A2A1F 70%, #3A1C14 100%);\n    background-repeat: no-repeat, no-repeat;\n    background-size: 100% 100%, 100% 100%;\n    background-position: 0 0, 0 0;\n    color: #E8D8BC;\n    padding: 10px 12px;\n    font-weight: bold;\n    font-size: 0.95em;\n    font-family: 'Georgia', serif;\n    letter-spacing: 0.03em;\n    text-shadow: 0 0 8px rgba(232,216,188,0.18);\n    cursor: pointer;\n    list-style: none;\n    border-bottom: 1px solid rgba(168, 106, 58, 0.35);\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n    margin: 0;\n    box-shadow: inset -135px 0 105px rgba(168,106,58,0.055), inset 105px 0 95px rgba(168,106,58,0.04);\n  \">\n    <span>\n        <span style=\"color: #D6A85F; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(214,168,95,0.35));\">✧</span> \n        General Stats\n    </span>\n    <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8D8BC;\">▼</span>\n  </summary>\n\n  <div style=\"\n    padding: 0 10px 10px 10px; \n    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2));\n    color: #E8D8BC;\n    display: flow-root;\n  \">",
-        "trimStrings": [],
-        "placement": [
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "13b4524e-f6e2-4350-abbc-47236fcd0d66",
-        "scriptName": "Char stats",
-        "findRegex": "<char_stats>",
-        "replaceString": "<details style=\"\n    background: linear-gradient(135deg, #4A231A 0%, #5A2A1F 52%, #4A231A 100%);\n    border: 1px solid rgba(168, 106, 58, 0.7);\n    border-radius: 12px; \n    margin-bottom: 10px; \n    overflow: hidden;\n    box-shadow: 0 0 12px rgba(168,106,58,0.18), 0 0 26px rgba(168,106,58,0.08), inset 0 0 18px rgba(232,216,188,0.04);\">\n  <summary style=\"\n    background-color: #3A1C14;\n    background-image:\n    radial-gradient(circle at 82% 20%, rgba(168,106,58,0.14) 0%, rgba(168,106,58,0) 38%),\n    linear-gradient(90deg, #3A1C14 0%, #4A231A 43%, #5A2A1F 70%, #3A1C14 100%);\n    background-repeat: no-repeat, no-repeat;\n    background-size: 100% 100%, 100% 100%;\n    background-position: 0 0, 0 0;\n    color: #E8D8BC;\n    padding: 10px 12px;\n    font-weight: bold;\n    font-size: 0.95em;\n    font-family: 'Georgia', serif;\n    letter-spacing: 0.03em;\n    text-shadow: 0 0 8px rgba(232,216,188,0.18);\n    cursor: pointer;\n    list-style: none;\n    border-bottom: 1px solid rgba(168, 106, 58, 0.35);\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n    margin: 0;\n    box-shadow: inset -135px 0 105px rgba(168,106,58,0.055), inset 105px 0 95px rgba(168,106,58,0.04);\n  \">\n    <span>\n        <span style=\"color: #D6A85F; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(214,168,95,0.35));\">✧</span> \n        Character stats\n    </span>\n    <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8D8BC;\">▼</span>\n  </summary>\n\n  <div style=\"\n    padding: 0 10px 10px 10px; \n    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2));\n    color: #E8D8BC;\n    display: flow-root;\n  \">",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "76c4b509-94be-4c4c-abd2-4cb93c324ebf",
-        "scriptName": "Chat horny",
-        "findRegex": "<char_horny>",
-        "replaceString": "<details style=\"\n    background: linear-gradient(135deg, #4A231A 0%, #5A2A1F 52%, #4A231A 100%);\n    border: 1px solid rgba(168, 106, 58, 0.7);\n    border-radius: 12px; \n    margin-bottom: 10px; \n    overflow: hidden;\n    box-shadow: 0 0 12px rgba(168,106,58,0.18), 0 0 26px rgba(168,106,58,0.08), inset 0 0 18px rgba(232,216,188,0.04);\">\n  <summary style=\"\n    background-color: #3A1C14;\n    background-image:\n    radial-gradient(circle at 82% 20%, rgba(168,106,58,0.14) 0%, rgba(168,106,58,0) 38%),\n    linear-gradient(90deg, #3A1C14 0%, #4A231A 43%, #5A2A1F 70%, #3A1C14 100%);\n    background-repeat: no-repeat, no-repeat;\n    background-size: 100% 100%, 100% 100%;\n    background-position: 0 0, 0 0;\n    color: #E8D8BC;\n    padding: 10px 12px;\n    font-weight: bold;\n    font-size: 0.95em;\n    font-family: 'Georgia', serif;\n    letter-spacing: 0.03em;\n    text-shadow: 0 0 8px rgba(232,216,188,0.18);\n    cursor: pointer;\n    list-style: none;\n    border-bottom: 1px solid rgba(168, 106, 58, 0.35);\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n    margin: 0;\n    box-shadow: inset -135px 0 105px rgba(168,106,58,0.055), inset 105px 0 95px rgba(168,106,58,0.04);\n  \">\n    <span>\n        <span style=\"color: #D85A7F; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(216,90,127,0.35));\">❤️</span> \n        Character horny stats\n    </span>\n    <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8D8BC;\">▼</span>\n  </summary>\n\n  <div style=\"\n    padding: 0 10px 10px 10px; \n    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2));\n    color: #E8D8BC;\n    display: flow-root;\n  \">",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "465ca42a-456c-4a66-9e4f-6306427b0428",
-        "scriptName": "Ext",
-        "findRegex": "<ext_stats>",
-        "replaceString": "<details style=\"\n    background: linear-gradient(135deg, #4A231A 0%, #5A2A1F 52%, #4A231A 100%);\n    border: 1px solid rgba(168, 106, 58, 0.7);\n    border-radius: 12px; \n    margin-bottom: 10px; \n    overflow: hidden;\n    box-shadow: 0 0 12px rgba(168,106,58,0.18), 0 0 26px rgba(168,106,58,0.08), inset 0 0 18px rgba(232,216,188,0.04);\">\n  <summary style=\"\n    background-color: #3A1C14;\n    background-image:\n    radial-gradient(circle at 82% 20%, rgba(168,106,58,0.14) 0%, rgba(168,106,58,0) 38%),\n    linear-gradient(90deg, #3A1C14 0%, #4A231A 43%, #5A2A1F 70%, #3A1C14 100%);\n    background-repeat: no-repeat, no-repeat;\n    background-size: 100% 100%, 100% 100%;\n    background-position: 0 0, 0 0;\n    color: #E8D8BC;\n    padding: 10px 12px;\n    font-weight: bold;\n    font-size: 0.95em;\n    font-family: 'Georgia', serif;\n    letter-spacing: 0.03em;\n    text-shadow: 0 0 8px rgba(232,216,188,0.18);\n    cursor: pointer;\n    list-style: none;\n    border-bottom: 1px solid rgba(168, 106, 58, 0.35);\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n    margin: 0;\n    box-shadow: inset -135px 0 105px rgba(168,106,58,0.055), inset 105px 0 95px rgba(168,106,58,0.04);\n  \">\n    <span>\n        <span style=\"color: #D6A85F; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(214,168,95,0.35));\">✦</span> \n        EXT Stats\n    </span>\n    <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8D8BC;\">▼</span>\n  </summary>\n  \n  <div style=\"\n    padding: 0 10px 10px 10px; \n    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2));\n    color: #E8D8BC;\n    display: flow-root;\n  \">",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "5d6eb64d-03de-41e5-80f9-c29dacf868ef",
-        "scriptName": "Char info",
-        "findRegex": "/<char_info>\\s*([\\s\\S]*?)\\s*</char_info>/gi",
-        "replaceString": "<div style=\"background: linear-gradient(135deg, rgba(58, 28, 20, 0.45), rgba(58, 28, 20, 0.45) 55%, rgba(58, 28, 20, 0.45)); border-left: 3px solid #D6A85F; border-radius: 4px; padding: 8px; margin: 0 0 6px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.2);\">\n    <div style=\"font-weight: bold; color: #E6C57A; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; border-bottom: 1px dashed rgba(168, 106, 58, 0.30); padding-bottom: 4px;\">\n        📋 Appearance\n    </div>\n    <div style=\"color: #E8D8BC; font-size: 0.8rem; line-height: 1.5; white-space: pre-wrap;\">$1</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "90299c7e-9436-4a49-88a8-a0ae33d7ea0f",
-        "scriptName": "Fatigue",
-        "findRegex": "/<fatigue>[\\sㅤ]*(\\d+)[\\sㅤ]*\\/[\\sㅤ]*(\\d+)[\\sㅤ]*(?:\\((.*?)\\))?[\\sㅤ]*</fatigue>/g",
-        "replaceString": "<div style=\"margin-bottom: 6px; position: relative;\">\n    <div style=\"background-color: #3A1E18; border-radius: 6px; height: 20px; width: 100%; position: relative; overflow: hidden; box-shadow: inset 0 1px 3px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);\">\n        <!-- Gradient: Deep Pine to Muted Sage -->\n        <div style=\"width: calc($1 / $2 * 100%); height: 100%; \n            background: linear-gradient(90deg, #9c4221 0%, #ed8936 100%); \n            box-shadow: 0 0 10px rgba(237,137,54,0.80); \n            transition: width 0.3s ease;\">\n        </div>\n        <div style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; justify-content: space-between; align-items: center; padding: 0 8px; font-size: 0.75rem; font-weight: bold; color: #fff; text-shadow: 0 1px 3px #000; box-sizing: border-box; z-index: 2;\">\n            <span style=\"letter-spacing: 0.5px;\">FATIGUE</span>\n            <span>$1 / $2</span>\n        </div>\n    </div>\n    <div style=\"font-size: 0.7rem; color: #C9A57A; text-align: right; margin-top: 1px; font-style: italic; padding-right: 2px;\">$3</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "94c4f95b-2d25-4468-bc0e-0ce3a10c31e2",
-        "scriptName": "Arousal",
-        "findRegex": "/<arousal>[\\sㅤ]*(\\d+)[\\sㅤ]*\\/[\\sㅤ]*(\\d+)[\\sㅤ]*(?:\\((.*?)\\))?[\\sㅤ]*</arousal>/g",
-        "replaceString": "<!-- Container for the whole stat -->\n<div style=\"margin-bottom: 6px; position: relative;\">\n    \n    <!-- The Background Track -->\n    <div style=\"\n        background-color: #3A1E18; \n        border-radius: 6px; \n        height: 20px; \n        width: 100%; \n        position: relative; \n        overflow: hidden; \n        box-shadow: inset 0 1px 3px rgba(0,0,0,0.6);\n        border: 1px solid rgba(255,255,255,0.1);\">\n        \n        <!-- The Actual Bar (Bioluminescent Color) -->\n        <div style=\"\n            width: calc($1 / $2 * 100%); \n            height: 100%; \n            background: linear-gradient(90deg, #b83280 0%, #ed64a6 100%); \n            box-shadow: 0 0 10px rgba(237,100,166,0.55), 0 0 14px rgba(237,100,166,0.28);\n            transition: width 0.3s ease;\">\n        </div>\n\n        <!-- The Text Layer (Floating on top) -->\n        <div style=\"\n            position: absolute; \n            top: 0; left: 0; width: 100%; height: 100%; \n            display: flex; \n            justify-content: space-between; \n            align-items: center; \n            padding: 0 8px; \n            font-size: 0.75rem; \n            font-weight: bold; \n            color: #fff; \n            text-shadow: 0 1px 3px #000; \n            box-sizing: border-box; \n            z-index: 2;\">\n            \n            <!-- Left: Name -->\n            <span style=\"letter-spacing: 0.5px;\">AROUSAL</span>\n            \n            <!-- Right: Value -->\n            <span>$1 / $2</span>\n        </div>\n    </div>\n\n    <!-- The Subtext -->\n    <div style=\"\n        font-size: 0.7rem; \n        color: #C9A57A; \n        text-align: right; \n        margin-top: 1px; \n        font-style: italic; \n        padding-right: 2px;\">\n        $3\n    </div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "c66f86ca-5f48-4df7-8e0f-c553bd4a6d3d",
-        "scriptName": "Pain",
-        "findRegex": "/<pain>[\\sㅤ]*(\\d+)[\\sㅤ]*\\/[\\sㅤ]*(\\d+)[\\sㅤ]*(?:\\((.*?)\\))?[\\sㅤ]*</pain>/g",
-        "replaceString": "<div style=\"margin-bottom: 6px; position: relative;\">\n    <div style=\"background-color: #3A1E18; border-radius: 6px; height: 20px; width: 100%; position: relative; overflow: hidden; box-shadow: inset 0 1px 3px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);\">\n        <!-- Gradient: Abyss Teal to Mint -->\n        <div style=\"width: calc($1 / $2 * 100%); height: 100%; \n            background: linear-gradient(90deg, #742a2a 0%, #e53e3e 100%); \n            box-shadow: 0 0 10px rgba(229,62,62,0.60); \n            transition: width 0.3s ease;\">\n        </div>\n        <div style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; justify-content: space-between; align-items: center; padding: 0 8px; font-size: 0.75rem; font-weight: bold; color: #fff; text-shadow: 0 1px 3px #000; box-sizing: border-box; z-index: 2;\">\n            <span style=\"letter-spacing: 0.5px;\">PAIN</span>\n            <span>$1 / $2</span>\n        </div>\n    </div>\n    <div style=\"font-size: 0.7rem; color: #C9A57A; text-align: right; margin-top: 1px; font-style: italic; padding-right: 2px;\">$3</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "3d216fd4-8b1a-42d8-b2ae-3c89ca6fda1e",
-        "scriptName": "Weather",
-        "findRegex": "<weather>\\s*(.*?)\\s*</weather>",
-        "replaceString": "<div style=\"background: linear-gradient(135deg, rgba(58, 28, 20, 0.45), rgba(58, 28, 20, 0.45) 55%, rgba(58, 28, 20, 0.45)); border-left: 3px solid #D6A85F; border-radius: 4px; padding: 6px 8px; margin: 0 0 4px 0; font-size: 0.8rem; color: #E8D8BC; box-shadow: 0 1px 2px rgba(0,0,0,0.2);\">\n    <div style=\"font-weight: bold; color: #E6C57A; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px;\">\n        ☁ Weather\n    </div>\n    <div style=\"line-height: 1.3;\">$1</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "b33e97a5-23d3-4334-bbae-37de754b8ea2",
-        "scriptName": "Relationships",
-        "findRegex": "<relationship>\\s*(?:.*=\\s*)?([\\s\\S]*?)\\s*</relationship>",
-        "replaceString": "<div style=\"background: linear-gradient(135deg, rgba(58, 28, 20, 0.45), rgba(58, 28, 20, 0.45) 55%, rgba(58, 28, 20, 0.45)); border-left: 3px solid #D6A85F; border-radius: 4px; padding: 8px; margin: 0 0 6px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.2);\">\n    <div style=\"font-weight: bold; color: #E6C57A; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; border-bottom: 1px dashed rgba(168, 106, 58, 0.30); padding-bottom: 4px;\">\n        ♥ Relationships\n    </div>\n    <div style=\"color: #E8D8BC; font-size: 0.8rem; line-height: 1.5; white-space: pre-wrap;\">$1</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "c5af86c9-d0de-4434-901e-c3ec7bd4d180",
-        "scriptName": "Infoblock",
-        "findRegex": "<infoblock>[\\s\\S]*?<\\/infoblock>",
-        "replaceString": "",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": true,
-        "runOnEdit": false,
-        "substituteRegex": 0,
-        "minDepth": 31,
-        "maxDepth": null
-    },
-    {
-        "id": "078cf129-0a79-4887-a5a5-34d5f5189613",
-        "scriptName": "ReplaceSpace",
-        "findRegex": "/\\ㅤ/g",
-        "replaceString": " ",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2,
-            6
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "4fbb99bd-8045-4e75-af7e-dc2a493702f0",
-        "scriptName": "Location",
-        "findRegex": "<location>\\s*(.*?)\\s*</location>",
-        "replaceString": "<div style=\"background: linear-gradient(135deg, rgba(58, 28, 20, 0.45), rgba(58, 28, 20, 0.45) 55%, rgba(58, 28, 20, 0.45)); border-left: 3px solid #D6A85F; border-radius: 4px; padding: 6px 8px; margin: 0 0 4px 0; font-size: 0.8rem; color: #E8D8BC; box-shadow: 0 1px 2px rgba(0,0,0,0.2);\">\n    <div style=\"font-weight: bold; color: #E6C57A; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px;\">\n        ✦ Location\n    </div>\n    <div style=\"line-height: 1.3;\">$1</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "8ec3df0d-fdc8-43e5-9691-6e41a4aabc1e",
-        "scriptName": "Date",
-        "findRegex": "<date>\\s*(.*?)\\s*</date>",
-        "replaceString": "<div style=\"background: linear-gradient(135deg, rgba(58, 28, 20, 0.45), rgba(58, 28, 20, 0.45) 55%, rgba(58, 28, 20, 0.45)); border-left: 3px solid #D6A85F; border-radius: 4px; padding: 6px 8px; margin: 0 0 4px 0; font-size: 0.8rem; color: #E8D8BC; box-shadow: 0 1px 2px rgba(0,0,0,0.2);\">\n    <div style=\"font-weight: bold; color: #E6C57A; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px;\">\n        📅 Date\n    </div>\n    <div style=\"line-height: 1.3;\">$1</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "da2bf0ef-f424-492c-a097-d9f4eec5f9b5",
-        "scriptName": "Time",
-        "findRegex": "<time>\\s*(.*?)\\s*</time>",
-        "replaceString": "<div style=\"background: linear-gradient(135deg, rgba(58, 28, 20, 0.45), rgba(58, 28, 20, 0.45) 55%, rgba(58, 28, 20, 0.45)); border-left: 3px solid #D6A85F; border-radius: 4px; padding: 6px 8px; margin: 0 0 4px 0; font-size: 0.8rem; color: #E8D8BC; box-shadow: 0 1px 2px rgba(0,0,0,0.2);\">\n    <div style=\"font-weight: bold; color: #E6C57A; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px;\">\n        ⌚ Time\n    </div>\n    <div style=\"line-height: 1.3;\">$1</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "38c1aada-25b8-4629-ae6d-6a2692c35ba4",
-        "scriptName": "Insertion",
-        "findRegex": "/<insertion>\\s*(\\d+)\\s*(?:cm|см)\\s*\\/\\s*(\\d+)\\s*(?:cm|см)([\\s\\S]*?)<\\/insertion>/gi",
-        "replaceString": "<div style=\"margin-bottom: 6px; position: relative;\">\n    <div style=\"background-color: #3A1E18; border-radius: 6px; height: 20px; width: 100%; position: relative; overflow: hidden; box-shadow: inset 0 1px 3px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);\">\n        <!-- Gradient: Deep Current to Green Glow -->\n        <div style=\"width: calc($1 / $2 * 100%); height: 100%; \n            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%); \n            box-shadow: 0 0 10px rgba(118,75,162,0.48); \n            transition: width 0.3s ease;\">\n        </div>\n        <div style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; justify-content: space-between; align-items: center; padding: 0 8px; font-size: 0.75rem; font-weight: bold; color: #fff; text-shadow: 0 1px 3px #000; box-sizing: border-box; z-index: 2;\">\n            <span style=\"letter-spacing: 0.5px;\">DEPTH</span>\n            <span>$1 cm / $2 cm</span>\n        </div>\n    </div>\n<div style=\"font-size: 0.7rem; color: #C9A57A; text-align: right; margin-top: 2px; font-style: italic; padding-right: 2px; line-height: 1.2; white-space: pre-wrap;\">$3</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "570508a3-b080-4788-800d-5e6a6dd6dcdc",
-        "scriptName": "Cycle",
-        "findRegex": "/<cycle>[\\sㅤ]*(Day|Week):\\s*([^,;\\r\\n]+)\\s*,\\s*([^();\\r\\n]+?)(?:\\s*(\\([^)]*\\)))?\\s*;\\s*Pregnancy:\\s*([^;\\r\\n]+?)\\s*;\\s*Risk:\\s*([\\s\\S]*?)[\\sㅤ]*<\\/cycle>/g",
-        "replaceString": "<div style=\"background:linear-gradient(135deg,rgba(58, 28, 20, 0.45),rgba(58, 28, 20, 0.45) 55%,rgba(58, 28, 20, 0.45));border-left:3px solid #D6A85F;border-radius:4px;padding:6px 8px;margin:0 0 8px 0;font-size:.8rem;color:#E8D8BC;\"><div style=\"font-weight:bold;color:#E6C57A;font-size:.7rem;text-transform:uppercase;margin-bottom:3px;\">✦ Cycle Status</div><div style=\"line-height:1.35;\"><span style=\"font-weight:600;color:#E8D8BC;\">$1: $2</span><span style=\"color:#C9A57A;margin:0 5px;\">•</span><span style=\"color:#C9A57A;font-style:italic;\">$3 $4</span></div><div style=\"display:flex;flex-wrap:wrap;gap:3px 16px;margin-top:3px;font-size:.75rem;line-height:1.3;\"><span><span style=\"color:#C9A57A;\">Pregnancy:</span> <span style=\"color:#E6C57A;font-weight:600;\">$5</span></span><span><span style=\"color:#C9A57A;\">Risk:</span> <span style=\"color:#C9A57A;font-weight:600;\">$6</span></span></div></div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "77612eae-1d35-423a-95a1-28910937a7cf",
-        "scriptName": "Orgasm",
-        "findRegex": "/<orgasm>\\s*(\\d+)\\s*\\/\\s*(\\d+)\\s*(?:\\(([\\s\\S]*?)\\))?\\s*[.!?]?\\s*<\\/orgasm>/gi",
-        "replaceString": "<!-- Container for the whole stat -->\n<div style=\"margin-bottom: 6px; position: relative;\">\n    \n    <!-- The Background Track (Abyss) -->\n    <div style=\"\n        background-color: #3A1E18; \n        border-radius: 6px; \n        height: 20px; \n        width: 100%; \n        position: relative; \n        overflow: hidden; \n        box-shadow: inset 0 1px 3px rgba(0,0,0,0.6);\n        border: 1px solid rgba(255,255,255,0.1);\">\n        \n        <!-- The Actual Bar (Bioluminescent Color) -->\n        <div style=\"\n            width: calc($1 / $2 * 100%); \n            height: 100%; \n            background: linear-gradient(90deg, #b83280 0%, #ed64a6 100%); \n            box-shadow: 0 0 10px rgba(237,100,166,0.55), 0 0 14px rgba(237,100,166,0.28);\n            transition: width 0.3s ease;\">\n        </div>\n\n        <!-- The Text Layer (Floating on top) -->\n        <div style=\"\n            position: absolute; \n            top: 0; left: 0; width: 100%; height: 100%; \n            display: flex; \n            justify-content: space-between; \n            align-items: center; \n            padding: 0 8px; \n            font-size: 0.75rem; \n            font-weight: bold; \n            color: #fff; \n            text-shadow: 0 1px 3px #000; \n            box-sizing: border-box; \n            z-index: 2;\">\n            \n            <!-- Left: Name -->\n            <span style=\"letter-spacing: 0.5px;\">ORGASM</span>\n            \n            <!-- Right: Value -->\n            <span>$1 / $2</span>\n        </div>\n    </div>\n\n    <!-- The Subtext (Tiny, right below) -->\n    <div style=\"\n        font-size: 0.7rem; \n        color: #C9A57A; \n        text-align: right; \n        margin-top: 1px; \n        font-style: italic; \n        padding-right: 2px;\">\n        $3\n    </div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "d3e4e7db-f087-45d4-8232-2fdb9a4314dc",
-        "scriptName": "Amount inside",
-        "findRegex": "/<amount_inside>\\s*(\\d+)\\s*(?:ml|мл)\\s*\\/\\s*(\\d+)\\s*(?:ml|мл)([\\s\\S]*?)<\\/amount_inside>/gi",
-        "replaceString": "<div style=\"margin-bottom: 6px; position: relative;\">\n    <div style=\"background-color: #3A1E18; border-radius: 6px; height: 20px; width: 100%; position: relative; overflow: hidden; box-shadow: inset 0 1px 3px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);\">\n        <!-- Gradient: Dark Water to Foamlight -->\n        <div style=\"width: calc($1 / $2 * 100%); height: 100%; \n            background: linear-gradient(90deg, #0093E9 0%, #80D0C7 100%); \n            box-shadow: 0 0 10px rgba(128,208,199,0.50); \n            transition: width 0.3s ease;\">\n        </div>\n        <div style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; justify-content: space-between; align-items: center; padding: 0 8px; font-size: 0.75rem; font-weight: bold; color: #fff; text-shadow: 0 1px 3px #000; box-sizing: border-box; z-index: 2;\">\n            <span style=\"letter-spacing: 0.5px;\">INSIDE</span>\n            <span>$1 ml / $2 ml</span>\n        </div>\n    </div>\n    <div style=\"font-size: 0.7rem; color: #C9A57A; text-align: right; margin-top: 2px; font-style: italic; padding-right: 2px; line-height: 1.2; white-space: pre-wrap;\">$3</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "c80a4aaa-e4bb-482d-966b-bc7293c42149",
-        "scriptName": "Char insertion",
-        "findRegex": "/(?:Insertion\\s*=\\s*|;\\s*)([^:;<\\n]+?)\\s*:\\s*(\\d+)\\s*cm\\s*out\\s*of\\s*(\\d+)\\s*cm\\s*(?:\\((.*?)\\))?(?=\\s*(?:;|<\\/char_insertion>))/gi",
-        "replaceString": "<div style=\"margin-bottom: 6px; position: relative;\">\n    <div style=\"background-color: #3A1E18; border-radius: 6px; height: 20px; width: 100%; position: relative; overflow: hidden; box-shadow: inset 0 1px 3px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);\">\n        <!-- Gradient: Deep Current to Green Glow -->\n        <div style=\"width: calc($2 / $3 * 100%); height: 100%; \n            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%); \n            box-shadow: 0 0 10px rgba(118,75,162,0.48); \n            transition: width 0.3s ease;\">\n        </div>\n        <div style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; justify-content: space-between; align-items: center; padding: 0 8px; font-size: 0.75rem; font-weight: bold; color: #fff; text-shadow: 0 1px 3px #000; box-sizing: border-box; z-index: 2;\">\n            <span style=\"letter-spacing: 0.5px;\">$1 DEPTH</span>\n            <span>$2 cm / $3 cm</span>\n        </div>\n    </div>\n\n    <div style=\"font-size: 0.7rem; color: #C9A57A; text-align: right; margin-top: 2px; font-style: italic; padding-right: 2px; line-height: 1.2; white-space: pre-wrap;\">$4</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "d09dd615-33a2-4dca-b3c8-ffd540212706",
-        "scriptName": "Char orgasm",
-        "findRegex": "/(?:Orgasm\\s*=\\s*|;\\s*)([^:;<\\n]+?)\\s*:\\s*(\\d+)\\s*\\/\\s*(\\d+)\\s*(?:\\((.*?)\\))?(?=\\s*(?:;|<\\/char_orgasm>))/gi",
-        "replaceString": "<div style=\"margin-bottom: 6px; position: relative;\">\n    <div style=\"background-color: #3A1E18; border-radius: 6px; height: 20px; width: 100%; position: relative; overflow: hidden; box-shadow: inset 0 1px 3px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);\">\n        <!-- Gradient: Bioluminescent Gold to Seafoam -->\n        <div style=\"width: calc($2 / $3 * 100%); height: 100%; \n            background: linear-gradient(90deg, #b83280 0%, #ed64a6 100%); \n            box-shadow: 0 0 10px rgba(237,100,166,0.55), 0 0 14px rgba(237,100,166,0.28); \n            transition: width 0.3s ease;\">\n        </div>\n        <div style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; justify-content: space-between; align-items: center; padding: 0 8px; font-size: 0.75rem; font-weight: bold; color: #fff; text-shadow: 0 1px 3px #000; box-sizing: border-box; z-index: 2;\">\n            <span style=\"letter-spacing: 0.5px;\">$1 ORGASM</span>\n            <span>$2 / $3</span>\n        </div>\n    </div>\n\n    <div style=\"font-size: 0.7rem; color: #C9A57A; text-align: right; margin-top: 2px; font-style: italic; padding-right: 2px; line-height: 1.2; white-space: pre-wrap;\">$4</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "4633a233-bc1b-492c-b7c4-ab8314c81fea",
-        "scriptName": "Imagen out",
-        "findRegex": "<img[^>]*>",
-        "replaceString": " ",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": false,
-        "promptOnly": true,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "d021a8ea-5570-47b5-9da7-f0855c75396f",
-        "scriptName": "Physical state",
-        "findRegex": "/<phys_state>[\\sㅤ]*(\\d+)[\\sㅤ]*\\/[\\sㅤ]*(\\d+)[\\sㅤ]*(?:\\((.*?)\\))?[\\sㅤ]*</phys_state>/g",
-        "replaceString": "<div style=\"text-align: center;\"><span style=\"color: #fff; font-weight: bold; font-size: 1em;\">Physical state</span><br><div style=\"width: 250px; height: 25px; background-color: #3A1E18; border-radius: 5px; position: relative; overflow: hidden; margin: 5px auto; display: inline-block;\" role=\"progressbar\" aria-valuenow=\"$1\" aria-valuemin=\"0\" aria-valuemax=\"$2\"><div style=\"width: calc($1 / $2 * 100%); height: 100%; background-color: #3cb546; border-radius: 5px 0 0 5px;\"></div><div style=\"position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: #fff; font-weight: bold; font-size: 0.9em; z-index: 1; white-space: nowrap;\">$1/$2</div></div><br><span style=\"color: #fff; font-size: 0.9em;\">$3</span></div>\n<hr style=\"\n    border: none;\n    border-top: 1px solid rgba(204,204,204,0.24);\n    margin: 1em 0;\n    width: 100%; \n\">",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "0864b4fe-bf5a-4f84-b10b-bf9f063c8969",
-        "scriptName": "Personality ",
-        "findRegex": "<char_personality>\\s*(?:.*=\\s*)?([\\s\\S]*?)\\s*</char_personality>",
-        "replaceString": "<div style=\"background: linear-gradient(135deg, rgba(58, 28, 20, 0.45), rgba(58, 28, 20, 0.45) 55%, rgba(58, 28, 20, 0.45)); border-left: 3px solid #D6A85F; border-radius: 4px; padding: 8px; margin: 0 0 6px 0; box-shadow: 0 1px 2px rgba(0,0,0,0.2);\">\n    <div style=\"font-weight: bold; color: #E6C57A; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; border-bottom: 1px dashed rgba(168, 106, 58, 0.30); padding-bottom: 4px;\">\n        🧠 Personality\n    </div>\n    <div style=\"color: #E8D8BC; font-size: 0.8rem; line-height: 1.5; white-space: pre-wrap;\">$1</div>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "9e4d532a-a5d0-4f3c-b1e3-950c2ab75451",
-        "scriptName": "char_fatigue",
-        "findRegex": "/<char_fatigue>\\s*([\\s\\S]*?)\\s*<\\/char_fatigue>/g",
-        "replaceString": "<div style=\"\n    background: linear-gradient(135deg, rgba(58,30,24,0.86), rgba(58,30,24,0.92) 55%, rgba(58,30,24,0.80));\n    border: 1px solid rgba(168, 106, 58, 0.35);\n    border-radius: 6px;\n    padding: 8px;\n    margin: 0 0 8px 0;\n    font-size: 0.85rem;\n    box-shadow: 0 1px 2px rgba(0,0,0,0.2);\n\">\n    <span style=\"\n        display: block;\n        font-size: 0.65rem;\n        font-weight: bold;\n        color: #E8D8BC;\n        text-transform: uppercase;\n        letter-spacing: 1px;\n        margin-bottom: 2px;\n        border-bottom: 1px dashed rgba(168, 106, 58, 0.25);\n        padding-bottom: 1px;\n    \">char_fatigue</span>\n\n    <span style=\"\n        color: #E8D8BC;\n        line-height: 1.4;\n    \">$1</span>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "d40a1b4e-497d-423e-be56-039cb008e5e0",
-        "scriptName": "char_skills",
-        "findRegex": "/<char_skills>\\s*([\\s\\S]*?)\\s*<\\/char_skills>/g",
-        "replaceString": "<div style=\"\n    background: linear-gradient(135deg, rgba(58,30,24,0.86), rgba(58,30,24,0.92) 55%, rgba(58,30,24,0.80));\n    border: 1px solid rgba(168, 106, 58, 0.35);\n    border-radius: 6px;\n    padding: 8px;\n    margin: 0 0 8px 0;\n    font-size: 0.85rem;\n    box-shadow: 0 1px 2px rgba(0,0,0,0.2);\n\">\n    <span style=\"\n        display: block;\n        font-size: 0.65rem;\n        font-weight: bold;\n        color: #E8D8BC;\n        text-transform: uppercase;\n        letter-spacing: 1px;\n        margin-bottom: 2px;\n        border-bottom: 1px dashed rgba(168, 106, 58, 0.25);\n        padding-bottom: 1px;\n    \">char_skills</span>\n\n    <span style=\"\n        color: #E8D8BC;\n        line-height: 1.4;\n    \">$1</span>\n</div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "a2360674-6a18-4082-94de-330d1c690c23",
-        "scriptName": "Div details",
-        "findRegex": "/<\\/(user_stats|general_stats|char_stats|user_horny|char_horny|ext_stats)>/g",
-        "replaceString": "</div>\n</details>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "ecab8fc7-ed7f-42b8-b831-989c53016d8c",
-        "scriptName": "<p style>",
-        "findRegex": "/[\\sㅤ]*<(basic_info|outfit|inventory|likes|dislikes|skills|user_notes|mood|char_around|positions|objects|char_notes|char_state|char_outfit|char_mood|char_thoughts|char_arousal|char_pain|char_fatigue|char_cycle|char_likes|char_dislikes|char_skills|user_horny|char_horny|char_penis|char_fetishes|char_erogenous_zones|char_taboos|char_insertion|char_vitality|char_orgasm|vagina|penis|fetishes|erogenous_zones|taboos|insertion|amount_inside|orgasm|vitality)>/g",
-        "replaceString": "<div style=\"background:linear-gradient(135deg,rgba(58,30,24,.86),rgba(58,30,24,.92) 55%,rgba(58,30,24,.80));border:1px solid rgba(168, 106, 58, 0.35);border-radius:6px;padding:8px;margin:0 0 8px 0;font-size:.85rem;box-shadow:0 1px 2px rgba(0,0,0,0.2);white-space:normal;\"><span style=\"display:block;font-size:.65rem;font-weight:bold;color:#E8D8BC;text-transform:uppercase;letter-spacing:1px;margin-bottom:2px;border-bottom:1px dashed rgba(168, 106, 58, 0.25);padding-bottom:1px;white-space:normal;\">$1</span><span style=\"display:block;color:#E8D8BC;line-height:1.4;white-space:normal;\">",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    },
-    {
-        "id": "ff3a73a1-9672-411b-8015-5c8a9848a16d",
-        "scriptName": "</p> hr style",
-        "findRegex": "/<\\/(basic_info|outfit|inventory|likes|dislikes|skills|user_notes|mood|char_around|positions|objects|char_notes|char_state|char_outfit|char_mood|char_thoughts|char_arousal|char_pain|char_fatigue|char_cycle|char_likes|char_dislikes|char_skills|user_horny|char_horny|char_penis|char_fetishes|char_erogenous_zones|char_taboos|char_insertion|char_vitality|char_orgasm|vagina|penis|fetishes|erogenous_zones|taboos|insertion|amount_inside|orgasm|vitality)>[\\sㅤ]*/g",
-        "replaceString": "</span></div>",
-        "trimStrings": [],
-        "placement": [
-            1,
-            2
-        ],
-        "disabled": false,
-        "markdownOnly": true,
-        "promptOnly": false,
-        "runOnEdit": true,
-        "substituteRegex": 0,
-        "minDepth": null,
-        "maxDepth": null
-    }
+ {
+  "id": "25c19d18-b17d-5e2c-be93-28624e0c7dd3",
+  "scriptName": "Регекс кофейно-золотой · 01 Service: drop old infoblocks from prompt (depth 31+)",
+  "findRegex": "<infoblock>[\\s\\S]*?<\\/infoblock>",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+   1,
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": true,
+  "runOnEdit": false,
+  "substituteRegex": 0,
+  "minDepth": 31,
+  "maxDepth": null
+ },
+ {
+  "id": "27be08a4-9fee-5da6-9e94-f7aeed6430ae",
+  "scriptName": "Регекс кофейно-золотой · 02 Service: drop images from prompt",
+  "findRegex": "<img[^>]*>",
+  "replaceString": " ",
+  "trimStrings": [],
+  "placement": [
+   1,
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": false,
+  "promptOnly": true,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "5b92b1e4-fc97-5129-8fec-a3004c053762",
+  "scriptName": "Регекс кофейно-золотой · 03 Service: invisible spaces",
+  "findRegex": "/\\ㅤ/g",
+  "replaceString": " ",
+  "trimStrings": [],
+  "placement": [
+   1,
+   2,
+   6
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "aa0bd444-b10a-5ea7-a66c-fc5bc4c27136",
+  "scriptName": "Регекс кофейно-золотой · 04 Placeholder while the block is streaming",
+  "findRegex": "/[\\s\\u3164]*(?:<(general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>(?![\\s\\S]*<\\/\\1>)[\\s\\S]*|<(?:general|user|char|ext)[a-z_]*)$/",
+  "replaceString": "\n\n<div style=\"opacity:.7;\">writing infoblock…</div>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "dc9eb3f4-280f-5ef6-843b-10884d53ffa3",
+  "scriptName": "Регекс кофейно-золотой · 05 Order: user first",
+  "findRegex": "/(<(?:general|char)_stats>[\\s\\S]*?)(<user_stats>[\\s\\S]*?<\\/user_stats>)/",
+  "replaceString": "$2\n\n$1",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "41be311a-b1ea-586f-81e7-bcc7888bef17",
+  "scriptName": "Регекс кофейно-золотой · 06 Order: scene before characters",
+  "findRegex": "/(<char_stats>[\\s\\S]*?<\\/char_stats>)\\s*(<general_stats>[\\s\\S]*?<\\/general_stats>)/",
+  "replaceString": "$2\n\n$1",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "a5071a5f-656d-538c-a996-7826f2b6939e",
+  "scriptName": "Регекс кофейно-золотой · 07 Cleanup: inline markup",
+  "findRegex": "/(?:<\\/?(?:i|b|u|s|em|strong|font|span|small|q|br|p)(?:\\s[^<>]*)?\\/?>|\\*+)(?=(?:(?!<(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)[\\s\\S])*<\\/(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)/gi",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "20a4e613-2675-51dc-b5fa-a2c64750aa48",
+  "scriptName": "Регекс кофейно-золотой · 08 Cleanup: stray < sign",
+  "findRegex": "/<(?![\\/a-z])(?=(?:(?!<(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)[\\s\\S])*<\\/(?:general_stats|user_stats|char_stats|user_horny|char_horny|ext_stats)>)/gi",
+  "replaceString": "‹",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "24b1206d-c242-5139-9601-a714c34a524a",
+  "scriptName": "Регекс кофейно-золотой · 09 Cleanup: possessive names",
+  "findRegex": "/([^\\s:;<>=][^:;<>\\n=]{0,59}?)['’]s?\\s+(?:appearance|personality|outfit|mood|thoughts|arousal|fatigue|pain|cycle|likes|dislikes|skills|state|notes|penis|vagina|fetishes|erogenous zones|taboos|insertion|orgasm|vitality)\\s*:(?=[^<]*<\\/char_)/gi",
+  "replaceString": "$1:",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "f39c8766-c9ba-5e40-9c47-517b357ade55",
+  "scriptName": "Регекс кофейно-золотой · 10 Cleanup: field prefixes",
+  "findRegex": "/(<(?:basic_info|penis|vagina|fetishes|erogenous_zones|taboos|vitality|orgasm|insertion|amount_inside|phys_state|outfit|inventory|likes|dislikes|skills|user_notes|mood|positions|objects|char_(?!stats)\\w+|relationship)>)\\s*(?:[^:=<\\n]{0,50}['’]s?\\s+(?:penis|vagina|fetishes|erogenous zones|taboos|vitality|insertion|orgasm|personality|cycle)\\s*:|(?:[^:=<\\n]{0,50}['’]s?\\s+)?(?:appearance|current wardrobe selection|outfit|inventory|likes|dislikes|skills|state|notes|mood of the scene|mood|characters around|positions|objects|relationship with [^=:<\\n]{1,50}|thoughts|arousal|fatigue|pain|info)\\s*[:=–—-]|[^=:;<\\n]{1,60}=)\\s*/gi",
+  "replaceString": "$1",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "f25b8b28-09fa-5603-8540-2fae1ac93469",
+  "scriptName": "Регекс кофейно-золотой · 11 Characters: first entry",
+  "findRegex": "/<((?:char_(?!stats|around|horny)\\w+|relationship))>\\s*(?!trust|love|desire|hostility|jealousy|current dynamic)([^\\s:;<\\n⟦⟧][^:;<\\n⟦⟧]{0,59}?)\\s*:\\s*/gi",
+  "replaceString": "<$1>⟦e:$1:$2⟧",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "b5beda26-ca03-50b0-9369-8aeaf66d3ad5",
+  "scriptName": "Регекс кофейно-золотой · 12 Characters: entry without a name",
+  "findRegex": "/<((?:char_(?!stats|around|horny)\\w+|relationship))>\\s*(?=[^\\s<⟦])/gi",
+  "replaceString": "<$1>⟦e:$1:Other⟧",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "c8cd6dc5-8390-5c08-b7d0-abb7f2b0dd15",
+  "scriptName": "Регекс кофейно-золотой · 13 Characters: other entries",
+  "findRegex": "/\\s*[;\\n]\\s*(?:[-•]\\s*)?([^\\s:;<\\n=⟦⟧][^:;<\\n=⟦⟧]{0,59}?)\\s*:\\s*(?=[^<]*<\\/((?:char_(?!stats|around|horny)\\w+|relationship))>)(?:(?=[^<]*<\\/(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?(?:⟦e:\\w+:\\1⟧|[;\\n]\\s*(?:[-•]\\s*)?\\1\\s*:))|(?<=(?:⟦e:\\w+:\\1⟧|[;\\n]\\s*(?:[-•]\\s*)?\\1\\s*:|<char_around>[^<]*\\1)[\\s\\S]*<\\/[\\s\\S]*))/gi",
+  "replaceString": "⟦e:$2:$1⟧",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "0a79f398-5920-5ccb-9e8e-e26938dd0609",
+  "scriptName": "Регекс кофейно-золотой · 14 Characters: group by name",
+  "findRegex": "/(?=⟦e:\\w+:([^⟧]+)⟧)(?<!⟦e:\\w+:\\1⟧(?:(?!<char_(?:stats|horny)>)[\\s\\S])*)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_info:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_personality:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:relationship:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_outfit:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_mood:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_thoughts:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_arousal:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_fatigue:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_pain:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_cycle:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_likes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_dislikes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_skills:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_state:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_notes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_penis:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_vagina:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_fetishes:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_erogenous_zones:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_taboos:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_insertion:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_orgasm:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)(?=(?:(?:(?!<\\/char_(?:stats|horny)>)[\\s\\S])*?⟦e:char_vitality:\\1⟧([^<⟦]*?)\\s*;?\\s*(?=[<⟦]))?)/gi",
+  "replaceString": "<details style=\"flex:1 1 100%;min-width:0;box-sizing:border-box;overflow:hidden;border-radius:14px;border:1px solid var(--ib-line);background:color-mix(in srgb,var(--ib-bg) 35%,transparent);\"><summary style=\"display:flex;align-items:center;gap:10px;min-height:44px;box-sizing:border-box;padding:6px 16px;cursor:pointer;list-style:none;\"><span style=\"flex:none;color:var(--ib-tb);line-height:1;\">›</span><span style=\"min-width:0;font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:1.18em;font-weight:700;line-height:1.4;color:var(--ib-tb);\">$1</span></summary><div style=\"display:flex;flex-wrap:wrap;gap:7px;padding:2px 8px 8px;\">⟦L:Appearance⟧$2⟦/L⟧⟦L:Personality⟧$3⟦/L⟧⟦L:Relationship⟧⟦R⟧$4⟦/R⟧⟦/L⟧⟦L:Outfit⟧$5⟦/L⟧⟦L:Mood⟧$6⟦/L⟧⟦L:Thoughts⟧$7⟦/L⟧⟦M:Arousal⟧$8⟦/M⟧⟦M:Fatigue⟧$9⟦/M⟧⟦M:Pain⟧$10⟦/M⟧⟦L:Cycle⟧⟦Y⟧$11⟦/Y⟧⟦/L⟧⟦L:Likes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$12⟦/C⟧⟦/L⟧⟦L:Dislikes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$13⟦/C⟧⟦/L⟧⟦L:Skills⟧⟦V⟧$14⟦/V⟧⟦/L⟧⟦L:Status⟧$15⟦/L⟧⟦L:State⟧$16⟦/L⟧⟦L:Penis⟧$17⟦/L⟧⟦L:Vagina⟧$18⟦/L⟧⟦L:Fetishes⟧$19⟦/L⟧⟦L:Erogenous zones⟧$20⟦/L⟧⟦L:Taboos⟧$21⟦/L⟧⟦M:Insertion⟧$22⟦/M⟧⟦M:Orgasm⟧$23⟦/M⟧⟦L:Vitality⟧$24⟦/L⟧</div></details>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "e782a66a-d8f5-594d-be86-687680f02992",
+  "scriptName": "Регекс кофейно-золотой · 15 Characters: remove source",
+  "findRegex": "/\\s*(?:⟦e:\\w+:[^⟧]*⟧[^<⟦]*|<\\/?(?:char_(?!stats|around|horny)\\w+|relationship)>)\\s*/gi",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "4913e639-1f26-57e3-876e-db63071a6978",
+  "scriptName": "Регекс кофейно-золотой · 16 Block: Characters",
+  "findRegex": "/[\\s\\u3164]*<char_stats>\\s*([\\s\\S]*?)\\s*<\\/char_stats>[\\s\\u3164]*/g",
+  "replaceString": "\n\n⟦B⟧⟦cov:0⟧$1</div></details></div>⟦/B⟧\n\n",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "d5fcf993-ddee-54ef-8190-964ddc9f59b5",
+  "scriptName": "Регекс кофейно-золотой · 17 Block: User",
+  "findRegex": "/[\\s\\u3164]*<user_stats>(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<basic_info>\\s*([^<]*?)\\s*<\\/basic_info>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<outfit>\\s*([^<]*?)\\s*<\\/outfit>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<inventory>\\s*([^<]*?)\\s*<\\/inventory>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<arousal>\\s*([^<]*?)\\s*<\\/arousal>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<pain>\\s*([^<]*?)\\s*<\\/pain>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<fatigue>\\s*([^<]*?)\\s*<\\/fatigue>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<phys_state>\\s*([^<]*?)\\s*<\\/phys_state>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<cycle>\\s*([^<]*?)\\s*<\\/cycle>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<likes>\\s*([^<]*?)\\s*<\\/likes>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<dislikes>\\s*([^<]*?)\\s*<\\/dislikes>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<skills>\\s*([^<]*?)\\s*<\\/skills>)?)(?=(?:(?:(?!<\\/user_stats>)[\\s\\S])*?<user_notes>\\s*([^<]*?)\\s*<\\/user_notes>)?)[\\s\\S]*?<\\/user_stats>[\\s\\u3164]*/gi",
+  "replaceString": "\n\n⟦B⟧⟦cov:1⟧⟦L:Appearance⟧$1⟦/L⟧⟦L:Outfit⟧$2⟦/L⟧⟦L:Inventory⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$3⟦/C⟧⟦/L⟧⟦M:Arousal⟧$4⟦/M⟧⟦M:Pain⟧$5⟦/M⟧⟦M:Fatigue⟧$6⟦/M⟧⟦M:Physical state⟧$7⟦/M⟧⟦L:Cycle⟧⟦Y⟧$8⟦/Y⟧⟦/L⟧⟦L:Likes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$9⟦/C⟧⟦/L⟧⟦L:Dislikes⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$10⟦/C⟧⟦/L⟧⟦L:Skills⟧⟦V⟧$11⟦/V⟧⟦/L⟧⟦L:State⟧$12⟦/L⟧</div></details></div>⟦/B⟧\n\n",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "c456a08e-4eea-5fb1-b5e3-be306e1f055f",
+  "scriptName": "Регекс кофейно-золотой · 18 Block: Scene",
+  "findRegex": "/[\\s\\u3164]*<general_stats>(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<time>\\s*([^<]*?)\\s*<\\/time>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<location>\\s*([^<]*?)\\s*<\\/location>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<date>\\s*([^<]*?)\\s*<\\/date>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<weather>\\s*([^<]*?)\\s*<\\/weather>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<mood>\\s*([^<]*?)\\s*<\\/mood>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<char_around>\\s*([^<]*?)\\s*<\\/char_around>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<positions>\\s*([^<]*?)\\s*<\\/positions>)?)(?=(?:(?:(?!<\\/general_stats>)[\\s\\S])*?<objects>\\s*([^<]*?)\\s*<\\/objects>)?)[\\s\\S]*?<\\/general_stats>[\\s\\u3164]*/gi",
+  "replaceString": "\n\n⟦B⟧⟦cov:2⟧<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);padding:0;\"><div style=\"display:flex;align-items:center;gap:16px;padding:9px 14px;\">⟦time⟧$1⟦/time⟧<div style=\"flex:1;min-width:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;\">⟦r:Location:700⟧$2⟦/r⟧⟦r:Date:400⟧$3⟦/r⟧</div></div>⟦lo|margin:0 14px;border-top:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);padding:9px 0 11px;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;⟧⟦r:Weather:400⟧$4⟦/r⟧⟦r:Mood:400⟧$5⟦/r⟧⟦/lo⟧</div>⟦L:Nearby⟧$6⟦/L⟧⟦L:Positions⟧$7⟦/L⟧⟦L:Objects⟧⟦C|display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);⟧$8⟦/C⟧⟦/L⟧</div></details></div>⟦/B⟧\n\n",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "c3ffe2eb-036c-5599-ab42-ff780ceb428e",
+  "scriptName": "Регекс кофейно-золотой · 19 Block: User · Horny",
+  "findRegex": "/[\\s\\u3164]*<user_horny>\\s*([\\s\\S]*?)\\s*<\\/user_horny>[\\s\\u3164]*/g",
+  "replaceString": "\n\n⟦B⟧⟦cov:3⟧$1</div></details></div>⟦/B⟧\n\n",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "59527611-9f06-5795-8b6b-59658be83ca6",
+  "scriptName": "Регекс кофейно-золотой · 20 Block: Characters · Horny",
+  "findRegex": "/[\\s\\u3164]*<char_horny>\\s*([\\s\\S]*?)\\s*<\\/char_horny>[\\s\\u3164]*/g",
+  "replaceString": "\n\n⟦B⟧⟦cov:4⟧$1</div></details></div>⟦/B⟧\n\n",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "a88b1973-8263-52a8-ba57-f0ef202c0c1a",
+  "scriptName": "Регекс кофейно-золотой · 21 Block: Ext",
+  "findRegex": "/[\\s\\u3164]*<ext_stats>\\s*([\\s\\S]*?)\\s*<\\/ext_stats>[\\s\\u3164]*/g",
+  "replaceString": "\n\n⟦B⟧⟦cov:5⟧$1</div></details></div>⟦/B⟧\n\n",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "44d26493-e6b6-5f76-b022-508f7db26079",
+  "scriptName": "Регекс кофейно-золотой · 22 Fields: bars",
+  "findRegex": "/\\s*<(?=(?:orgasm|insertion|amount_inside|phys_state)>)([a-z]+)_?([a-z]*)>\\s*([^<]*?)[\\s.!?]*<\\/(?:orgasm|insertion|amount_inside|phys_state)>\\s*/gi",
+  "replaceString": "⟦M:$1 $2⟧$3⟦/M⟧",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "28b78e93-2c51-516b-b9d4-22ee3481216d",
+  "scriptName": "Регекс кофейно-золотой · 23 Fields: text",
+  "findRegex": "/\\s*<(?=(?:penis|vagina|fetishes|erogenous_zones|taboos|vitality)>)([a-z]+)_?([a-z]*)>\\s*([^<]*?)\\s*<\\/(?:penis|vagina|fetishes|erogenous_zones|taboos|vitality)>\\s*/gi",
+  "replaceString": "⟦L:$1 $2⟧$3⟦/L⟧",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "5da54d4e-1409-59a0-889d-4b86755da48f",
+  "scriptName": "Регекс кофейно-золотой · 24 Remove empty fields",
+  "findRegex": "/⟦(\\w+)[^⟧]*⟧(?:\\s|⟦[^⟧]*⟧)*?⟦\\/\\1⟧/g",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "91e80d55-cc93-54c1-a4e3-cd80a62ca80b",
+  "scriptName": "Регекс кофейно-золотой · 25 Scene: time",
+  "findRegex": "/⟦time⟧(?:(\\d{1,2}[:.]\\d{2})|([^⟦]+))⟦\\/time⟧/g",
+  "replaceString": "<div style=\"flex:none;max-width:30%;text-align:center;padding-right:16px;border-right:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\"><div style=\"font-weight:600;color:var(--ib-ta);\">Time</div><div style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:2.3em;line-height:1.15;color:var(--ib-tb);\">$1</div><div style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;font-size:1.35em;line-height:1.3;color:var(--ib-tb);\">$2</div></div>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "35d67f0b-c08a-5acb-9698-15389449ebc4",
+  "scriptName": "Регекс кофейно-золотой · 26 Scene: rows",
+  "findRegex": "/⟦r:([^:⟧]*):(\\d+)⟧([^⟦]*)⟦\\/r⟧/g",
+  "replaceString": "<div style=\"font-weight:600;color:var(--ib-ta);\">$1</div><div style=\"font-weight:$2;\">$3</div>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "a953be79-797b-5c9f-b3fc-5399ff6b3f5a",
+  "scriptName": "Регекс кофейно-золотой · 27 Lists: split items",
+  "findRegex": "/(?:;\\s+|\\s*\\n\\s*(?:[-•]\\s*)?)(?![^()⟦⟧]*\\))(?=[^⟦⟧]*⟦\\/C⟧)|,\\s+(?![^()⟦⟧]*\\))(?!(?:котор\\S*|когда|чтобы|если|что|где|но|а|как|пока|хотя|who|which|where|when|but|if|because)\\s)(?=[^⟦⟧;\\n]*⟦\\/C⟧)(?<=⟦C[^⟧]*⟧[^⟦⟧;\\n]*)/g",
+  "replaceString": "</div> <div style=\"display:inline-block;max-width:100%;box-sizing:border-box;margin:3px 3px 1px 0;padding:0 9px;border-radius:9px;border:1px solid color-mix(in srgb,var(--ib-ink) 17%,transparent);\">",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "943c4c59-4d0f-5c08-af9c-94ba5d826030",
+  "scriptName": "Регекс кофейно-золотой · 28 Lists: notes in brackets",
+  "findRegex": "/\\s*\\((?!--)([^()⟦⟧]*)\\)(?=[^⟦⟧]*⟦\\/C⟧)/g",
+  "replaceString": " <span style=\"color:var(--ib-soft);font-size:.92em;\">$1</span>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "b3bb0f47-0f2a-5f33-97f3-e1a2cf3e8978",
+  "scriptName": "Регекс кофейно-золотой · 29 Skills: notes in brackets",
+  "findRegex": "/\\(([^()⟦⟧]*)\\)(?=[^⟦⟧]*⟦\\/V⟧)/g",
+  "replaceString": "<span style=\"color:var(--ib-soft);opacity:.85;\">($1)</span>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "2b5f025f-d5ab-5fe9-82bf-7dc7f6a117fa",
+  "scriptName": "Регекс кофейно-золотой · 30 Bars: cm and ml",
+  "findRegex": "/⟦M:([^⟧]*)⟧\\s*(\\d+(?:\\.\\d+)?)\\s*(cm|см|ml|мл)\\s*(?:\\/|out\\s+of|из)\\s*(\\d+(?:\\.\\d+)?)\\s*(?:cm|см|ml|мл)\\s*(?:\\(([^⟦]*)\\)|([^⟦]*?))\\s*⟦\\/M⟧/gi",
+  "replaceString": "<div style=\"flex:1 1 190px;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"display:flex;align-items:center;gap:10px;\"><span style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 / $4 * 100%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b>$2 / $4 $3</b></div><div>$5$6</div></div>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "1ab1aa3e-9541-5e64-bc6f-d060bc764d6e",
+  "scriptName": "Регекс кофейно-золотой · 31 Bars",
+  "findRegex": "/⟦M:([^⟧]*)⟧\\s*(?:(\\d{1,3})(?!\\d)\\s*%?\\s*(?:\\/\\s*100\\s*%?)?\\s*(?:[-–—:,]\\s*)?)?(?:\\(([^⟦]*)\\)|([^⟦]*?))\\s*⟦\\/M⟧/g",
+  "replaceString": "<div style=\"flex:1 1 190px;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"display:flex;align-items:center;gap:10px;\"><span style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 * 1%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b>$2</b></div><div>$3$4</div></div>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "d3b9b4b2-dc4d-5583-8c8f-f7e60c9e2054",
+  "scriptName": "Регекс кофейно-золотой · 32 Relationship: bars",
+  "findRegex": "/\\s*((?:Trust|Love|Desire|Hostility|Jealousy)[^:\\n⟦⟧]{0,30}?)\\s*:\\s*\\[?\\s*(\\d{1,3})\\s*%?\\s*\\]?[ \\t]*(?:[-–—:][ \\t]*)?\\[?([^\\]\\n(;⟦]*?)\\]?[ \\t]*(?:\\([ \\t]*\\3[ \\t.!…]*\\)|\\(((?:(?!\\)\\s*;?\\s*(?:Trust|Love|Desire|Hostility|Jealousy|Current)[^:\\n⟦⟧\\[\\]()]{0,30}:)[^\\n⟦])*)\\))?[ \\t]*;?(?=\\s*(?:\\n|⟦|(?:Trust|Love|Desire|Hostility|Jealousy|Current)[^:\\n⟦⟧\\[\\]()]{0,30}:))(?=[^⟦⟧]*⟦\\/R⟧)/gi",
+  "replaceString": "<div style=\"display:flex;flex-wrap:wrap;gap:0 12px;margin-top:3px;\"><span style=\"flex:0 0 226px;display:flex;align-items:center;gap:9px;height:1.5em;\"><span style=\"flex:none;width:122px;color:var(--ib-ta);\">$1</span><span style=\"flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ib-b),var(--ib-a)) 0 0/calc($2 * 1%) 100% no-repeat,color-mix(in srgb,var(--ib-ink) 18%,transparent);\"></span><b style=\"flex:none;width:2.6em;\">$2%</b></span><span style=\"flex:1 1 250px;min-width:0;\"><b>$3.</b> $4</span></div>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "b3924641-f865-5a04-8d9e-6607c9ed47d6",
+  "scriptName": "Регекс кофейно-золотой · 33 Relationship: dynamic",
+  "findRegex": "/\\s*Current Dynamic\\s*:\\s*\\[?([^\\]⟦]*?)\\]?\\s*(?=⟦\\/R⟧)/gi",
+  "replaceString": "<div style=\"margin-top:4px;color:var(--ib-soft);\">$1</div>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "a29d7fe6-56e0-5f17-9b28-a1a579b54769",
+  "scriptName": "Регекс кофейно-золотой · 34 Cycle: ring",
+  "findRegex": "/⟦L:Cycle⟧⟦Y⟧\\s*(?:Day|Week)\\s*:\\s*((\\d{1,3})(?:\\s*\\+\\s*\\d)?)\\s*\\/\\s*([1-9]\\d*)\\s*[,;]?\\s*([^;(⟦]*?)\\s*(?:\\(([^;⟦]*)\\))?\\s*(?:;\\s*Pregnancy\\s*:\\s*(?:беременна\\s+\\2\\s+недел\\S*\\s+и\\s+\\d\\s+д\\S+\\s*(?=[^;⟦\\s]))?([^⟦]*?)\\s*)?(?:;\\s*Risk\\s*:\\s*([^⟦]*?)\\s*)?⟦\\/Y⟧⟦\\/L⟧/gi",
+  "replaceString": "<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);display:flex;align-items:center;gap:14px;\"><div style=\"flex:none;width:62px;height:62px;border-radius:50%;padding:4px;box-sizing:border-box;background:conic-gradient(var(--ib-a) calc($2 / $3 * 100%),color-mix(in srgb,var(--ib-ink) 18%,transparent) 0);\"><div style=\"display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;border-radius:50%;background:var(--ib-bg);line-height:1.1;\"><b style=\"font-size:1.15em;\">$1</b><span style=\"font-size:.84em;color:var(--ib-soft);\">/ $3</span></div></div><div style=\"min-width:0;flex:1;\"><div style=\"font-weight:600;color:var(--ib-ta);padding-bottom:4px;margin-bottom:5px;border-bottom:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\">Cycle</div><b>$4</b> &ensp;$5<br>⟦k:Pregnancy⟧$6⟦/k⟧ &ensp; ⟦k:Risk⟧$7⟦/k⟧</div></div>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "a907c780-c5b7-5dea-95f9-112421dffe67",
+  "scriptName": "Регекс кофейно-золотой · 35 Cycle: pregnancy and risk",
+  "findRegex": "/⟦k:([^⟧]*)⟧([^⟦]+)⟦\\/k⟧/g",
+  "replaceString": "<span style=\"color:var(--ib-soft);\">$1:</span> $2",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "f675a5d6-526e-5975-8230-6e5bf126117f",
+  "scriptName": "Регекс кофейно-золотой · 35 Char stats",
+  "findRegex": "/⟦cov:0⟧/g",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #4A231A 0%, #5A2A1F 52%, #4A231A 100%); border: 1px solid rgba(168, 106, 58, 0.7); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(168,106,58,0.18), 0 0 26px rgba(168,106,58,0.08), inset 0 0 18px rgba(232,216,188,0.04);\"> <summary style=\" background-color: #3A1C14; background-image: radial-gradient(circle at 82% 20%, rgba(168,106,58,0.14) 0%, rgba(168,106,58,0) 38%), linear-gradient(90deg, #3A1C14 0%, #4A231A 43%, #5A2A1F 70%, #3A1C14 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8D8BC; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,216,188,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(168, 106, 58, 0.35); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(168,106,58,0.055), inset 105px 0 95px rgba(168,106,58,0.04); \"> <span> <span style=\"color: #D6A85F; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(214,168,95,0.35));\">✧</span> Character stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8D8BC;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)); color: #E8D8BC; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "0f608675-4223-5031-9af6-ac6452fd292c",
+  "scriptName": "Регекс кофейно-золотой · 35 User stats",
+  "findRegex": "/⟦cov:1⟧/g",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #4A231A 0%, #5A2A1F 52%, #4A231A 100%); border: 1px solid rgba(168, 106, 58, 0.7); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(168,106,58,0.18), 0 0 26px rgba(168,106,58,0.08), inset 0 0 18px rgba(232,216,188,0.04);\"> <summary style=\" background-color: #3A1C14; background-image: radial-gradient(circle at 82% 20%, rgba(168,106,58,0.14) 0%, rgba(168,106,58,0) 38%), linear-gradient(90deg, #3A1C14 0%, #4A231A 43%, #5A2A1F 70%, #3A1C14 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8D8BC; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,216,188,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(168, 106, 58, 0.35); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(168,106,58,0.055), inset 105px 0 95px rgba(168,106,58,0.04); \"> <span> <span style=\"color: #D6A85F; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(214,168,95,0.35));\">✧</span> {{user}}'s Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8D8BC;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)); color: #E8D8BC; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "02ccac45-328f-53ef-adb8-7031aafc8ade",
+  "scriptName": "Регекс кофейно-золотой · 35 General stats",
+  "findRegex": "/⟦cov:2⟧/g",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #4A231A 0%, #5A2A1F 52%, #4A231A 100%); border: 1px solid rgba(168, 106, 58, 0.7); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(168,106,58,0.18), 0 0 26px rgba(168,106,58,0.08), inset 0 0 18px rgba(232,216,188,0.04);\"> <summary style=\" background-color: #3A1C14; background-image: radial-gradient(circle at 82% 20%, rgba(168,106,58,0.14) 0%, rgba(168,106,58,0) 38%), linear-gradient(90deg, #3A1C14 0%, #4A231A 43%, #5A2A1F 70%, #3A1C14 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8D8BC; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,216,188,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(168, 106, 58, 0.35); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(168,106,58,0.055), inset 105px 0 95px rgba(168,106,58,0.04); \"> <span> <span style=\"color: #D6A85F; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(214,168,95,0.35));\">✧</span> General Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8D8BC;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)); color: #E8D8BC; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "c8c535df-1c88-5e07-ad80-d1ca2c371d2a",
+  "scriptName": "Регекс кофейно-золотой · 35 User horny",
+  "findRegex": "/⟦cov:3⟧/g",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #4A231A 0%, #5A2A1F 52%, #4A231A 100%); border: 1px solid rgba(168, 106, 58, 0.7); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(168,106,58,0.18), 0 0 26px rgba(168,106,58,0.08), inset 0 0 18px rgba(232,216,188,0.04);\"> <summary style=\" background-color: #3A1C14; background-image: radial-gradient(circle at 82% 20%, rgba(168,106,58,0.14) 0%, rgba(168,106,58,0) 38%), linear-gradient(90deg, #3A1C14 0%, #4A231A 43%, #5A2A1F 70%, #3A1C14 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8D8BC; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,216,188,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(168, 106, 58, 0.35); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(168,106,58,0.055), inset 105px 0 95px rgba(168,106,58,0.04); \"> <span> <span style=\"color: #D6A85F; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(214,168,95,0.35));\">❤️</span> {{user}}'s Horny Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8D8BC;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)); color: #E8D8BC; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "5cfb22fb-ed1d-5a0a-8b19-74d43beecf5b",
+  "scriptName": "Регекс кофейно-золотой · 35 Chat horny",
+  "findRegex": "/⟦cov:4⟧/g",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #4A231A 0%, #5A2A1F 52%, #4A231A 100%); border: 1px solid rgba(168, 106, 58, 0.7); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(168,106,58,0.18), 0 0 26px rgba(168,106,58,0.08), inset 0 0 18px rgba(232,216,188,0.04);\"> <summary style=\" background-color: #3A1C14; background-image: radial-gradient(circle at 82% 20%, rgba(168,106,58,0.14) 0%, rgba(168,106,58,0) 38%), linear-gradient(90deg, #3A1C14 0%, #4A231A 43%, #5A2A1F 70%, #3A1C14 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8D8BC; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,216,188,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(168, 106, 58, 0.35); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(168,106,58,0.055), inset 105px 0 95px rgba(168,106,58,0.04); \"> <span> <span style=\"color: #D85A7F; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(216,90,127,0.35));\">❤️</span> Character horny stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8D8BC;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)); color: #E8D8BC; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "6326b40f-d939-5048-9c60-6697933e46b2",
+  "scriptName": "Регекс кофейно-золотой · 35 Ext",
+  "findRegex": "/⟦cov:5⟧/g",
+  "replaceString": "<div><details style=\"IB_PALETTE;--ib-line:color-mix(in srgb,var(--ib-a) 30%,transparent);--ib-plate:color-mix(in srgb,var(--ib-ink) 8%,transparent);--ib-soft:color-mix(in srgb,var(--ib-ink) 86%,transparent);--ib-ta:color-mix(in srgb,var(--ib-a) 60%,var(--ib-ink));--ib-tb:color-mix(in srgb,var(--ib-b) 60%,var(--ib-ink));overflow-wrap:anywhere;text-align:left;line-height:1.5;font-size:.95em; background: linear-gradient(135deg, #4A231A 0%, #5A2A1F 52%, #4A231A 100%); border: 1px solid rgba(168, 106, 58, 0.7); border-radius: 12px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 0 12px rgba(168,106,58,0.18), 0 0 26px rgba(168,106,58,0.08), inset 0 0 18px rgba(232,216,188,0.04);\"> <summary style=\" background-color: #3A1C14; background-image: radial-gradient(circle at 82% 20%, rgba(168,106,58,0.14) 0%, rgba(168,106,58,0) 38%), linear-gradient(90deg, #3A1C14 0%, #4A231A 43%, #5A2A1F 70%, #3A1C14 100%); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 100% 100%; background-position: 0 0, 0 0; color: #E8D8BC; padding: 10px 12px; font-weight: bold; font-size: 0.95em; font-family: 'Georgia', serif; letter-spacing: 0.03em; text-shadow: 0 0 8px rgba(232,216,188,0.18); cursor: pointer; list-style: none; border-bottom: 1px solid rgba(168, 106, 58, 0.35); display: flex; justify-content: space-between; align-items: center; margin: 0; box-shadow: inset -135px 0 105px rgba(168,106,58,0.055), inset 105px 0 95px rgba(168,106,58,0.04); \"> <span> <span style=\"color: #D6A85F; margin-right: 5px; filter: drop-shadow(0 0 4px rgba(214,168,95,0.35));\">✦</span> EXT Stats </span> <span style=\"font-size: 0.8em; opacity: 0.6; color: #E8D8BC;\">▼</span> </summary> <div style=\" padding: 0 10px 10px 10px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)); color: #E8D8BC; display:flex;flex-wrap:wrap;gap:7px;padding:8px; \">",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "f6069948-0565-5d55-ac3c-88ef621e5748",
+  "scriptName": "Регекс кофейно-золотой · 37 Style: section",
+  "findRegex": "/⟦L:([^⟧]*)⟧/g",
+  "replaceString": "<div style=\"flex:1 1 100%;min-width:0;padding:8px 14px 10px;box-sizing:border-box;border-radius:12px;background:var(--ib-plate);\"><div style=\"font-weight:600;text-transform:capitalize;color:var(--ib-ta);padding-bottom:4px;margin-bottom:5px;border-bottom:1px dashed color-mix(in srgb,var(--ib-a) 50%,transparent);\">$1</div>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "fa165a9b-fcaa-5bc0-aac1-061539865871",
+  "scriptName": "Регекс кофейно-золотой · 38 Style: list items and scene footer",
+  "findRegex": "/⟦(?:C|lo)\\|([^⟧]*)⟧/g",
+  "replaceString": "<div style=\"$1\">",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "0fa20545-bf17-5dec-976b-5a6384f47e9a",
+  "scriptName": "Регекс кофейно-золотой · 39 Style: close tags",
+  "findRegex": "/⟦\\/(?:L|C|lo)⟧/g",
+  "replaceString": "</div>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "b46d670e-f900-5c12-a1e4-4f471f3152b0",
+  "scriptName": "Регекс кофейно-золотой · 40 Line breaks",
+  "findRegex": "/\\s*\\n\\s*(?=(?:(?!⟦B⟧)[\\s\\S])*?⟦\\/B⟧)/g",
+  "replaceString": "<br>",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "bac4bff9-6afd-5325-af7a-7c0849c2cdff",
+  "scriptName": "Регекс кофейно-золотой · 41 Remove markers",
+  "findRegex": "/⟦[^⟧]*⟧/g",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ },
+ {
+  "id": "1d5322df-e156-5537-bf3a-89cf63f05093",
+  "scriptName": "Регекс кофейно-золотой · 42 PALETTE",
+  "findRegex": "/IB_PALETTE/g",
+  "replaceString": "--ib-a:#D6A85F;--ib-b:#E6C57A;--ib-ink:#E8D8BC;--ib-bg:#4A231A;--ib-bg2:#4A231A",
+  "trimStrings": [],
+  "placement": [
+   2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+ }
 ]
