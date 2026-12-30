@@ -7,7 +7,7 @@ const palettes=[["Light blue", "Green", "Brown", "Unusual", "Pink & purple", "Bl
   ],
   "folder": 0,
   "images": [],
-  "count": 47,
+  "count": 48,
   "aliases": [
    "Deep glow",
    "Глубинное свечение"
@@ -35,7 +35,7 @@ const palettes=[["Light blue", "Green", "Brown", "Unusual", "Pink & purple", "Bl
   ],
   "folder": 0,
   "images": [],
-  "count": 47,
+  "count": 48,
   "aliases": [
    "Sea cliff",
    "Морской утёс"
@@ -119,7 +119,7 @@ const palettes=[["Light blue", "Green", "Brown", "Unusual", "Pink & purple", "Bl
   ],
   "folder": 1,
   "images": [],
-  "count": 47,
+  "count": 48,
   "aliases": [
    "Koi pond",
    "Пруд с кои"
@@ -133,7 +133,7 @@ const palettes=[["Light blue", "Green", "Brown", "Unusual", "Pink & purple", "Bl
   ],
   "folder": 2,
   "images": [],
-  "count": 47,
+  "count": 48,
   "aliases": [
    "Summer coffee",
    "Летний кофе"
@@ -175,7 +175,7 @@ const palettes=[["Light blue", "Green", "Brown", "Unusual", "Pink & purple", "Bl
   ],
   "folder": 4,
   "images": [],
-  "count": 47,
+  "count": 48,
   "aliases": [
    "Cosmos · soft glow",
    "Космический · мягкое свечение"
@@ -203,7 +203,7 @@ const palettes=[["Light blue", "Green", "Brown", "Unusual", "Pink & purple", "Bl
   ],
   "folder": 4,
   "images": [],
-  "count": 47,
+  "count": 48,
   "aliases": [
    "Cherry blossom",
    "С сакурой"
@@ -259,7 +259,7 @@ const palettes=[["Light blue", "Green", "Brown", "Unusual", "Pink & purple", "Bl
   ],
   "folder": 5,
   "images": [],
-  "count": 47,
+  "count": 48,
   "aliases": [
    "Coral reef",
    "Коралловый риф"
