@@ -43,6 +43,22 @@ function frameFor(row,big=false){
 function download(path,label,name){
  const link=make('a',label);link.href=path;link.download=name;return link
 }
+function studioLink(row){
+ const a=make('a',t('Customize ↗','Настроить ↗'),'mq-edit mq-open')
+ a.href=(ru?'ru-':'')+'studio.html#'+row.id
+ a.target='_blank';a.rel='noopener';return a
+}
+document.addEventListener('click',event=>{
+ const link=event.target.closest('a.mq-open')
+ if(!link||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||innerWidth<800)return
+ const w=window.open('about:blank','_blank','popup=yes,width=1260,height=900,resizable=yes,scrollbars=yes')
+ if(w){event.preventDefault();w.opener=null;w.location.replace(link.href)}
+})
+document.getElementById('copyPalette').onclick=async function(){
+ const box=this.previousElementSibling
+ try{await navigator.clipboard.writeText(box.textContent);this.textContent=t('Copied','Скопировано')}
+ catch{const r=document.createRange();r.selectNodeContents(box);getSelection().removeAllRanges();getSelection().addRange(r);this.textContent=t('Press Ctrl+C','Нажми Ctrl+C')}
+}
 function jsonLink(row){return download('collection/'+row.id+'.json?v=21','↓ JSON',row.name[lang]+'.json')}
 const closeButton=$('#dismiss')
 function show(row){
@@ -73,7 +89,7 @@ for(const row of collection){
  large.onclick=title.onclick;preview.append(large)
  bar.append(title);tile.append(bar,preview)
  const note=make("div","","install")
- note.append(jsonLink(row));tile.append(note)
+ note.append(studioLink(row),jsonLink(row));tile.append(note)
  $('#samples').append(tile);lazy.observe(tile)
 }
 function filter(category,term){
