@@ -132,7 +132,8 @@ body{max-width:none;padding:0 clamp(12px,1.8vw,40px);margin:0;background:#111119
  #miniBar button{font-size:13px;padding-inline:9px}
 }
 @media(max-height:500px) and (max-width:1090px){#miniCard{max-height:60px}}
-</style><div id="mast"><strong>Midnight Quill</strong><a href="ru-regex.html" style="color:#edc89e;text-decoration:none">← В библиотеку</a><button id="tune" aria-haspopup="dialog">⚙ Настроить панель</button></div><dialog id="pref" aria-labelledby="prefTitle"><header><h2 id="prefTitle">Настроить панель</h2><p>Оставь галочки у нужных инструментов. Скрытые настройки продолжают действовать.</p><div id="prefWarn" role="status"></div></header><div id="prefList"></div><footer><button id="showAll">Показать всё</button><button id="done">Готово</button></footer></dialog><main id="work"><div id="panel"><div id="settings"><aside><small>Тема и палитра</small><select id="theme" aria-label="Тема"></select><select id="presets"><option value="">Применить палитру другой темы…</option></select><div id="fields"></div><div class="row"><button id="randomColor">⚄ Случайные цвета</button><button id="undoColor" style="flex:0 0 40px" disabled title="Предыдущие цвета" aria-label="Предыдущие цвета">↶</button></div><div class="row"><button id="reset">Сбросить цвета</button></div><div id="mine"><small>МОИ ПАЛИТРЫ</small><div class="row"><select id="saved" aria-label="Сохранённые палитры"></select><button title="Удалить палитру" id="remove">×</button></div><button id="remember">Сохранить палитру</button><div hidden id="rememberPanel"><input style="box-sizing:border-box;width:100%;padding:10px;background:#282833;color:inherit;border:1px solid #dcb987;border-radius:7px" id="rememberName" type="text" maxlength="80" placeholder="Название палитры" aria-label="Название палитры"><div class="row"><button id="rememberOk">Сохранить</button><button id="rememberCancel">Отмена</button></div></div><div style="font-size:13px;color:#edc995;overflow-wrap:anywhere" role="status" id="rememberStatus"></div></div></aside><aside><div id="designBox"><small>Оформление шапок</small><select id="scope"><option>Все шапки</option></select><div id="picker"></div><details open id="layers"><summary>Изображения в шапке</summary>
+#work #panel #name42{display:flex;gap:8px;align-items:center;margin:5px 0;color:#d9bd98;font-size:13px;white-space:nowrap}#projectName{background:#12121b;color:#f4ede7;min-width:0;width:100%;height:auto;padding:9px;border:1px solid #525262;border-radius:6px;cursor:text}#theme{min-width:0}
+</style><div id="mast"><strong>Midnight Quill</strong><a href="ru-regex.html" style="color:#edc89e;text-decoration:none">← В библиотеку</a><button id="tune" aria-haspopup="dialog">⚙ Настроить панель</button></div><dialog id="pref" aria-labelledby="prefTitle"><header><h2 id="prefTitle">Настроить панель</h2><p>Оставь галочки у нужных инструментов. Скрытые настройки продолжают действовать.</p><div id="prefWarn" role="status"></div></header><div id="prefList"></div><footer><button id="showAll">Показать всё</button><button id="done">Готово</button></footer></dialog><main id="work"><div id="panel"><div id="settings"><aside><small>Тема и палитра</small><div class="row"><select id="theme" aria-label="Тема"></select><button id="create42" style="flex:0 0 auto;width:auto;color:#ffdbad;border-color:#96755d">＋ Новая</button></div><label id="name42">Имя JSON<input id="projectName" maxlength="80" type="text" autocomplete="off"></label><select id="presets"><option value="">Применить палитру другой темы…</option></select><div id="fields"></div><div class="row"><button id="randomColor">⚄ Случайные цвета</button><button id="undoColor" style="flex:0 0 40px" disabled title="Предыдущие цвета" aria-label="Предыдущие цвета">↶</button></div><div class="row"><button id="reset">Сбросить цвета</button></div><div id="mine"><small>МОИ ПАЛИТРЫ</small><div class="row"><select id="saved" aria-label="Сохранённые палитры"></select><button title="Удалить палитру" id="remove">×</button></div><button id="remember">Сохранить палитру</button><div hidden id="rememberPanel"><input style="box-sizing:border-box;width:100%;padding:10px;background:#282833;color:inherit;border:1px solid #dcb987;border-radius:7px" id="rememberName" type="text" maxlength="80" placeholder="Название палитры" aria-label="Название палитры"><div class="row"><button id="rememberOk">Сохранить</button><button id="rememberCancel">Отмена</button></div></div><div style="font-size:13px;color:#edc995;overflow-wrap:anywhere" role="status" id="rememberStatus"></div></div></aside><aside><div id="designBox"><small>Оформление шапок</small><select id="scope"><option>Все шапки</option></select><div id="picker"></div><details open id="layers"><summary>Изображения в шапке</summary>
 <div class="row switches"><button id="photoSwitch" aria-controls="photoPane" aria-pressed="true">Картинка</button><button id="graphicSwitch" aria-controls="graphicPane" aria-pressed="false">Графика</button></div>
 <div id="photoPane"><p>Фон для всех шести шапок. Орнамент остаётся поверх него.</p><div id="artLabel"></div><label id="pick">Загрузить PNG, JPG или WebP<input hidden id="upload" type="file" accept="image/png,image/jpeg,image/webp"></label><button id="originalArt">Настроить встроенную картинку</button><div id="sliders" hidden><label>Масштаб<input type="range" min="20" max="250" id="size"><code id="sizeval"></code></label><label>По X<input type="range" min="0" max="100" id="x"><code id="xval"></code></label><label>По Y<input type="range" min="0" max="100" id="y"><code id="yval"></code></label><label>Затемнение<input type="range" min="0" max="100" id="shade"><code id="shadeval"></code></label></div><div class="row"><button id="noArt">Убрать фон</button><button id="restoreArt">Вернуть фон</button></div></div>
 <div id="graphicPane" hidden><p>24 узора и свой рисунок поверх фона. Применяется к выбранным шапкам.</p><select id="group"><option>Ботаника</option><option>Небо</option><option>Море</option><option>Линии и узоры</option></select><div id="ornaments"></div><div id="chosen"></div><label id="decoUpload">＋ Свой орнамент<input hidden id="customDeco" type="file" accept="image/png,image/webp,image/jpeg"></label><div class="row"><button id="plain">Без декора</button><button id="flip">Отразить</button></div><div id="shape"></div></div></details><details id="layout"><summary>Форма и рамка</summary></details><details id="letters"><summary>Шрифт и символы</summary></details><details id="names"><summary>Названия блоков</summary><p>Пустое поле оставляет исходную надпись. Доступны {{user}} и {{char}}.</p></details><button id="clearD">Сбросить оформление шапок</button></div></aside></div><div id="dock"><small id="lineLabel">СТРОКА PALETTE</small><textarea id="line" rows="3" spellcheck="false"></textarea><div id="error"></div><div class="row"><button id="copy">Копировать</button><button id="save">Скачать JSON</button></div><div id="notice" role="status"></div></div></div><div><div class="bar"><span id="weight"></span><button id="mobile">Телефон</button></div><section id="view"></section></div></main>
@@ -161,14 +162,28 @@ el('undoColor').onclick=()=>{
  if(p&&p.index===theme.selectedIndex){line.value=p.value;update()}
  el('undoColor').disabled=!prevColors.length
 }
+const recentHues=[]
 function randomPalette(){
- const r=Math.random,h=r()*360,d=[20,42,155,185,225][Math.floor(r()*5)]*(r()<.5?-1:1)
- function hex(angle,s,l){
- const f=n=>{const k=(n+angle/30+24)%12;return Math.round(255*(l-s*Math.min(l,1-l)*Math.max(-1,Math.min(k-3,9-k,1)))).toString(16).padStart(2,'0')}
+ const r=Math.random,between=(a,b)=>a+(b-a)*r(),pick=a=>a[Math.floor(r()*a.length)]
+ function hex(h,s,l){
+ const f=n=>{let k=(n+h/30+60)%12;return Math.round(255*(l-s*Math.min(l,1-l)*Math.max(-1,Math.min(k-3,9-k,1)))).toString(16).padStart(2,'0')}
  return '#'+f(0)+f(8)+f(4)
  }
- const vals=[hex(h,.5+r()*.42,.72+r()*.1),hex(h+d,.48+r()*.47,.82+r()*.09),hex(h,.48,.96),hex(h+15,.18+r()*.4,.045+r()*.05),hex(h+d,.26+r()*.35,.12+r()*.065)]
- return keys.map((k,i)=>'--ib-'+k+':'+vals[i]).join(';')
+ function lum(c){return c.slice(1).match(/../g).reduce((a,v,i)=>{const n=parseInt(v,16)/255;return a+[.2126,.7152,.0722][i]*(n<=.04045?n/12.92:((n+.055)/1.055)**2.4)},0)}
+ let h=r()*360
+ for(let i=0;i<60&&recentHues.some(x=>Math.abs((h-x+540)%360-180)<35);i++)h=r()*360
+ recentHues.unshift(h);recentHues.length=Math.min(4,recentHues.length)
+ const style=pick(['ink','jewel','smoke','dusk','neon','mono'])
+ const mate=h+between(23,197)*pick([-1,1]),bg=pick([mate,h,h+180,r()*360]),end=style==='mono'?bg:pick([h,mate,bg+between(-85,85)])
+ const sat=style==='smoke'?between(.05,.24):style==='ink'?between(.02,.42):between(.35,.99)
+ function dark(angle,s,l){let c=hex(angle,s,l);while(lum(c)>.075)c=hex(angle,s,l*=.89);return c}
+ const x=dark(bg,sat,style==='ink'?between(.01,.045):between(.04,.23)),y=dark(end,style==='mono'?sat:between(.1,.98),between(.09,.34))
+ const limit=Math.max(lum(x),lum(y))
+ function accent(angle,s){let l=between(.36,.8),c=hex(angle,s,l);while((lum(c)+.05)/(limit+.05)<4.5)c=hex(angle,s,l+=.035);return c}
+ const a=accent(h,style==='neon'?1:between(.32,1)),b=accent(style==='mono'?h+12:mate,between(.19,1)),ink=hex(pick([h,mate,bg]),between(.08,.72),between(.88,.995))
+ const angle=Math.floor(r()*360),pos=Math.floor(between(22,78))
+ const body=pick(['linear-gradient('+angle+'deg,var(--ib-bg),var(--ib-bg2))','linear-gradient('+angle+'deg,var(--ib-bg2),var(--ib-bg) '+pos+'%,var(--ib-bg2))','radial-gradient(ellipse at '+pos+'% 0%,var(--ib-bg2),var(--ib-bg))'])
+ return keys.map((k,i)=>'--ib-'+k+':'+[a,b,ink,x,y][i]).join(';')+';--cos-body:'+body+';--cos-head:linear-gradient('+Math.floor(between(55,135))+'deg,var(--ib-bg),color-mix(in srgb,var(--ib-bg2) 85%,var(--ib-a)) '+pos+'%,var(--ib-bg));--cos-edge:color-mix(in srgb,var(--ib-b) 56%,transparent)'
 }
 el('randomColor').onclick=()=>useColors(randomPalette())
 function clearColors(){prevColors=[];el('undoColor').disabled=true}
@@ -211,6 +226,38 @@ el('remove').onclick=()=>{if(saved.selectedIndex>0&&saved.selectedIndex<=state.s
 el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(rules.at(-1).replaceString);el('notice').textContent='Строка скопирована'}catch{line.focus();line.select();el('notice').textContent='Нажми Ctrl+C'}}
 
 data.forEach((v,i)=>theme.add(new Option(v.name.split(' — ')[0],i)))
+const en42=document.documentElement.lang==='en',name42=el('projectName')
+state.names??={};state.custom??=[]
+function add42(n){
+ const i=data.length,base=structuredClone(data[5])
+ base.name=n;base.a.at(-1).replaceString='--ib-a:#D9B4EF;--ib-b:#E8C99B;--ib-ink:#F7F1FA;--ib-bg:#13121C;--ib-bg2:#29263E;--cos-body:linear-gradient(135deg,var(--ib-bg),var(--ib-bg2));--cos-head:linear-gradient(90deg,var(--ib-bg),var(--ib-bg2));--cos-edge:var(--ib-a)'
+ data.push(base);theme.add(new Option(n,i))
+}
+state.custom.forEach(add42)
+function title42(){name42.value=state.names[theme.selectedIndex]||theme.options[theme.selectedIndex].textContent;name42.setCustomValidity('')}
+name42.oninput=()=>{
+ name42.setCustomValidity('')
+ const i=theme.selectedIndex,n=name42.value.trim()
+ if(!n)return
+ state.names[i]=n
+ if(i>=21){state.custom[i-21]=n;theme.options[i].textContent=n;data[i].name=n}
+ persist()
+}
+el('create42').onclick=()=>{
+ const n=(en42?'New theme ':'Новая тема ')+(state.custom.length+1)
+ state.custom.push(n);add42(n);theme.selectedIndex=data.length-1
+ theme.onchange();name42.focus();name42.select()
+}
+function export42(){
+ const n=name42.value.trim().replace(/\.json$/i,'').trim()
+ if(!n||/[<>:"/\\|?*]|[.]$/.test(n)||/^(con|prn|aux|nul|com\d|lpt\d)(\.|$)/i.test(n)){
+ name42.setCustomValidity(en42?'Enter a valid filename':'Введи допустимое имя файла');name42.reportValidity();return
+ }
+ const a=document.createElement('a'),custom=theme.selectedIndex>=21||n!==theme.options[theme.selectedIndex].textContent
+ const out=custom?rules.map(r=>({...r,id:crypto.randomUUID(),scriptName:n+' · '+r.scriptName.replace(/^.*?[·✧]\s*(?=\d)/,'')})):rules
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,1)],{type:'application/json'}));a.download=n+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+
 theme.selectedIndex=data[state.last]&&state.drafts[state.last]?state.last:10
 function validPalette(v){
  if(typeof v!=='string')return false
@@ -241,7 +288,7 @@ function update(){
  if(tail.length){line.value=rules.at(-1).replaceString;if(was!==line.value)rendered=-1}
  
  saved.selectedIndex=0;el('remove').disabled=true
- state.last=theme.selectedIndex;state.drafts[state.last]=rules.at(-1).replaceString;if(state.last<21)persist()
+ state.last=theme.selectedIndex;state.drafts[state.last]=rules.at(-1).replaceString;persist()
  if(rendered===state.last){
  el('view').querySelectorAll('details').forEach(d=>{if(d.style.getPropertyValue('--ib-a'))keys.forEach((k,i)=>d.style.setProperty('--ib-'+k,vals[i]))})
  return
@@ -312,11 +359,11 @@ el('upload').onchange=async e=>{
  }catch{el('notice').textContent='Не удалось открыть картинку. Выбери PNG, JPG или WebP.'}
 }
 
-theme.onchange=()=>{clearColors();design=read(keyD(),blank());;refreshD();loadArt();line.value=state.drafts[theme.selectedIndex]||rules.at(-1).replaceString;update()}
+theme.onchange=()=>{title42();clearColors();design=read(keyD(),blank());;refreshD();loadArt();line.value=state.drafts[theme.selectedIndex]||rules.at(-1).replaceString;update()}
 el('reset').onclick=()=>{rules=prepare();line.value=rules.at(-1).replaceString;update()}
 
 line.oninput=update
-el('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(rules,null,1)],{type:'application/json'}));a.download=data[theme.selectedIndex].name.replace(/\.json$/i,'')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+el('save').onclick=export42
 const motifs=['Олива','Папоротник','Сакура','Эвкалипт','Лаванда','Лотос','Фазы Луны','Созвездие','Орбиты','Звездопад','Солнце','Астролябия','Волны','Ракушка','Жемчуг','Медуза','Кораллы','Компас','Ар-деко','Филигрань','Кристаллы','Кружево','Витраж','Перо']
 const cache=new Map()
 function ornament(n,color){
