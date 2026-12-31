@@ -4,7 +4,7 @@ try{theme(localStorage.mqLight==='1')}catch{}
 mode.onclick=()=>theme(!document.body.classList.contains('light'))
 const results=d.querySelector('div')
 const prefix=ru?'ru-':''
-const suggestions=['index.html','mechanics.html','guides.html#parallel','extensions.html#lorebook-studio','regex.html#koi-pond','appearance.html']
+const suggestions=['index.html','mechanics.html','guides.html#preset','extensions.html#lorebook-studio','regex.html#koi-pond','appearance.html']
  .map(path=>index.find(item=>item[0]===prefix+path)).filter(Boolean)
 function normalizeQuery(s){return s.trim().toLowerCase().replaceAll('ё','е')}
 function search(){
