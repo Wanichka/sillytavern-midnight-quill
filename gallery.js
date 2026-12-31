@@ -11,7 +11,7 @@ const sample=`<general_stats>
 <outfit>${t('Wool coat, scarf','Шерстяное пальто, шарф')}</outfit>
 <inventory>${t('Notebook, key','Блокнот, ключ')}</inventory>
 <fatigue>32 / 100 (${t('Mild','Лёгкая')})</fatigue>
-<phys_state>86 / 100 (${t('Good','Хорошее')})</phys_state>
+
 </user_stats>
 <char_stats>
 <char_info>Robin: ${t('Travelling archivist','Странствующий архивист')}</char_info>
@@ -19,7 +19,7 @@ const sample=`<general_stats>
 <char_skills>Robin: ${t('Cartography','Картография')}</char_skills>
 </char_stats>`
 function source(row){
- if(!cache.has(row.id))cache.set(row.id,fetch('collection/'+row.id+'.json?v=21').then(r=>r.json()).then(async json=>{
+ if(!cache.has(row.id))cache.set(row.id,fetch('collection/'+row.id+'.json?v=4').then(r=>r.json()).then(async json=>{
  let html=RegexPreview.buildPreview(json,{sample,user:'Player',char:'Character'}).html
  return `<!doctype html><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';img-src data:;base-uri 'none';form-action 'none'"><style>
  *{box-sizing:border-box}body{margin:0;padding:2px;color:#eee;font:14px/1.35 "Segoe UI",sans-serif;display:grid;gap:8px;overflow-wrap:anywhere}summary{cursor:pointer;list-style:none}details{margin:0!important;min-width:0}summary::-webkit-details-marker{display:none}html{overflow:hidden;color-scheme:dark;background:#1a1b2b}
@@ -44,22 +44,17 @@ function download(path,label,name){
  const link=make('a',label);link.href=path;link.download=name;return link
 }
 function studioLink(row){
- const a=make('a',t('Customize ↗','Настроить ↗'),'mq-edit mq-open')
+ const a=make('a',t('Customize →','Настроить →'),'mq-edit mq-open')
  a.href=(ru?'ru-':'')+'studio.html#'+row.id
- a.target='_blank';a.rel='noopener';return a
+ return a
 }
-document.addEventListener('click',event=>{
- const link=event.target.closest('a.mq-open')
- if(!link||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||innerWidth<800)return
- const w=window.open('about:blank','_blank','popup=yes,width=1260,height=900,resizable=yes,scrollbars=yes')
- if(w){event.preventDefault();w.opener=null;w.location.replace(link.href)}
-})
+
 document.getElementById('copyPalette').onclick=async function(){
  const box=this.previousElementSibling
  try{await navigator.clipboard.writeText(box.textContent);this.textContent=t('Copied','Скопировано')}
  catch{const r=document.createRange();r.selectNodeContents(box);getSelection().removeAllRanges();getSelection().addRange(r);this.textContent=t('Press Ctrl+C','Нажми Ctrl+C')}
 }
-function jsonLink(row){return download('collection/'+row.id+'.json?v=21','↓ JSON',row.name[lang]+'.json')}
+function jsonLink(row){return download('collection/'+row.id+'.json?v=4','↓ JSON',row.name[lang]+'.json')}
 const closeButton=$('#dismiss')
 function show(row){
  const content=zoom.querySelector('section'),bar=make('div','','sample-bar')

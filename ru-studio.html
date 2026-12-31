@@ -1,12 +1,12 @@
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Midnight Quill · Конструктор регексов</title>
 <style>
 *{box-sizing:border-box}body{background:#121219;color:#f4ede7;margin:4vw auto;max-width:1180px;padding:0 20px;font:15px/1.5 "Segoe UI",sans-serif}main{display:grid;grid-template-columns:320px 1fr;gap:26px}aside{background:#1d1d28;border:1px solid #393949;padding:20px;border-radius:18px;align-self:start}h1{font:36px Georgia;margin:6px 0 25px}small{letter-spacing:3px;color:#d9b795}label{display:flex;align-items:center;gap:10px;margin:12px 0}code{margin-left:auto;color:#dad2cd}input{width:42px;height:30px;background:none;border:0;padding:0;cursor:pointer}select,button,textarea{width:100%;border:1px solid #434354;border-radius:9px;color:inherit;background:#292937;font:inherit;padding:9px;cursor:pointer;margin:4px 0}textarea{font:13px/1.5 Consolas,monospace;cursor:text;resize:vertical;word-break:break-all}button:hover{border-color:#e0bb90}#save{background:#e8c69f;color:#281d13;font-weight:600}section{min-width:0}summary::-webkit-details-marker{display:none}#error{color:#ffa392}@media(max-width:770px){main{grid-template-columns:1fr}}
-body{margin:24px auto;background:radial-gradient(ellipse at 12% 0%,#282232 0,transparent 42%),#111119;min-height:100vh}aside{padding:16px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;scrollbar-width:thin}input{width:46px;padding:0;height:30px}label{margin:6px 0}code{color:#ead9c8}button,select{padding:8px;font-size:14px}textarea{font-size:13px;resize:none}h1{font-size:32px;margin:6px 0 18px}.row{display:flex;gap:7px;align-items:center}.row button{flex:1}.row select{min-width:0;flex:3}#notice{font-size:13px;color:#dac4aa;min-height:20px;text-align:center}summary{cursor:pointer}aside>small{display:block;font:12px Segoe UI;letter-spacing:1px;margin:10px 0 3px}#remove{max-width:37px}button:disabled{opacity:.5;cursor:default}@media(max-width:770px){aside{position:static;max-height:none}}@media(max-height:760px){aside{position:static;max-height:none}} aside details{padding:10px 0;border-block:1px solid #47404d;margin:9px 0}aside summary{color:#efc899}input[type=range]{flex:1;accent-color:#e2af93}aside details button,aside details label{font-size:13px}#artLabel{font-size:13px;color:#afa7c0;margin-top:8px}#pick{padding:8px;background:#383448;cursor:pointer;justify-content:center;border-radius:8px}#ornaments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:6px 0}#ornaments button{margin:0;padding:6px 3px;background:#14141e;font-size:12px;color:#ded6d0}#ornaments button.picked{background:#463433;border-color:#eac18a}#ornaments img{width:100%;display:block;margin-bottom:4px}aside label select{width:58%;margin-left:auto}aside details input[type=text]{min-width:0;width:100%;background:#272634;color:inherit;border:1px solid #444050;border-radius:6px;padding:8px}#shape input[type=color]{margin-left:auto}#shape input[type=range],#layout input[type=range],#letters input[type=range]{max-width:45%;margin-left:auto}#chosen,#weight{font-size:12px;color:#e8c89f}#view.narrow{max-width:390px;margin:auto}#view{margin-top:0;min-width:0}main{align-items:start}.bar{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.bar button{width:auto}#decoUpload{cursor:pointer;justify-content:center;padding:8px;background:#363243;border-radius:8px}aside summary{padding:3px 0}aside{scrollbar-color:#60535b transparent}#designBox{padding-top:10px;border-top:1px solid #403a44;margin-top:12px}#designBox small{color:#e8c89f}#layers .switches{margin:9px 0 6px;padding:3px;gap:3px;border-radius:10px;background:#13131b;border:1px solid #393944}#layers .switches button{border:1px solid transparent;background:transparent;color:#b8b4c3;margin:0;padding:7px 3px}#layers .switches button[aria-pressed=true]{background:#42353a;color:#ffdfb6;border-color:#967659}#layers .switches button:hover{color:#ffdfb6}#layers p{margin:8px 0 10px}#layers [hidden]{display:none!important}.mq-hide{display:none!important}#mine{margin-top:11px}#mine small{color:#e8c89f}#tune{width:auto;color:#eac79e;background:transparent;font-size:13px;border:1px solid #554b48;padding:7px 12px}#pref{width:min(490px,94vw);max-height:86vh;border:1px solid #534951;background:#1c1c26;color:#f4ede7;border-radius:16px;padding:0;box-shadow:0 20px 70px #0009}#pref[open]{display:flex;flex-direction:column}#pref::backdrop{background:#08080dbb}#pref header,#pref footer{padding:16px 21px;flex:none}#pref header{border-bottom:1px solid #373540}#pref h2{font:24px Georgia;margin:0}#pref p{font-size:13px;color:#c5bec8;margin:6px 0 0}#prefList{overflow:auto;scrollbar-width:thin;padding:8px 20px}#prefList label{display:flex;align-items:center;margin:0;gap:12px;padding:7px 5px;cursor:pointer;font-size:14px}#prefList label:hover{background:#292935;border-radius:7px}#prefList input{width:17px;height:17px;accent-color:#eac79e;margin:0}#prefList article{border-bottom:1px solid #363640;padding:9px 0}#prefList strong{display:block;color:#eac79e;font-size:12px;letter-spacing:1px;text-transform:uppercase;margin:4px 5px 6px}#prefList details{padding-left:34px}#prefList summary{color:#bfb5cc;font-size:13px;padding:5px 0}#prefList summary:before{content:'＋  '}#prefList details[open] summary:before{content:'−  '}#prefList label:has(input:disabled){opacity:.5}#pref footer{border-top:1px solid #373540;display:flex;gap:10px}#done{background:#e8c69f;color:#281d13;font-weight:600}#prefWarn{color:#ffb5a0;font-size:12px}@media(max-width:770px){aside{max-height:46vh;overflow-y:auto;position:static}body{margin-top:10px}main{gap:14px}h1{font-size:24px}}body{--gold:#edc796}
+body{margin:24px auto;background:radial-gradient(ellipse at 12% 0%,#282232 0,transparent 42%),#111119;min-height:100vh}aside{padding:16px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;scrollbar-width:thin}input{width:46px;padding:0;height:30px}label{margin:6px 0}code{color:#ead9c8}button,select{padding:8px;font-size:14px}textarea{font-size:13px;resize:none}h1{font-size:32px;margin:6px 0 18px}.row{display:flex;gap:7px;align-items:center}.row button{flex:1}.row select{min-width:0;flex:3}#notice{font-size:13px;color:#dac4aa;min-height:20px;text-align:center}summary{cursor:pointer}aside>small{display:block;font:12px Segoe UI;letter-spacing:1px;margin:10px 0 3px}#remove{max-width:37px}button:disabled{opacity:.5;cursor:default}@media(max-width:770px){aside{position:static;max-height:none}}@media(max-height:760px){aside{position:static;max-height:none}} aside details{padding:10px 0;border-block:1px solid #47404d;margin:9px 0}aside summary{color:#efc899}input[type=range]{flex:1;accent-color:#e2af93}aside details button,aside details label{font-size:13px}#artLabel{font-size:13px;color:#afa7c0;margin-top:8px}#pick{padding:8px;background:#383448;cursor:pointer;justify-content:center;border-radius:8px}#ornaments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:6px 0}#ornaments button{margin:0;padding:6px 3px;background:#14141e;font-size:12px;color:#ded6d0}#ornaments button.picked{background:#463433;border-color:#eac18a}#ornaments img{width:100%;display:block;margin-bottom:4px}aside label select{width:58%;margin-left:auto}aside details input[type=text]{min-width:0;width:100%;background:#272634;color:inherit;border:1px solid #444050;border-radius:6px;padding:8px}#shape input[type=color]{margin-left:auto}#shape input[type=range],#layout input[type=range],#letters input[type=range]{max-width:45%;margin-left:auto}#chosen,#weight{font-size:12px;color:#e8c89f}#view.narrow{max-width:390px;margin:auto}#view{margin-top:0;min-width:0}main{align-items:start}.bar{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.bar button{width:auto}#decoUpload{cursor:pointer;justify-content:center;padding:8px;background:#363243;border-radius:8px}aside summary{padding:3px 0}aside{scrollbar-color:#60535b transparent}#designBox{padding-top:10px;border-top:1px solid #403a44;margin-top:12px}#designBox small{color:#e8c89f}#layers .switches{margin:9px 0 6px;padding:3px;gap:3px;border-radius:10px;background:#13131b;border:1px solid #393944}#layers .switches button{border:1px solid transparent;background:transparent;color:#b8b4c3;margin:0;padding:7px 3px}#layers .switches button[aria-pressed=true]{background:#42353a;color:#ffdfb6;border-color:#967659}#layers .switches button:hover{color:#ffdfb6}#layers p{margin:8px 0 10px}#layers [hidden]{display:none!important}.mq-hide{display:none!important}#mine{margin-top:11px}#mine small{color:#e8c89f}#tune{width:auto;color:#eac79e;background:transparent;font-size:13px;border:1px solid #554b48;padding:7px 12px}#pref{width:min(490px,94vw);max-height:86vh;border:1px solid #534951;background:#1c1c26;color:#f4ede7;border-radius:16px;padding:0;box-shadow:0 20px 70px #0009}#pref[open]{display:flex;flex-direction:column}#pref::backdrop{background:#08080dbb}#pref header,#pref footer{padding:16px 21px;flex:none}#pref header{border-bottom:1px solid #373540}#pref h2{font:24px Georgia;margin:0}#pref p{font-size:13px;color:#c5bec8;margin:6px 0 0}#prefList{overflow:auto;scrollbar-width:thin;padding:8px 20px}#prefList label{display:flex;align-items:center;margin:0;gap:12px;padding:7px 5px;cursor:pointer;font-size:14px}#prefList label:hover{background:#292935;border-radius:7px}#prefList input{width:17px;height:17px;accent-color:#eac79e;margin:0}#prefList article{border-bottom:1px solid #363640;padding:9px 0}#prefList strong{display:block;color:#eac79e;font-size:12px;letter-spacing:1px;text-transform:uppercase;margin:4px 5px 6px}#prefList details{padding-left:34px}#prefList summary{color:#bfb5cc;font-size:13px;padding:5px 0}#prefList summary:before{content:'＋  '}#prefList details[open] summary:before{content:'−  '}#prefList label:has(input:disabled){opacity:.5}#pref footer{border-top:1px solid #373540;display:flex;gap:10px}#done{background:#e8c69f;color:#281d13;font-weight:600}#prefWarn{color:#ffb5a0;font-size:12px}
 body{max-width:1840px;margin:16px auto;padding-inline:clamp(12px,2vw,40px)}
 main{gap:16px;align-items:start}main>*{min-width:0}
 aside{padding:14px}aside label{margin:6px 0}aside button,aside select{padding:7px;font-size:14px}
 #fields{margin:9px 0}#mine{margin:10px 0}#mine small{display:none}
-#stylesBox p{font-size:13px;color:#c8bfd1}#presets{display:none}
+#presets{display:none}
 #titleBox,#query{background:#12121b;color:inherit;padding:10px;width:100%;height:auto;border:1px solid #635565;border-radius:8px;font:inherit;cursor:text}
 #books{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
 #books button{text-align:left;overflow-wrap:anywhere;white-space:pre-line;padding:16px}
@@ -23,18 +23,89 @@ main{grid-template-columns:310px minmax(0,1fr)}
 aside{position:static;max-height:none}main>div:last-child{grid-area:1/2/3/3;position:sticky;top:8px;max-height:96vh;overflow:auto}
 }
 @media(max-width:770px){main{display:flex;flex-direction:column}main>*{width:100%}main>div:last-child{position:static;max-height:none}aside{max-height:50vh}}
-#randomColor{background:linear-gradient(110deg,#493544,#373556);border-color:#71566c;color:#ffe3cb}</style><small>MIDNIGHT QUILL　 /　 STUDIO</small><div class="bar"><h1 style="margin:0">Палитры</h1><button id="tune" aria-haspopup="dialog">⚙ Настроить панель</button></div><dialog id="pref" aria-labelledby="prefTitle"><header><h2 id="prefTitle">Настроить панель</h2><p>Оставь галочки у нужных инструментов. Скрытые настройки продолжают действовать.</p><div id="prefWarn" role="status"></div></header><div id="prefList"></div><footer><button id="showAll">Показать всё</button><button id="done">Готово</button></footer></dialog><main><aside><small>ТЕМА</small><select aria-label="Тема" id="theme"></select><select id="presets"><option value="">Применить палитру другой темы…</option></select><div id="fields"></div><div class="row"><button id="randomColor">⚄ Случайные цвета</button><button id="undoColor" style="flex:0 0 40px" disabled title="Предыдущие цвета" aria-label="Предыдущие цвета">↶</button></div><div class="row"><button id="pl">Слива и золото</button><button id="reset">Сбросить</button></div><div id="mine"><small>МОИ ПАЛИТРЫ</small><div class="row"><select id="saved" aria-label="Сохранённые палитры"></select><button title="Удалить палитру" id="remove">×</button></div><button id="remember">Сохранить только цвета</button><div hidden id="rememberPanel"><input style="box-sizing:border-box;width:100%;padding:10px;background:#282833;color:inherit;border:1px solid #dcb987;border-radius:7px" id="rememberName" type="text" maxlength="80" placeholder="Название палитры" aria-label="Название палитры"><div class="row"><button id="rememberOk">Сохранить</button><button id="rememberCancel">Отмена</button></div></div><div style="font-size:13px;color:#edc995;overflow-wrap:anywhere" role="status" id="rememberStatus"></div></div><small id="lineLabel">СТРОКА PALETTE</small><textarea id="line" rows="3" spellcheck="false"></textarea><div id="error"></div><div class="row"><button id="copy">Копировать</button><button id="save">Скачать JSON</button></div><div id="notice" role="status"></div></aside><aside><div id="designBox"><small>ШАПКИ</small><select id="scope"><option>Все шапки</option></select><details open id="layers"><summary>Изображения в шапке</summary>
+#randomColor{background:linear-gradient(110deg,#493544,#373556);border-color:#71566c;color:#ffe3cb}body{max-width:2100px;margin:0 auto;padding:0 20px 24px;background:radial-gradient(ellipse at top left,#242030,transparent 55%),#11121a}
+#mast{display:flex;align-items:center;gap:26px;border-bottom:1px solid #363543;margin-bottom:16px;padding:10px 0}
+#mast strong{font:22px Georgia;color:#f2d5b2}#mast #tabs{flex:1;margin:0;max-width:290px}#mast #tune{width:auto;margin-left:auto}
+#mast #tabs button{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:#b9b6c8}
+#mast #tabs button[aria-pressed=true]{border-color:#e9ba8d;color:#ffe0bd}
+#shelf:not([hidden]){display:grid;grid-template-columns:182px 1fr;gap:15px}
+#folders{position:sticky;top:15px;align-self:start}
+#folders button{display:flex;justify-content:space-between;text-align:left;background:none;border-color:transparent;font-size:14px;color:#c5c3cf;margin:1px 0}
+#folders button[aria-pressed=true],#folders button:hover{background:#2c2936;color:#ffdaaf}
+#folders i{font-style:normal;opacity:.65}
+#query{max-width:430px;margin:0 15px 15px 0}#folder{font-size:13px;color:#ada9bc}
+#books{grid-template-columns:repeat(auto-fill,minmax(min(100%,285px),1fr));gap:13px}
+#books article{background:#1b1c26;border:1px solid #333544;border-radius:12px;overflow:hidden;min-width:0}
+#books article:hover{border-color:#a48369}
+#books header,#books footer{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:10px 12px}
+#books header{font:15px Georgia;min-height:48px;overflow-wrap:anywhere}
+#books small{font:11px Segoe UI;letter-spacing:0;border:1px solid #383848;border-radius:20px;padding:3px 7px;color:#c6c1cf}
+#books iframe{display:block;width:100%;height:325px;background:#101118;border:0}
+#books footer button{font:13px Segoe UI;padding:7px;margin:0;text-align:center;background:transparent}
+#books footer button:last-child{background:#312b31;color:#f4cfa8;border-color:#594443}
+#work aside{background:#1d1d28;border-radius:15px;padding:18px}
+#work #designBox{border:0;padding:0;margin:0}
+#work #designBox>small,#work aside:first-child>small:first-child{display:block;font:18px Georgia;letter-spacing:0;margin:0 0 10px;color:#f4d3ad}
+#work #fields{padding-block:7px;border-block:1px solid #383847}
+#work #fields input{border-radius:8px;overflow:hidden}
+#work #fields input::-webkit-color-swatch{border:0;border-radius:5px}
+#work #saveTheme{background:#ebc79e;color:#211b16}
+#work>div:last-child{padding:0 12px}
+#work .bar{margin:0 0 9px}#work .bar:before{content:'Предпросмотр';font:20px Georgia;margin-right:auto}
+#work .bar{gap:12px}#work #notice{font-size:12px;color:#aba7ba}
+@media(max-width:780px){#shelf:not([hidden]){grid-template-columns:1fr}#folders{position:static;display:flex;overflow:auto}#folders button{white-space:nowrap;gap:10px}#mast{flex-wrap:wrap;gap:8px}#mast strong{display:none}}
+body{max-width:none;padding:0 clamp(12px,1.8vw,40px);margin:0;background:#111119}
+#mast{margin-bottom:14px;padding:8px 0}
+#work:not([hidden]){display:grid;grid-template-columns:clamp(620px,43vw,880px) minmax(0,1fr);gap:clamp(14px,1.5vw,36px);align-items:start}
+#work #panel{background:#1d1d28;border:1px solid #393949;border-radius:16px;padding:18px;position:sticky;top:8px;max-height:calc(100dvh - 16px);display:flex;flex-direction:column;min-width:0}
+#settings{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.17fr);gap:24px;min-height:0;overflow:auto;scrollbar-width:thin}
+#work #panel aside{background:none;border:0;box-shadow:none;padding:0;position:static;max-height:none;overflow:visible;border-radius:0}
+#panel #designBox>small,#work #panel aside:first-child>small:first-child{margin:0 0 9px}
+#panel button,#panel select,#panel #titleBox{font-size:14px;padding:8px 7px;min-height:35px;margin:3px 0;border-radius:7px}
+#panel button:hover{border-color:#e3ba94}
+#panel #titleBox{margin:3px 0}
+#panel #pl,#panel #notice:empty,#panel details>summary,#panel #photoPane p,#panel #graphicPane p{display:none}
+#work #fields{padding:7px 0;margin:10px 0;border-color:#393946}
+#work #fields label{margin:5px 0}
+#work #fields input{width:47px;height:29px}
+#panel #mine{margin:7px 0 0}
+#picker{display:flex;gap:4px;flex-wrap:wrap;margin:7px 0}
+#panel #picker button{width:auto;flex:1;padding:6px 5px;font-size:13px;min-height:31px}
+#picker button[aria-pressed=true]{color:#ffdcac;border-color:#a78067;background:#413439}
+#panel details{border:none;margin:4px 0;padding:0}
+#panel details label{margin:6px 0}
+#panel #ornaments{grid-template-columns:repeat(3,minmax(0,1fr))}
+#panel #ornaments button{min-width:0;font-size:12px}
+#dock{border-top:1px solid #41414e;margin-top:14px;padding-top:12px;display:grid;grid-template-columns:minmax(0,1fr) 148px;gap:3px 14px;align-items:center}
+#dock #lineLabel{grid-column:1/-1;font:12px Segoe UI;letter-spacing:1.5px}
+#dock #line{height:94px;resize:none;margin:0;font:13px/1.45 Consolas,monospace;overflow-wrap:anywhere;scrollbar-width:thin}
+#dock .row{grid-column:2;grid-row:2;display:grid;gap:3px}
+#dock #error,#dock #notice{grid-column:1/-1;margin:0}
+#work>div:last-child{grid-area:auto;max-height:none;position:static;overflow:visible;padding:0}
+#panel #saveTheme,#panel #save{background:#edc89e;color:#261c16}
+#panel #randomColor{background:linear-gradient(110deg,#493544,#373556)}
+#panel [hidden]{display:none!important}
+@media(max-height:850px){#work #panel{padding:13px}#panel button,#panel select,#panel #titleBox{min-height:30px;font-size:13px;padding:5px;margin:2px 0}#work #fields label{margin:2px 0}#dock{margin-top:9px;padding-top:8px}#work #fields{margin:6px 0}#dock #line{height:84px;font-size:12px}}
+@media(max-width:1090px){#work:not([hidden]){grid-template-columns:1fr}#work #panel{position:static;max-height:none}#settings{overflow:visible}}
+@media(max-width:620px){#settings,#dock{grid-template-columns:1fr}#dock .row{grid-column:1;grid-row:auto;grid-template-columns:1fr 1fr}#panel #picker button{font-size:12px}}
+#dock #line{height:clamp(132px,16vh,160px)}#panel #picker button{padding-inline:7px}@media(max-width:1090px) and (min-width:780px){#work:not([hidden]){grid-template-columns:345px minmax(0,1fr)}#settings{grid-template-columns:1fr;overflow:auto}#work #panel{position:sticky;max-height:calc(100dvh - 16px)}#dock{grid-template-columns:1fr}#dock .row{grid-column:1;grid-row:auto;grid-template-columns:1fr 1fr}}
+@media(max-width:779px){#work #panel{max-height:56dvh}#settings{overflow:auto}#dock #line{height:60px}#mast{gap:5px}}
+</style><div id="mast"><strong>Midnight Quill</strong><a href="ru-regex.html" style="color:#edc89e;text-decoration:none">← Библиотека</a><button id="tune" aria-haspopup="dialog">⚙ Настроить панель</button></div><dialog id="pref" aria-labelledby="prefTitle"><header><h2 id="prefTitle">Настроить панель</h2><p>Оставь галочки у нужных инструментов. Скрытые настройки продолжают действовать.</p><div id="prefWarn" role="status"></div></header><div id="prefList"></div><footer><button id="showAll">Показать всё</button><button id="done">Готово</button></footer></dialog><main id="work"><div id="panel"><div id="settings"><aside><small>Тема и палитра</small><select id="theme" aria-label="Тема"></select><select id="presets"><option value="">Применить палитру другой темы…</option></select><div id="fields"></div><div class="row"><button id="randomColor">⚄ Случайные цвета</button><button id="undoColor" style="flex:0 0 40px" disabled title="Предыдущие цвета" aria-label="Предыдущие цвета">↶</button></div><div class="row"><button id="reset">Сбросить цвета</button></div><div id="mine"><small>МОИ ПАЛИТРЫ</small><div class="row"><select id="saved" aria-label="Сохранённые палитры"></select><button title="Удалить палитру" id="remove">×</button></div><button id="remember">Сохранить палитру</button><div hidden id="rememberPanel"><input style="box-sizing:border-box;width:100%;padding:10px;background:#282833;color:inherit;border:1px solid #dcb987;border-radius:7px" id="rememberName" type="text" maxlength="80" placeholder="Название палитры" aria-label="Название палитры"><div class="row"><button id="rememberOk">Сохранить</button><button id="rememberCancel">Отмена</button></div></div><div style="font-size:13px;color:#edc995;overflow-wrap:anywhere" role="status" id="rememberStatus"></div></div></aside><aside><div id="designBox"><small>Оформление шапок</small><select id="scope"><option>Все шапки</option></select><div id="picker"></div><details open id="layers"><summary>Изображения в шапке</summary>
 <div class="row switches"><button id="photoSwitch" aria-controls="photoPane" aria-pressed="true">Картинка</button><button id="graphicSwitch" aria-controls="graphicPane" aria-pressed="false">Графика</button></div>
 <div id="photoPane"><p>Фон для всех шести шапок. Орнамент остаётся поверх него.</p><div id="artLabel"></div><label id="pick">Загрузить PNG, JPG или WebP<input hidden id="upload" type="file" accept="image/png,image/jpeg,image/webp"></label><button id="originalArt">Настроить встроенную картинку</button><div id="sliders" hidden><label>Масштаб<input type="range" min="20" max="250" id="size"><code id="sizeval"></code></label><label>По X<input type="range" min="0" max="100" id="x"><code id="xval"></code></label><label>По Y<input type="range" min="0" max="100" id="y"><code id="yval"></code></label><label>Затемнение<input type="range" min="0" max="100" id="shade"><code id="shadeval"></code></label></div><div class="row"><button id="noArt">Убрать фон</button><button id="restoreArt">Вернуть фон</button></div></div>
-<div id="graphicPane" hidden><p>24 узора и свой рисунок поверх фона. Применяется к выбранным шапкам.</p><select id="group"><option>Ботаника</option><option>Небо</option><option>Море</option><option>Линии и узоры</option></select><div id="ornaments"></div><div id="chosen"></div><label id="decoUpload">＋ Свой орнамент<input hidden id="customDeco" type="file" accept="image/png,image/webp,image/jpeg"></label><div class="row"><button id="plain">Без декора</button><button id="flip">Отразить</button></div><div id="shape"></div></div></details><details id="layout"><summary>Форма и рамка</summary></details><details id="letters"><summary>Шрифт и символы</summary></details><details id="names"><summary>Названия блоков</summary><p>Пустое поле оставляет исходную надпись. Доступны {{user}} и {{char}}.</p></details><div class="row"><button id="back">↶ Назад</button><button id="next">↷ Вперёд</button></div><button id="clearD">Сбросить оформление шапок</button></div><details id="stylesBox"><summary>Стили шапок</summary><p>Сохраняются орнаменты, форма, шрифт и названия для всех шести шапок. Фон и палитра остаются у темы.</p><div class="row"><select id="designs"></select><button id="eraseD">×</button></div><button id="keepD">Сохранить стиль шапок</button><div hidden id="keepDPanel"><input style="box-sizing:border-box;width:100%;padding:10px;background:#282833;color:inherit;border:1px solid #dcb987;border-radius:7px" id="keepDName" type="text" maxlength="80" placeholder="Название дизайна" aria-label="Название дизайна"><div class="row"><button id="keepDOk">Сохранить</button><button id="keepDCancel">Отмена</button></div></div><div style="font-size:13px;color:#edc995;overflow-wrap:anywhere" role="status" id="keepDStatus"></div></details></aside><div><div class="bar"><span id="weight"></span><button id="mobile">Телефон</button></div><section id="view"></section></div></main>
-<script src="samples.js?v=2"></script><script src="studio-themes.js?v=1"></script><script>
+<div id="graphicPane" hidden><p>24 узора и свой рисунок поверх фона. Применяется к выбранным шапкам.</p><select id="group"><option>Ботаника</option><option>Небо</option><option>Море</option><option>Линии и узоры</option></select><div id="ornaments"></div><div id="chosen"></div><label id="decoUpload">＋ Свой орнамент<input hidden id="customDeco" type="file" accept="image/png,image/webp,image/jpeg"></label><div class="row"><button id="plain">Без декора</button><button id="flip">Отразить</button></div><div id="shape"></div></div></details><details id="layout"><summary>Форма и рамка</summary></details><details id="letters"><summary>Шрифт и символы</summary></details><details id="names"><summary>Названия блоков</summary><p>Пустое поле оставляет исходную надпись. Доступны {{user}} и {{char}}.</p></details><button id="clearD">Сбросить оформление шапок</button></div></aside></div><div id="dock"><small id="lineLabel">СТРОКА PALETTE</small><textarea id="line" rows="3" spellcheck="false"></textarea><div id="error"></div><div class="row"><button id="copy">Копировать</button><button id="save">Скачать JSON</button></div><div id="notice" role="status"></div></div></div><div><div class="bar"><span id="weight"></span><button id="mobile">Телефон</button></div><section id="view"></section></div></main>
+<script src="samples.js?v=2"></script><script>
+(async()=>{
+ const meta={"data": ["Глубинное свечение — Abyssal Glow.json", "Коралловый риф — Coral Reef.json", "Морское стекло — Sea Glass.json", "Морской утёс — Sea Cliff.json", "Лесная фиалка — Woodland Violet.json", "Лесное северное сияние — Forest Aurora.json", "Оливковая роща — Olive Grove.json", "Пруд с кои — Koi Pond.json", "Серебряная пихта — Silver Fir.json", "Звёздная пыль — Stardust.json", "Космос — Cosmos.json", "Кровавая луна — Blood Moon.json", "Дикая орхидея — Wild Orchid.json", "Пыльная роза — Dusty Rose.json", "Цветение сакуры — Cherry Blossom.json", "Летний кофе — Summer Coffee.json", "Палисандр — Rosewood.json", "Янтарный мокко — Amber Mocha.json", "Аметист — Amethyst.json", "Полуночный ирис — Midnight Iris.json", "Сиреневая дымка — Lilac Mist.json"], "plum": "--ib-a:#E7A8B8;--ib-b:#F4D6B0;--ib-ink:#F8EDF2;--ib-bg:#211322;--ib-bg2:#45243D", "sample": "\u003cuser_stats>\u003coutfit>Бархатный плащ, перчатки\u003c/outfit>\u003cinventory>Ключ, карта, перо\u003c/inventory>\u003cfatigue>62 / 100 (Умеренная)\u003c/fatigue>\u003c/user_stats>\u003cgeneral_stats>\u003clocation>Люмерия\u003c/location>\u003ctime>23:45\u003c/time>\u003cweather>Мелкий дождь\u003c/weather>\u003c/general_stats>\u003cchar_stats>\u003cchar_info>Ло: Тёмные волосы, серые глаза\u003c/char_info>\u003crelationship>Ло: Trust/Friendship: 100% Reliable (First); Love/Affection: 100% Love (Second); Desire/Attraction: 100% High (Third); Hostility/Conflict: 0% None (Fourth); Jealousy: 0% None (Fifth)\u003c/relationship>\u003c/char_stats>\u003cuser_horny>\u003cvitality>Высокая\u003c/vitality>\u003c/user_horny>\u003cchar_horny>\u003cvitality>Ло: Средняя\u003c/vitality>\u003c/char_horny>"}
+ window.quillPack={...meta,data:await Promise.all(["deep-glow", "coral-reef", "turquoise", "sea-cliff", "woodland-violet", "forest-aurora", "olive-gold", "koi-pond", "emerald-silver", "cosmos-soft-glow", "cosmos", "black-red", "violet-rose", "dusty-rose", "cherry-blossom", "summer-coffee", "rosewood", "golden-coffee", "lilac", "dark-violet", "dusty-violet"].map(async(id,i)=>{const r=await fetch('collection/'+id+'.json?v=4');if(!r.ok)throw Error(id);return {name:meta.data[i],a:await r.json()}}))}
+ 
 const {data,plum,sample}=window.quillPack
 const el=id=>document.getElementById(id),theme=el('theme'),line=el('line'),keys=['a','b','ink','bg','bg2'],labels=['Акцент','Второй акцент','Текст','Фон','Градиент']
 let rules,rendered=-1,state={drafts:{},saved:[],last:0}
 const storeKey='midnight-quill.web.ru.1'
 try{state=JSON.parse(localStorage.getItem(storeKey))||state}catch{}
 function persist(){
- try{localStorage.setItem(storeKey,JSON.stringify(state));el('notice').textContent='Сохранено в этом браузере'}
+ try{localStorage.setItem(storeKey,JSON.stringify(state));el('notice').textContent=''}
  catch{el('notice').textContent='Автосохранение недоступно. Скачай JSON.'}
 }
 let prevColors=[]
@@ -64,13 +135,13 @@ const saved=el('saved')
 function refresh(){
  saved.replaceChildren(new Option('Применить палитру…',''))
  state.saved.forEach((v,i)=>saved.add(new Option(v.name,String(i))))
- data.forEach((v,i)=>saved.add(new Option("Тема · "+v.name.replace(/\.json$/i,'').split(' — ')[0],"t"+i)))
+ data.slice(0,21).forEach((v,i)=>saved.add(new Option("Тема · "+v.name.replace(/\.json$/i,'').split(' — ')[0],"t"+i)))
  el('remove').disabled=true
 }
 refresh()
-saved.onchange=()=>{if(saved.value.startsWith('t')){line.value=data[+saved.value.slice(1)].a.at(-1).replaceString;update();return;}if(saved.value==='')return;let i=saved.selectedIndex;line.value=state.saved[i-1].value;update();saved.selectedIndex=i;el('remove').disabled=false}
+saved.onchange=()=>{if(saved.value.startsWith('t')){line.value=data[+saved.value.slice(1)].a.at(-1).replaceString.split(";").slice(0,5).join(";");update();return;}if(saved.value==='')return;let i=saved.selectedIndex;line.value=state.saved[i-1].value.split(";").slice(0,5).join(";");update();saved.selectedIndex=i;el('remove').disabled=false}
 
-function inlineSave(key,isDesign){
+function inlineSave(key){
  const panel=el(key+'Panel'),input=el(key+'Name'),ok=el(key+'Ok'),msg=el(key+'Status')
  let overwrite=''
  function reset(){overwrite='';ok.textContent='Сохранить';msg.textContent=''}
@@ -81,16 +152,15 @@ function inlineSave(key,isDesign){
  ok.onclick=()=>{
   const name=input.value.trim()
   if(!name){msg.textContent='Введи название';input.focus();return}
-  if(!isDesign&&el('remember').disabled){msg.textContent='Проверь строку PALETTE';return}
-  const items=[...(isDesign?library:state.saved)]
+  if(el('remember').disabled){msg.textContent='Проверь строку PALETTE';return}
+  const items=[...(state.saved)]
   let i=items.findIndex(v=>v.name===name)
   if(i>=0&&overwrite!==name){overwrite=name;ok.textContent='Заменить';msg.textContent='Такое имя уже есть. Заменить сохранённую версию?';return}
   if(i<0)i=items.length
-  items[i]=isDesign?{name,design:structuredClone(design)}:{name,value:rules.at(-1).replaceString}
-  try{localStorage.setItem(storeKey+(isDesign?'.styles':''),JSON.stringify(isDesign?items:{...state,saved:items}))}
-  catch(e){msg.textContent=e.name==='QuotaExceededError'?'Места не хватает. Скачай JSON или уменьши размер картинки.':'Браузер запретил сохранение. Скачай JSON.';return}
-  if(isDesign){library=items;designs();el('designs').selectedIndex=i+1}
-  else{state.saved=items;refresh();saved.selectedIndex=i+1;el('remove').disabled=false}
+  items[i]={name,value:rules.at(-1).replaceString.split(";").slice(0,5).join(";")}
+  try{localStorage.setItem(storeKey,JSON.stringify({...state,saved:items}))}
+  catch(e){msg.textContent=e.name==='QuotaExceededError'?'Места не хватает. Скачай JSON или уменьши размер картинки.':'Хранилище браузера недоступно. Скачай JSON.';return}
+  {state.saved=items;refresh();saved.selectedIndex=i+1;el('remove').disabled=false}
   panel.hidden=true;reset();msg.textContent='Сохранено · '+name
  }
 }
@@ -99,17 +169,37 @@ el('remove').onclick=()=>{if(saved.selectedIndex>0&&saved.selectedIndex<=state.s
 el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(rules.at(-1).replaceString);el('notice').textContent='Строка скопирована'}catch{line.focus();line.select();el('notice').textContent='Нажми Ctrl+C'}}
 
 data.forEach((v,i)=>theme.add(new Option(v.name.split(' — ')[0],i)))
-theme.selectedIndex=state.drafts[state.last]?state.last:data.findIndex(x=>x.name.includes('Forest Aurora'))
+theme.selectedIndex=data[state.last]&&state.drafts[state.last]?state.last:10
+function validPalette(v){
+ if(typeof v!=='string')return false
+ const p=v.split(';')
+ return (p.length===5||p.length===8)&&keys.every((k,i)=>p[i].startsWith('--ib-'+k+':')&&/^#[a-f0-9]{6}$/i.test(p[i].split(':')[1])&&p[i].split(':').length===2)&&(p.length===5||['--cos-body:','--cos-head:','--cos-edge:'].every((k,i)=>p[5+i].startsWith(k)&&/^[a-z0-9#(),%: .-]+$/i.test(p[5+i])&&!/url\s*\(/i.test(p[5+i])))
+}
 function update(){
- const s=line.value.trim().replace(/;$/,'')
+ const input=line.value.trim().replace(/;$/,'')
+ const s=input.split(';').slice(0,5).join(';')
+ const extra=input.split(';').slice(5)
+ const extended=extra.length===3&&validPalette(input)
  const vals=keys.map(k=>s.split(';').find(t=>t.trim().startsWith('--ib-'+k+':'))?.split(':')[1]?.trim())
- let invalid=vals.some(v=>!/^#[0-9a-f]{6}$/i.test(v))||s.split(';').length!==5
- el('remember').disabled=el('copy').disabled=el('save').disabled=invalid;el('error').textContent=invalid?'Укажи пять цветов в формате #RRGGBB.':''
+ let invalid=vals.some(v=>!/^#[0-9a-f]{6}$/i.test(v))||s.split(';').length!==5||!!(extra.length&&!extended)
+ el('remember').disabled=el('copy').disabled=el('save').disabled=invalid;el('error').textContent=invalid?'Проверь пять цветов #RRGGBB и переменные оформления.':''
  if(invalid)return
  vals.forEach((v,i)=>{el(keys[i]).value=v;el(keys[i]).nextElementSibling.textContent=v.toUpperCase()})
- rules.at(-1).replaceString=keys.map((k,i)=>'--ib-'+k+':'+vals[i]).join(';')
+ const was=rules.at(-1).replaceString
+ const tail=extended?extra:was.split(';').slice(5)
+ if(tail.length&&!extended){
+ const old=was.split(';').slice(0,5).map(x=>x.split(':')[1])
+ if(!tail[0].includes("var(")&&(vals[3]!=old[3]||vals[4]!=old[4])){
+ tail[0]='--cos-body:linear-gradient(135deg,'+vals[3]+','+vals[4]+')'
+ tail[1]='--cos-head:linear-gradient(90deg,'+vals[3]+','+vals[4]+','+vals[3]+')'
+ }
+ if(!tail[2].includes('var(')&&vals[1]!=old[1])tail[2]='--cos-edge:'+vals[1]+'66'
+ }
+ rules.at(-1).replaceString=[...keys.map((k,i)=>'--ib-'+k+':'+vals[i]),...tail].join(';')
+ if(tail.length){line.value=rules.at(-1).replaceString;if(was!==line.value)rendered=-1}
+ 
  saved.selectedIndex=0;el('remove').disabled=true
- state.last=theme.selectedIndex;state.drafts[state.last]=rules.at(-1).replaceString;persist()
+ state.last=theme.selectedIndex;state.drafts[state.last]=rules.at(-1).replaceString;if(state.last<21)persist()
  if(rendered===state.last){
  el('view').querySelectorAll('details').forEach(d=>{if(d.style.getPropertyValue('--ib-a'))keys.forEach((k,i)=>d.style.setProperty('--ib-'+k,vals[i]))})
  return
@@ -147,7 +237,7 @@ function prepareBase(){
  }
  banner.replaceString=img
  const dark=art.shade/100
- const bg='background:linear-gradient(90deg,var(--ib-bg),transparent 62%),linear-gradient(rgba(0,0,0,'+dark+'),rgba(0,0,0,'+dark+')),IB_ARTWORK '+art.x+'% '+art.y+'% / '+art.size+'% auto no-repeat,linear-gradient(100deg,var(--ib-bg),var(--ib-bg2));'
+ const bg='background:linear-gradient(90deg,var(--ib-bg),transparent 62%),linear-gradient(rgba(0,0,0,'+dark+'),rgba(0,0,0,'+dark+')),IB_ARTWORK '+art.x+'% '+art.y+'% / '+art.size+'% auto no-repeat,var(--cos-head,linear-gradient(100deg,var(--ib-bg),var(--ib-bg2)));'
  for(const r of a)if(r.replaceString.includes('IB_PALETTE;'))r.replaceString=r.replaceString.replace(/<summary style="([^"]*)"/,(_,css)=>'<summary style="'+css.replace(/background(?:-[a-z]+)?\s*:[^;]*;/g,'')+bg+'"')
  return a
 }
@@ -180,11 +270,11 @@ el('upload').onchange=async e=>{
  }catch{el('notice').textContent='Не удалось открыть картинку. Выбери PNG, JPG или WebP.'}
 }
 
-theme.onchange=()=>{clearColors();design=read(keyD(),blank());hist=[];ahead=[];refreshD();loadArt();line.value=state.drafts[theme.selectedIndex]||rules.at(-1).replaceString;update()}
+theme.onchange=()=>{clearColors();design=read(keyD(),blank());;refreshD();loadArt();line.value=state.drafts[theme.selectedIndex]||rules.at(-1).replaceString;update()}
 el('reset').onclick=()=>{rules=prepare();line.value=rules.at(-1).replaceString;update()}
-el('pl').onclick=()=>{line.value=plum;update()}
+
 line.oninput=update
-el('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(rules,null,1)],{type:'application/json'}));a.download=data[theme.selectedIndex].name.replace('.json',' — Custom.json');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+el('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(rules,null,1)],{type:'application/json'}));a.download=data[theme.selectedIndex].name.replace(/\.json$/i,'')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 const motifs=['Олива','Папоротник','Сакура','Эвкалипт','Лаванда','Лотос','Фазы Луны','Созвездие','Орбиты','Звездопад','Солнце','Астролябия','Волны','Ракушка','Жемчуг','Медуза','Кораллы','Компас','Ар-деко','Филигрань','Кристаллы','Кружево','Витраж','Перо']
 const cache=new Map()
 function ornament(n,color){
@@ -227,7 +317,7 @@ function ornament(n,color){
 
 const scope=el('scope'),list=el('ornaments'),sectionNames=['Игрок','Сцена','Персонажи','Интимное · игрок','Интимное · персонажи','Дополнительно'],order=[1,2,0,3,4,5],roman=['Ⅰ','Ⅱ','Ⅲ','Ⅳ','Ⅴ','Ⅵ']
 const blank=()=>sectionNames.map(()=>({})),read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch{return d}}
-let design=blank(),library=read(storeKey+'.styles',[]),hist=[],ahead=[],group=0,customWarning=false
+let design=blank(),group=0,customWarning=false
 const current=()=>design[Math.max(0,scope.selectedIndex-1)]
 const keyD=()=>storeKey+'.design.'+theme.selectedIndex
 const safe=t=>String(t).replace(/[&<>"'$⟦⟧]/g,c=>'&#'+c.charCodeAt(0)+';').replaceAll('IB_','IB&#95;')
@@ -241,10 +331,10 @@ function decorate(a){
  design.forEach((v,i)=>{
  let r=a[35+order[i]]
  if(!Object.keys(v).length)return
- let raw=r.replaceString,edges={Двойная:'4px double',Тонкая:'1px solid',Пунктир:'1px dashed',Нет:'0 solid'}
+ let raw=r.replaceString,edges={Двойная:'4px double',Тонкая:'1px solid',Пунктир:'2px dashed',Нет:'none'}
  if(v.radius!=null)raw=raw.replace(/border-radius:[^;]+;/,'border-radius:'+v.radius+'px;')
- if(v.edge&&edges[v.edge])raw=raw.replace(/border:\s*1px solid [^;]+;/,'border:'+edges[v.edge]+' var(--ib-border);')
- if(v.glow!=null)raw=raw.replace(/box-shadow:[^;]+;/,'box-shadow:'+(v.glow?'0 0 '+v.glow+'px var(--ib-border)':'none')+';')
+ if(v.edge&&edges[v.edge])raw=raw.replace(/border:\s*1px solid [^;]+;/,'border:'+edges[v.edge]+(v.edge==='Нет'?'':cosmos?' var(--ib-b)':' var(--ib-a)')+';')
+ if(v.glow!=null)raw=raw.replace(/box-shadow:[^;]+;/,'box-shadow:'+(v.glow?'0 0 '+v.glow+'px var(--cos-edge,var(--ib-border,var(--ib-a)))':'none')+';')
  r.replaceString=raw.replace(/<summary style="([^"]*)">([\s\S]*?)<\/summary>/,(_,css,inner)=>{
  let deco=''
  if(v.deco!=null&&v.deco!==-1){
@@ -260,6 +350,7 @@ function decorate(a){
  if(v.fs)css+='font-size:'+v.fs+'px;'
  if(v.space!=null)css+='letter-spacing:'+v.space+'px;'
  if(v.weight)css+='font-weight:'+(v.weight==='Жирный'?700:400)+';font-style:'+(v.weight==='Курсив'?'italic':'normal')+';font-variant:'+(v.weight==='Капитель'?'small-caps':'normal')+';'
+ if(v.angle!=null){css=css.replace('var(--cos-head)',(line.value.split(';').find(t=>t.startsWith('--cos-head:'))||'').slice(11).replace('var(--ib-banner-gradient)',raw.match(/--ib-banner-gradient:([^;]+)/)?.[1]||'linear-gradient(90deg,var(--ib-bg),var(--ib-bg2))'))}
  if(v.angle!=null)css=css.replace(/linear-gradient\(\d+deg/g,'linear-gradient('+v.angle+'deg')
  if(v.title||v.left||v.arrow||v.align||v.fs||v.font||v.weight||v.space!=null){
  let parts=inner.replace(/<[^>]*>/g,' ').trim().split(/\s+/),left=parts.shift(),arrow=cosmos?'':parts.pop()
@@ -275,7 +366,7 @@ function decorate(a){
 }
 function refreshD(){
  for(const fn of bind)fn()
- el('back').disabled=!hist.length;el('next').disabled=!ahead.length
+
  const v=current()
  for(const b of list.children)b.classList.toggle('picked',+b.dataset.n===v.deco)
  el('chosen').textContent=v.deco===-2?'Свой рисунок':motifs[v.deco]||'Без декора'
@@ -287,7 +378,7 @@ function applyD(){
  try{localStorage.setItem(keyD(),JSON.stringify(design))}catch{el('notice').textContent='Не хватило места. Скачай JSON.'}
  refreshD()
 }
-function changeD(fn){hist.push(structuredClone(design));if(hist.length>30)hist.shift();ahead=[];design.forEach((v,i)=>{if(!scope.selectedIndex||i===scope.selectedIndex-1)fn(v,i)});applyD()}
+function changeD(fn){design.forEach((v,i)=>{if(!scope.selectedIndex||i===scope.selectedIndex-1)fn(v,i)});applyD()}
 const setD=(k,t)=>changeD(v=>v[k]=t)
 function tiles(g){
  group=g;list.replaceChildren()
@@ -304,9 +395,6 @@ function field(parent,k,label,opts,def){
  else{r.type='range';r.min=opts.a;r.max=opts.b;let val=document.createElement('code');l.append(val);r.oninput=()=>val.textContent=r.value}
  bind.push(()=>{r.value=current()[k]??def??'';if(r.type==='range')l.lastChild.textContent=current()[k]??'—'})
  r.onchange=()=>changeD(v=>{if(r.value==='')delete v[k];else v[k]=r.type==='range'?+r.value:r.value})
-}
-function designs(){
- const d=el('designs');d.replaceChildren(new Option('Выбрать дизайн…',''));library.forEach((v,i)=>d.add(new Option(v.name,String(i))))
 }
 function initD(){
  sectionNames.forEach(k=>scope.add(new Option(k)))
@@ -326,17 +414,17 @@ function initD(){
  field('letters','fs','Размер',{a:11,b:36},16);field('letters','space','Интервал',{a:0,b:6},1)
  field('letters','weight','Начертание',['Обычный','Жирный','Курсив','Капитель']);field('letters','align','Выравнивание',['Слева','Центр','Справа'])
  field('letters','left','Слева',['Римские','Номера','✧','☾','❧','♢','♥','Свой знак','Нет']);field('letters','symbol','Свой знак','text');field('letters','arrow','Справа',['⌄','▼','›','✦','Нет'])
- sectionNames.forEach((t,i)=>{let l=document.createElement('label'),r=document.createElement('input');r.type='text';r.placeholder=t;r.maxLength=80;l.append(r);el('names').append(l);r.onchange=()=>{hist.push(structuredClone(design));ahead=[];design[i].title=r.value;applyD()};bind.push(()=>r.value=design[i].title||'')})
+ sectionNames.forEach((t,i)=>{let l=document.createElement('label'),r=document.createElement('input');r.type='text';r.placeholder=t;r.maxLength=80;l.append(r);el('names').append(l);r.onchange=()=>{design[i].title=r.value;applyD()};bind.push(()=>r.value=design[i].title||'')})
  el('clearD').onclick=()=>changeD((v,i)=>design[i]={})
- el('back').onclick=()=>{if(hist.length){ahead.push(design);design=hist.pop();applyD()}}
- el('next').onclick=()=>{if(ahead.length){hist.push(design);design=ahead.pop();applyD()}}
- el('designs').onchange=e=>{if(e.target.value!==''){hist.push(design);ahead=[];design=structuredClone(library[+e.target.value].design);applyD()}}
- inlineSave('keepD',true)
- el('eraseD').onclick=()=>{let index=el('designs').selectedIndex-1;if(index>=0&&confirm('Удалить дизайн?')){library.splice(index,1);localStorage.setItem(storeKey+'.styles',JSON.stringify(library));designs()}}
+
+
+
+
+
  const palettes=el('presets');data.forEach((v,i)=>palettes.add(new Option(v.name.split(' — ')[0],i)))
  palettes.onchange=()=>{if(palettes.value==='')return;line.value=data[+palettes.value].a.at(-1).replaceString;update();palettes.selectedIndex=0}
  el('mobile').onclick=()=>{let on=el('view').classList.toggle('narrow');el('mobile').textContent=on?'На весь экран':'Телефон'}
- designs();tiles(0)
+ tiles(0)
 }
 
 function switchLayer(graphic){
@@ -354,8 +442,8 @@ if(chosenId>=0)theme.selectedIndex=chosenId
 theme.onchange()
 const prefKey=storeKey+'.hidden.v1'
 const prefGroups=[
- ['Цвета',[['fields','Пять цветов темы'],['pl','Кнопка «Слива и золото»'],['mine','Мои палитры'],['line','Строка PALETTE',['lineLabel','copy']]]],
- ['Шапки',[['layers','Изображения в шапке'],['layout','Форма и рамка'],['letters','Шрифт и символы'],['names','Названия блоков'],['back','Отмена и повтор',['next']],['clearD','Сброс оформления'],['stylesBox','Стили шапок']]],
+ ['Цвета',[['fields','Пять цветов темы'],['mine','Мои палитры'],['line','Строка PALETTE',['lineLabel','copy']]]],
+ ['Шапки',[['layers','Изображения в шапке'],['layout','Форма и рамка'],['letters','Шрифт и символы'],['names','Названия блоков'],['clearD','Сброс оформления']]],
  ['Предпросмотр',[['weight','Размер JSON'],['mobile','Переключатель «Телефон»']]]
 ]
 const prefParts={letters:[['font','Шрифт'],['fs','Размер текста'],['space','Межбуквенный интервал'],['weight','Начертание'],['align','Выравнивание'],['left','Левый символ'],['symbol','Свой знак'],['arrow','Стрелка справа']],layout:[['edge','Рамка'],['height','Высота'],['radius','Скругление'],['pad','Отступы'],['glow','Свечение'],['angle','Направление градиента']]}
@@ -394,4 +482,19 @@ el('done').onclick=()=>el('pref').close()
 el('showAll').onclick=()=>{hiddenTools.clear();showPrefs(true)}
 showPrefs()
 
+
+;(()=>{
+ const menu=document.getElementById('picker')
+ const panes=['layers','layout','letters','names'].map(id=>document.getElementById(id))
+ const buttons=panes.map((pane,i)=>{
+ const b=document.createElement('button');b.textContent=['Рисунок','Форма','Шрифт','Названия'][i]
+ b.title=pane.querySelector('summary').textContent
+ b.onclick=()=>panes.forEach((p,j)=>{p.open=i===j;p.hidden=i!==j;buttons[j].setAttribute('aria-pressed',String(i===j))})
+ menu.append(b);return b
+ })
+ function sync(){panes.forEach((p,i)=>buttons[i].hidden=p.classList.contains('mq-hide'));if(!buttons.some((b,i)=>!b.hidden&&panes[i].open))buttons.find(b=>!b.hidden)?.click()}
+ panes.forEach(p=>new MutationObserver(sync).observe(p,{attributes:true,attributeFilter:['class']}))
+ buttons[0].click();sync()
+})()
+})().catch(err=>{document.getElementById('error').textContent='Studio · '+err.message;console.error(err)})
 </script></html>
