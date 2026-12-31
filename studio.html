@@ -90,7 +90,49 @@ body{max-width:none;padding:0 clamp(12px,1.8vw,40px);margin:0;background:#111119
 @media(max-width:620px){#settings,#dock{grid-template-columns:1fr}#dock .row{grid-column:1;grid-row:auto;grid-template-columns:1fr 1fr}#panel #picker button{font-size:12px}}
 #dock #line{height:clamp(132px,16vh,160px)}#panel #picker button{padding-inline:7px}@media(max-width:1090px) and (min-width:780px){#work:not([hidden]){grid-template-columns:345px minmax(0,1fr)}#settings{grid-template-columns:1fr;overflow:auto}#work #panel{position:sticky;max-height:calc(100dvh - 16px)}#dock{grid-template-columns:1fr}#dock .row{grid-column:1;grid-row:auto;grid-template-columns:1fr 1fr}}
 @media(max-width:779px){#work #panel{max-height:56dvh}#settings{overflow:auto}#dock #line{height:60px}#mast{gap:5px}}
-</style><div id="mast"><strong>Midnight Quill</strong><a href="regex.html" style="color:#edc89e;text-decoration:none">← Library</a><button id="tune" aria-haspopup="dialog">⚙ Customize panel</button></div><dialog id="pref" aria-labelledby="prefTitle"><header><h2 id="prefTitle">Customize panel</h2><p>Check the tools you want to see. Hidden settings still apply.</p><div id="prefWarn" role="status"></div></header><div id="prefList"></div><footer><button id="showAll">Show all</button><button id="done">Done</button></footer></dialog><main id="work"><div id="panel"><div id="settings"><aside><small>Theme & palette</small><select id="theme" aria-label="Theme"></select><select id="presets"><option value="">Use colors from another theme…</option></select><div id="fields"></div><div class="row"><button id="randomColor">⚄ Random colors</button><button id="undoColor" style="flex:0 0 40px" disabled title="Previous colors" aria-label="Previous colors">↶</button></div><div class="row"><button id="reset">Reset colors</button></div><div id="mine"><small>MY PALETTES</small><div class="row"><select id="saved" aria-label="Saved palettes"></select><button title="Delete palette" id="remove">×</button></div><button id="remember">Save palette</button><div hidden id="rememberPanel"><input style="box-sizing:border-box;width:100%;padding:10px;background:#282833;color:inherit;border:1px solid #dcb987;border-radius:7px" id="rememberName" type="text" maxlength="80" placeholder="Palette name" aria-label="Palette name"><div class="row"><button id="rememberOk">Save</button><button id="rememberCancel">Cancel</button></div></div><div style="font-size:13px;color:#edc995;overflow-wrap:anywhere" role="status" id="rememberStatus"></div></div></aside><aside><div id="designBox"><small>Header settings</small><select id="scope"><option>All headers</option></select><div id="picker"></div><details open id="layers"><summary>Header images</summary>
+#mast,#work{max-width:1480px;margin-inline:auto}
+#work:not([hidden]){grid-template-columns:clamp(600px,41vw,624px) minmax(0,1fr);gap:24px}
+#settings{gap:17px}
+#mast>a,#mast #tabs #libTab{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 16px;border:1px solid #9a795d;background:#332a2a;border-radius:8px;color:#ffdcad;font-weight:600;white-space:nowrap}
+#mast>a:hover,#mast #tabs #libTab:hover{background:#523f39;border-color:#ffc88e}
+#mini{display:none}
+@media(max-width:1090px){
+ #work:not([hidden]){display:block}
+ #work #panel,#settings,#work #panel aside,#work>div:last-child{max-height:none;height:auto;position:static;overflow:visible}
+ #work #panel{display:block;padding:14px}
+ #settings{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}
+ #work:not(.showFull)>div:last-child,#work.showFull #panel,#work.showFull #miniCard,#work.showFull #toggleMini,#work.showFull .bar,#mobile{display:none!important}
+ #mini{display:block;position:sticky;top:0;z-index:20;background:#111119;padding:4px 0 10px;margin-bottom:6px;box-shadow:0 6px 9px -6px #0009}
+ #miniBar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+ #miniBar button{width:auto;margin:2px 0;padding:7px 12px;font-size:14px;min-height:38px}
+ #seeAll{background:#3a3031;border-color:#80644d;color:#ffdaae}
+ #miniCard{margin-top:6px;cursor:pointer;overflow:clip;max-height:clamp(75px,18svh,148px);border-radius:11px}
+ #miniCard>*{pointer-events:none;margin:0!important}
+ #miniCard:empty{display:none}
+ #work.showFull #view{max-width:none}
+ #work #dock #line{resize:none;overflow:hidden;min-height:4em;max-height:none;white-space:pre-wrap;overflow-wrap:anywhere}
+ #panel input,#panel select,#panel button{scroll-margin-top:29svh}
+ html{scroll-padding-top:4px}
+ #work #panel #picker button{min-height:39px}
+ #work #panel input[type=range]{touch-action:pan-y}
+ #work #panel #ornaments{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+ body{padding-inline:10px}
+ #mast{gap:6px;margin-bottom:0}
+ #mast>a,#mast #tune{font-size:13px;padding:8px 10px}
+ #settings{grid-template-columns:minmax(0,1fr);gap:16px}
+ #work #panel aside{min-width:0}
+ #work #panel button,#work #panel select{min-height:40px}
+ #work #panel select{font-size:16px}
+ #work #panel #picker button{padding-inline:4px}
+ #work #dock{grid-template-columns:minmax(0,1fr)}
+ #work #dock .row{grid-column:1;grid-row:auto;grid-template-columns:1fr 1fr}
+ #work #panel #fields label{min-height:33px}
+ #miniBar button{font-size:13px;padding-inline:9px}
+}
+@media(max-height:500px) and (max-width:1090px){#miniCard{max-height:60px}}
+</style><div id="mast"><strong>Midnight Quill</strong><a href="regex.html" style="color:#edc89e;text-decoration:none">← Back to library</a><button id="tune" aria-haspopup="dialog">⚙ Customize panel</button></div><dialog id="pref" aria-labelledby="prefTitle"><header><h2 id="prefTitle">Customize panel</h2><p>Check the tools you want to see. Hidden settings still apply.</p><div id="prefWarn" role="status"></div></header><div id="prefList"></div><footer><button id="showAll">Show all</button><button id="done">Done</button></footer></dialog><main id="work"><div id="panel"><div id="settings"><aside><small>Theme & palette</small><select id="theme" aria-label="Theme"></select><select id="presets"><option value="">Use colors from another theme…</option></select><div id="fields"></div><div class="row"><button id="randomColor">⚄ Random colors</button><button id="undoColor" style="flex:0 0 40px" disabled title="Previous colors" aria-label="Previous colors">↶</button></div><div class="row"><button id="reset">Reset colors</button></div><div id="mine"><small>MY PALETTES</small><div class="row"><select id="saved" aria-label="Saved palettes"></select><button title="Delete palette" id="remove">×</button></div><button id="remember">Save palette</button><div hidden id="rememberPanel"><input style="box-sizing:border-box;width:100%;padding:10px;background:#282833;color:inherit;border:1px solid #dcb987;border-radius:7px" id="rememberName" type="text" maxlength="80" placeholder="Palette name" aria-label="Palette name"><div class="row"><button id="rememberOk">Save</button><button id="rememberCancel">Cancel</button></div></div><div style="font-size:13px;color:#edc995;overflow-wrap:anywhere" role="status" id="rememberStatus"></div></div></aside><aside><div id="designBox"><small>Header settings</small><select id="scope"><option>All headers</option></select><div id="picker"></div><details open id="layers"><summary>Header images</summary>
 <div class="row switches"><button id="photoSwitch" aria-controls="photoPane" aria-pressed="true">Image</button><button id="graphicSwitch" aria-controls="graphicPane" aria-pressed="false">Ornaments</button></div>
 <div id="photoPane"><p>One background for all six headers. Ornaments appear on top.</p><div id="artLabel"></div><label id="pick">Upload PNG, JPG or WebP<input hidden id="upload" type="file" accept="image/png,image/jpeg,image/webp"></label><button id="originalArt">Adjust built-in image</button><div id="sliders" hidden><label>Scale<input type="range" min="20" max="250" id="size"><code id="sizeval"></code></label><label>X position<input type="range" min="0" max="100" id="x"><code id="xval"></code></label><label>Y position<input type="range" min="0" max="100" id="y"><code id="yval"></code></label><label>Shading<input type="range" min="0" max="100" id="shade"><code id="shadeval"></code></label></div><div class="row"><button id="noArt">Remove image</button><button id="restoreArt">Restore image</button></div></div>
 <div id="graphicPane" hidden><p>Choose from 24 ornaments or upload your own. Applies to selected headers.</p><select id="group"><option>Botanical</option><option>Sky</option><option>Ocean</option><option>Lines and patterns</option></select><div id="ornaments"></div><div id="chosen"></div><label id="decoUpload">＋ Custom ornament<input hidden id="customDeco" type="file" accept="image/png,image/webp,image/jpeg"></label><div class="row"><button id="plain">No ornament</button><button id="flip">Mirror</button></div><div id="shape"></div></div></details><details id="layout"><summary>Shape and border</summary></details><details id="letters"><summary>Font and symbols</summary></details><details id="names"><summary>Block titles</summary><p>Leave blank for the original title. You can use {{user}} and {{char}}.</p></details><button id="clearD">Reset header design</button></div></aside></div><div id="dock"><small id="lineLabel">PALETTE STRING</small><textarea id="line" rows="3" spellcheck="false"></textarea><div id="error"></div><div class="row"><button id="copy">Copy</button><button id="save">Download JSON</button></div><div id="notice" role="status"></div></div></div><div><div class="bar"><span id="weight"></span><button id="mobile">Phone</button></div><section id="view"></section></div></main>
@@ -496,5 +538,50 @@ showPrefs()
  panes.forEach(p=>new MutationObserver(sync).observe(p,{attributes:true,attributeFilter:['class']}))
  buttons[0].click();sync()
 })()
+;(()=>{
+const $=id=>document.getElementById(id),work=$('work'),panel=$('panel'),view=$('view'),scope=$('scope'),line=$('line'),en=document.documentElement.lang==='en'
+const narrow=matchMedia('(max-width:1090px)'),mini=document.createElement('section')
+mini.id='mini'
+mini.innerHTML='<div id="miniBar"><button id="seeAll"></button><button id="toggleMini"></button></div><div id="miniCard" role="button" tabindex="0"></div>'
+work.prepend(mini)
+const card=$('miniCard'),all=$('seeAll'),fold=$('toggleMini'),t=(a,b)=>en?b:a
+let full=false,closed=false,previous=0,frame
+function labels(){
+ all.textContent=full?t('← К настройкам','← Edit'):t('Все блоки ↗','Full preview ↗')
+ fold.textContent=closed?t('Показать превью','Show preview'):t('Свернуть превью','Hide preview')
+ fold.setAttribute('aria-expanded',String(!closed));card.hidden=closed
+ card.setAttribute('aria-label',all.textContent)
+}
+function resize(){
+ line.style.height=''
+ if(narrow.matches&&!full&&line.clientWidth)line.style.height=(line.scrollHeight+3)+'px'
+}
+function render(){
+ resize()
+ if(!narrow.matches||closed||full||work.hidden){card.replaceChildren();return}
+ const blocks=[...view.querySelectorAll('details')].filter(d=>d.style.getPropertyValue('--ib-a'))
+ const source=blocks[Math.max(0,scope.selectedIndex-1)]||blocks[0]
+ if(!source)return
+ const clone=source.cloneNode(true);clone.open=true;clone.inert=true
+ clone.querySelectorAll('details').forEach(d=>d.open=true)
+ card.replaceChildren(clone)
+}
+function queue(){cancelAnimationFrame(frame);frame=requestAnimationFrame(render)}
+function toggle(){
+ if(!full)previous=scrollY
+ full=!full;work.classList.toggle('showFull',full);labels();render()
+ scrollTo(0,full?work.offsetTop:previous)
+}
+all.onclick=card.onclick=toggle
+card.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}}
+fold.onclick=()=>{const y=panel.getBoundingClientRect().top;closed=!closed;labels();render();if(scrollY>work.offsetTop)scrollBy(0,panel.getBoundingClientRect().top-y)}
+new MutationObserver(queue).observe(view,{childList:true,subtree:true,attributes:true,attributeFilter:['style']})
+new MutationObserver(queue).observe(work,{attributes:true,attributeFilter:['hidden']})
+scope.addEventListener('change',queue);line.addEventListener('input',queue)
+window.addEventListener('resize',queue)
+narrow.addEventListener('change',()=>{full=false;work.classList.remove('showFull');labels();queue()})
+labels();render()
+})()
+
 })().catch(err=>{document.getElementById('error').textContent='Studio · '+err.message;console.error(err)})
 </script></html>

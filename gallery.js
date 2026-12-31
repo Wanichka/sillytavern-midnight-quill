@@ -45,7 +45,7 @@ function download(path,label,name){
 }
 function studioLink(row){
  const a=make('a',t('Customize →','Настроить →'),'mq-edit mq-open')
- a.href=(ru?'ru-':'')+'studio.html#'+row.id
+ a.href=(ru?'ru-':'')+'studio.html?v=41#'+row.id
  return a
 }
 
