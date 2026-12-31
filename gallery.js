@@ -19,7 +19,7 @@ const sample=`<general_stats>
 <char_skills>Robin: ${t('Cartography','Картография')}</char_skills>
 </char_stats>`
 function source(row){
- if(!cache.has(row.id))cache.set(row.id,fetch('collection/'+row.id+'.json?v=4').then(r=>r.json()).then(async json=>{
+ if(!cache.has(row.id))cache.set(row.id,fetch('collection/'+row.id+'.json?v=45').then(r=>r.json()).then(async json=>{
  let html=RegexPreview.buildPreview(json,{sample,user:'Player',char:'Character'}).html
  return `<!doctype html><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';img-src data:;base-uri 'none';form-action 'none'"><style>
  *{box-sizing:border-box}body{margin:0;padding:2px;color:#eee;font:14px/1.35 "Segoe UI",sans-serif;display:grid;gap:8px;overflow-wrap:anywhere}summary{cursor:pointer;list-style:none}details{margin:0!important;min-width:0}summary::-webkit-details-marker{display:none}html{overflow:hidden;color-scheme:dark;background:#1a1b2b}
@@ -45,7 +45,7 @@ function download(path,label,name){
 }
 function studioLink(row){
  const a=make('a',t('Customize →','Настроить →'),'mq-edit mq-open')
- a.href=(ru?'ru-':'')+'studio.html?v=44#'+row.id
+ a.href=(ru?'ru-':'')+'studio.html?v=45#'+row.id
  return a
 }
 
@@ -54,7 +54,7 @@ document.getElementById('copyPalette').onclick=async function(){
  try{await navigator.clipboard.writeText(box.textContent);this.textContent=t('Copied','Скопировано')}
  catch{const r=document.createRange();r.selectNodeContents(box);getSelection().removeAllRanges();getSelection().addRange(r);this.textContent=t('Press Ctrl+C','Нажми Ctrl+C')}
 }
-function jsonLink(row){return download('collection/'+row.id+'.json?v=4','↓ JSON',row.name[lang]+'.json')}
+function jsonLink(row){return download('collection/'+row.id+'.json?v=45','↓ JSON',row.name[lang]+'.json')}
 const closeButton=$('#dismiss')
 function show(row){
  const content=zoom.querySelector('section'),bar=make('div','','sample-bar')
