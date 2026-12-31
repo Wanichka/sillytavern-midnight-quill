@@ -1,0 +1,10 @@
+.shot-en{position:relative;display:block;margin:auto;aspect-ratio:var(--sw)/var(--sh);overflow:hidden;background:#101314}
+.photo .shot-en{width:min(100%,calc(590px * var(--sw) / var(--sh)))}
+.shot-en>svg,.photo .shot-en>img,#st-view .pan .shot-en>img{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;pointer-events:none}
+.shot-en>svg{fill:none}
+#st-view .shot-en{width:min(calc(var(--sw) * 1px),95vw,calc(79dvh * var(--sw) / var(--sh)));cursor:zoom-in}
+#st-view .zoom .shot-en{width:calc(var(--sw) * 1px);cursor:zoom-out}
+.st .photo:has(.shot-en){background:linear-gradient(120deg,#1e2033,#111421)}
+#st-view .pan{overscroll-behavior:contain}
+
+.shot-en svg text{white-space:pre}

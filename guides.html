@@ -1,5 +1,493 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Guides · Midnight Quill</title><meta name="description" content="Guides — Midnight Quill / SillyTavern"><link rel="alternate" hreflang="ru" href="ru-guides.html"><link rel="stylesheet" href="theme.css?v=18"><link rel="stylesheet" href="docs.css?v=12"><link rel="icon" href="quill.svg" type="image/svg+xml"></head><body><header><div class="wrap bar"><a class="logo" href="index.html"><svg viewBox="0 0 40 40"><path d="M17 3A17 17 0 1 0 34 29 16 16 0 0 1 17 3M10 35Q20 21 32 12L17 26Q17 12 39 5L35 15 29 17 34 17Q30 24 18 27L11 36Z"/></svg>Midnight Quill</a><nav><a class="" href="index.html">Preset</a><a class="on" href="guides.html">Guides</a><a class="" href="extensions.html">Extensions</a><a class="" href="regex.html">Regex</a><a class="" href="appearance.html">Album</a></nav><button id="find" aria-label="Search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg></button><a id="lang" href="ru-guides.html">RU</a><button id="mode" aria-label="Theme">☼</button></div><div class="docbar wrap"><button id="restore" aria-controls="left"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></svg>Show menu</button><button id="menu">Topics</button><button id="mobile">On this page</button></div><div id="progress"></div></header><div class="wrap"><div id="doc-title"></div><main><aside id="left"><h3>Guides</h3><details open><summary>Sora preset</summary><a href="#events">Story events</a><a href="#parallel">Parallel scenes</a></details><details open><summary>World & characters</summary><a href="#goals">Character goals</a><a href="#lore">Lorebook entries</a></details><button id="fold" aria-controls="left"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></svg>Hide menu</button></aside>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Guides · Midnight Quill</title><meta name="description" content="SillyTavern guide for Windows. Connect a model, configure Sora, manage lorebooks, summarize chats and set up roleplay extensions."><link rel="alternate" hreflang="ru" href="ru-guides.html"><link rel="stylesheet" href="theme.css?v=18"><link rel="stylesheet" href="docs.css?v=12"><link rel="icon" href="quill.svg" type="image/svg+xml"><link rel="stylesheet" href="guide-st/guide.css"><link rel="stylesheet" href="guide-st/en/guide.css"></head><body><header><div class="wrap bar"><a class="logo" href="index.html"><svg viewBox="0 0 40 40"><path d="M17 3A17 17 0 1 0 34 29 16 16 0 0 1 17 3M10 35Q20 21 32 12L17 26Q17 12 39 5L35 15 29 17 34 17Q30 24 18 27L11 36Z"/></svg>Midnight Quill</a><nav><a class="" href="index.html">Preset</a><a class="on" href="guides.html">Guides</a><a class="" href="extensions.html">Extensions</a><a class="" href="regex.html">Regex</a><a class="" href="appearance.html">Album</a></nav><button id="find" aria-label="Search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg></button><a id="lang" href="ru-guides.html">RU</a><button id="mode" aria-label="Theme">☼</button></div><div class="docbar wrap"><button id="restore" aria-controls="left"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></svg>Show menu</button><button id="menu">Topics</button><button id="mobile">On this page</button></div><div id="progress"></div></header><div class="wrap"><div id="doc-title"></div><main><aside id="left"><h3>Guides</h3><details open><summary>SillyTavern</summary><a href="#install">Installing on Windows</a><a href="#interface">The SillyTavern interface</a><a href="#preset">Setting up a preset</a><a href="#api">API connections and proxies</a><a href="#reasoning">AI response formatting</a><a href="#world">Lorebooks</a><a href="#settings">Themes and backgrounds</a><a href="#extensions">Installing extensions</a><a href="#summary">Chat summaries</a><a href="#regex">Regex scripts</a><a href="#persona">Your persona</a><a href="#character">Character cards</a><a href="#sora-tools">Extensions for Sora</a></details><details open><summary>Sora preset</summary><a href="#events">Story events</a><a href="#parallel">Parallel scenes</a></details><details open><summary>World & characters</summary><a href="#goals">Character goals</a><a href="#lore">Lorebook entries</a></details><button id="fold" aria-controls="left"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></svg>Hide menu</button></aside>
 <div id="pages">
+<article class="st" id="install"><div class="cover"><small>SillyTavern · Guide</small><h1>Installing on Windows</h1></div>
+<p>This guide walks you through installing SillyTavern, connecting a model and setting up your first roleplay. If you already have SillyTavern, skip to <a href="#interface">the interface tour</a> or <a href="#api">API connections</a>.</p><h2 id="before">Before you install</h2><p><a href="https://docs.sillytavern.app/installation/windows/">Official Windows installation guide ↗</a></p>
+<blockquote>Choose a folder outside Windows system directories. Avoid Program Files and System32.</blockquote>
+<blockquote>Run Start.bat without administrator privileges.</blockquote>
+<p>Windows 7 does not support Node.js 20.</p>
+<h2 id="git">Installing with Git</h2>
+<ol><li><a href="https://nodejs.org/en">Install Node.js (I recommend the latest LTS release).</a></li>
+<li><a href="https://gitforwindows.org/">Install Git for Windows.</a></li>
+<li>Open File Explorer with Win+E.</li>
+<li>Create a folder such as C:\MySpecialFolder and open it.</li>
+<li>Type cmd in the File Explorer address bar and press Enter.</li>
+<li>Run one of the following commands in the window that opens.</li></ol>
+<div class="snippet"><div>Release · recommended<button type="button">Copy</button></div><pre tabindex="0"><code>git clone https://github.com/SillyTavern/SillyTavern -b release</code></pre></div>
+<p>I recommend the stable Release branch for your first install.</p>
+<div class="snippet"><div>Staging · beta<button type="button">Copy</button></div><pre tabindex="0"><code>git clone https://github.com/SillyTavern/SillyTavern -b staging</code></pre></div>
+<p>Staging gets new features earlier, but you may run into bugs.</p>
+<h2 id="launch">First launch</h2><p>Open the new SillyTavern folder and double-click Start.bat. Node.js will install the dependencies.</p>
+<p>The server will start and SillyTavern will open in your browser.</p>
+</article>
+<article class="st" id="interface"><div class="cover"><small>SillyTavern · Guide</small><h1>The SillyTavern interface</h1></div>
+
+<p>Most of these settings work with any preset. I use Sora for the reasoning settings and prompt examples. The illustrations show the controls in English. Some labels may vary with your SillyTavern version.</p>
+<h2 id="moon">Moonlit Echoes</h2><p>The screenshots use the <a href="https://github.com/RivelleDays/SillyTavern-MoonlitEchoesTheme">Moonlit Echoes</a> theme. To try it yourself, copy the link below.</p><div class="snippet"><div>Moonlit Echoes<button type="button">Copy</button></div><pre tabindex="0"><code>https://github.com/RivelleDays/SillyTavern-MoonlitEchoesTheme</code></pre></div>
+<p>Here’s my chat with the theme applied.</p>
+<figure style="max-width:2048px"><button class="photo" aria-label="Enlarge · A chat with Moonlit Echoes · English illustration"><img loading="lazy" decoding="async" width="1765" height="891" src="guide-st/en/chat.png" alt="A chat with Moonlit Echoes · English illustration"></button><figcaption>A chat with Moonlit Echoes · English illustration</figcaption></figure>
+<h2 id="add-theme">Installing the theme</h2><p>Open Extensions (the cubes icon) and click “Install extension”.</p>
+<figure style="max-width:1016px"><button class="photo" aria-label="Enlarge · Extensions tab and Install extension button"><img loading="lazy" decoding="async" width="1016" height="275" src="guide-st/1.png" alt="Extensions tab and Install extension button"></button><figcaption>Extensions tab and Install extension button</figcaption></figure>
+<p>Paste the theme’s repository link and choose “Install just for me”.</p>
+<figure style="max-width:573px"><button class="photo" aria-label="Enlarge · Repository URL and personal installation"><img loading="lazy" decoding="async" width="573" height="525" src="guide-st/2.png" alt="Repository URL and personal installation"></button><figcaption>Repository URL and personal installation</figcaption></figure>
+<h2 id="tabs">The toolbar</h2><p>The theme takes effect when SillyTavern reloads. The icons along the top open the panels we’ll look at next.</p>
+<figure style="max-width:617px"><button class="photo" aria-label="Enlarge · SillyTavern toolbar"><img loading="lazy" decoding="async" width="617" height="49" src="guide-st/3.png" alt="SillyTavern toolbar"></button><figcaption>SillyTavern toolbar</figcaption></figure>
+</article>
+<article class="st" id="preset"><div class="cover"><small>SillyTavern · Guide</small><h1>Setting up a preset</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/4.png"><span>AI Response Configuration</span></div>
+<h2 id="import">Importing and saving</h2>
+<p>Download the <a href="index.html">Sora preset</a>, click “Import preset” and select the file you downloaded.</p>
+<p>Sora comes with the settings you need to start playing right away.</p>
+<p>Turn on Streaming to watch each reply appear as the model writes it. Leave it off if you prefer to read the whole reply at once. In my experience, streaming can also affect content filtering.</p>
+<figure style="max-width:618px"><button class="photo" aria-label="Enlarge · Importing a preset and enabling streaming"><img loading="lazy" decoding="async" width="618" height="684" src="guide-st/5.png" alt="Importing a preset and enabling streaming"></button><figcaption>Importing a preset and enabling streaming</figcaption></figure>
+<p>After making changes, click the floppy disk next to the preset name to save them.</p>
+<figure style="max-width:587px"><button class="photo" aria-label="Enlarge · Click the floppy disk to save the preset"><img loading="lazy" decoding="async" width="587" height="98" src="guide-st/6.png" alt="Click the floppy disk to save the preset"></button><figcaption>Click the floppy disk to save the preset</figcaption></figure>
+<h2 id="think">Web search and reasoning</h2><p>Two other settings are worth a look.</p>
+<p>Web Search lets the model look up information online.</p>
+<p>Reasoning Effort controls how much time the model spends thinking.</p>
+<blockquote>For this Sora setup, leave “Request Reasoning” off. Turning it on interferes with Sora’s custom reasoning format.</blockquote>
+<figure style="max-width:606px"><button class="photo" aria-label="Enlarge · Web Search and Reasoning settings"><img loading="lazy" decoding="async" width="606" height="733" src="guide-st/7.png" alt="Web Search and Reasoning settings"></button><figcaption>Web Search and Reasoning settings</figcaption></figure>
+<h2 id="prompts">Prompts</h2>
+<p>Scroll down to see the preset’s prompts and how many tokens they take up in the context.</p>
+<figure style="max-width:609px"><button class="photo" aria-label="Enlarge · Prompt list and token count"><img loading="lazy" decoding="async" width="609" height="454" src="guide-st/8.png" alt="Prompt list and token count"></button><figcaption>Prompt list and token count</figcaption></figure>
+<p>You can open and edit any prompt. Keep a separate copy of your changes so you can carry them over when you update the preset.</p>
+<p>I’d leave most prompts alone at first. Here are the ones I’d try changing.</p>
+<h2 id="au">Alternate universes</h2><p>Turn on Engine AU when playing canon characters in an alternate universe. Otherwise, you can turn it off to save tokens.</p>
+<figure style="max-width:573px"><button class="photo" aria-label="Enlarge · Engine AU prompt"><img loading="lazy" decoding="async" width="573" height="58" src="guide-st/9.png" alt="Engine AU prompt"></button><figcaption>Engine AU prompt</figcaption></figure>
+
+<h2 id="length">Reply length</h2><p>The default is Standard. Choose Auto to let the model decide how long each reply should be.</p>
+<figure style="max-width:582px"><button class="photo" aria-label="Enlarge · Reply length options"><img loading="lazy" decoding="async" width="582" height="262" src="guide-st/10.png" alt="Reply length options"></button><figcaption>Reply length options</figcaption></figure>
+<p>To set a specific length, edit the paragraph count in the corresponding prompt. Save the prompt first, then save the preset.</p>
+<figure style="max-width:1448px"><button class="photo" aria-label="Enlarge · Paragraph count in the length prompt"><img loading="lazy" decoding="async" width="1448" height="284" src="guide-st/11.png" alt="Paragraph count in the length prompt"></button><figcaption>Paragraph count in the length prompt</figcaption></figure>
+<h2 id="pacing">Story pacing</h2><p>☆ Quick Pace lets the model end a scene on its own. Sometimes it cuts things short.<br>☆ Slow Burn gives conversations more room and lets you decide when to wrap up a scene. This is the one I use.</p>
+<figure style="max-width:565px"><button class="photo" aria-label="Enlarge · Quick Pace and Slow Burn"><img loading="lazy" decoding="async" width="565" height="148" src="guide-st/12.png" alt="Quick Pace and Slow Burn"></button><figcaption>Quick Pace and Slow Burn</figcaption></figure>
+</article>
+<article class="st" id="api"><div class="cover"><small>SillyTavern · Guide</small><h1>API connections and proxies</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/13.png"><span>API Connections</span></div>
+<p>Click the plug icon to connect your model. I’ll show you two ways to do it, using an OpenAI-compatible endpoint or a reverse proxy.</p>
+<h2 id="multi">Connecting to MultiAI</h2>
+
+<dl class="sample"><dt>Connection profile</dt><dd><span>API</span><b>Chat Completion</b></dd><dd><span>Source</span><b>Custom (OpenAI-compatible)</b></dd><dd><span>Base URL</span><b>https://multiai.store/v1</b></dd></dl><p>For <a href="https://multiai.store/">MultiAI</a>, use the settings above.</p><ol><li>Paste your API key into the “Custom API Key” field.</li><li>Enter the ID of a model you have access to.</li>
+<li>Under Prompt Post-Processing, choose the option that merges consecutive messages with the same role and keeps tools enabled.</li>
+<li>Click “Connect”. Once you see a green status indicator, click “Test Message”.</li></ol>
+<p>You can also use this setup with a proxy. I usually select the provider directly, as shown below.</p>
+<figure style="max-width:1336px"><button class="photo" aria-label="Enlarge · MultiAI profile with a custom endpoint"><img loading="lazy" decoding="async" width="1336" height="783" src="guide-st/14.png" alt="MultiAI profile with a custom endpoint"></button><figcaption>MultiAI profile with a custom endpoint</figcaption></figure>
+<h2 id="proxy">Using a reverse proxy</h2>
+<ol><li>API — Chat Completion</li>
+<li>For Chat Completion Source, select your provider. This example uses Google AI Studio for Gemini.</li>
+<li>Expand the Reverse Proxy section.</li>
+<li>Name your proxy preset and save it for future connections.</li>
+<li>Enter the proxy URL.</li>
+<li>Enter the proxy password.</li>
+<li>For this password-based setup, leave the provider’s API key field empty.</li>
+<li>Select an available model.</li>
+<li>Click “Connect”.</li></ol>
+<figure style="max-width:1328px"><button class="photo" aria-label="Enlarge · Google AI Studio profile with a reverse proxy"><img loading="lazy" decoding="async" width="1328" height="1096" src="guide-st/15.png" alt="Google AI Studio profile with a reverse proxy"></button><figcaption>Google AI Studio profile with a reverse proxy</figcaption></figure>
+</article>
+<article class="st" id="reasoning"><div class="cover"><small>SillyTavern · Guide</small><h1>AI response formatting</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/16.png"><span>Advanced Formatting</span></div>
+<h2 id="format">Reasoning formatting</h2><p>Open the Reasoning section.</p>
+<p>My setup uses a Gemini 3.8 Flash preset and a custom <code>&lt;scene_prep&gt;</code> prefill to display the model’s reasoning and improve replies.</p><dl class="sample"><dt>Reasoning · Gemini</dt><dd><span>Auto-Parse</span><b>On</b></dd><dd><span>Show Time</span><b>On</b></dd><dd><span>Prefix</span><b>&lt;scene_prep&gt;</b></dd><dd><span>Suffix</span><b>&lt;/scene_prep&gt;</b></dd></dl>
+<p>Other presets may use different tags and settings.</p>
+<h2 id="prefix">Starting a reply</h2><blockquote>For this Gemini or Claude setup, leave “Start Reply With” empty to avoid errors.</blockquote>
+<figure style="max-width:464px"><button class="photo" aria-label="Enlarge · Gemini reasoning format"><img loading="lazy" decoding="async" width="464" height="551" src="guide-st/17.png" alt="Gemini reasoning format"></button><figcaption>Gemini reasoning format</figcaption></figure>
+</article>
+<article class="st" id="world"><div class="cover"><small>SillyTavern · Guide</small><h1>Lorebooks</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/18.png"><span>World Info</span></div>
+<p>The World Info panel has a lot of options. You only need a few to get started.</p>
+<p>Large models handle lorebooks in Russian well, too.</p>
+<h2 id="book">Creating a lorebook</h2><ol><li>Create a lorebook or select an existing one.</li>
+<li>You can also import and export lorebooks.</li>
+<li>Click the plus sign to add an entry.</li></ol>
+<figure style="max-width:1345px"><button class="photo" aria-label="Enlarge · Selecting a lorebook, importing it and adding entries"><img loading="lazy" decoding="async" width="1345" height="815" src="guide-st/19.png" alt="Selecting a lorebook, importing it and adding entries"></button><figcaption>Selecting a lorebook, importing it and adding entries</figcaption></figure>
+<h2 id="entry">Keywords and activation</h2><ol><li>Give the entry a name.</li>
+<li>Add the keywords that should trigger it.</li>
+<li>Write the entry’s content.</li></ol>
+<p>A green circle means the entry activates when its keywords match. A blue circle keeps the entry in context at all times. I reserve blue for plot details the model should always remember.</p>
+<figure style="max-width:1305px"><button class="photo" aria-label="Enlarge · Keywords, entry content and activation mode"><img loading="lazy" decoding="async" width="1305" height="548" src="guide-st/20.png" alt="Keywords, entry content and activation mode"></button><figcaption>Keywords, entry content and activation mode</figcaption></figure>
+<h2 id="bind">Linking a lorebook</h2><blockquote>To link the book, open your persona or character card, click the globe icon and select your lorebook.</blockquote>
+<figure style="max-width:608px"><button class="photo" aria-label="Enlarge · The globe icon on a character card"><img loading="lazy" decoding="async" width="608" height="268" src="guide-st/21.png" alt="The globe icon on a character card"></button><figcaption>The globe icon on a character card</figcaption></figure>
+</article>
+<article class="st" id="settings"><div class="cover"><small>SillyTavern · Guide</small><h1>Themes and backgrounds</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/22.png"><span>User Settings</span></div>
+<h2 id="theme">User settings</h2><p>This is where you can adjust the interface to your liking.</p>
+<p>Under UI Theme, you can change text colors and other visual settings.</p>
+<figure style="max-width:457px"><button class="photo" aria-label="Enlarge · UI theme controls"><img loading="lazy" decoding="async" width="457" height="680" src="guide-st/23.png" alt="UI theme controls"></button><figcaption>UI theme controls</figcaption></figure>
+<h2 id="font">Fonts and chat width</h2><p>The screenshot below shows my settings. Adjust the chat width to suit your screen.</p>
+<p>To change the font, paste the following into Custom CSS.</p>
+<div class="snippet"><div>Custom CSS<button type="button">Copy</button></div><pre tabindex="0"><code>:root {
+--mainFontFamily: Georgia, "Times New Roman", serif !important;
+--monoFontFamily: "Courier New", monospace !important;
+}</code></pre></div>
+
+
+
+<p>For another font, replace the font name in the CSS. If you’re unsure of the syntax, ask GPT to write those lines for you.</p>
+
+<figure style="max-width:1335px"><button class="photo" aria-label="Enlarge · User settings and the Custom CSS field"><img loading="lazy" decoding="async" width="1335" height="1146" src="guide-st/24.png" alt="User settings and the Custom CSS field"></button><figcaption>User settings and the Custom CSS field</figcaption></figure>
+<h2 id="background">Chat backgrounds</h2><div class="where"><img class="tabicon" alt="" src="guide-st/25.png"><span>Backgrounds</span></div>
+<p>Upload backgrounds and organize them into folders to set the mood for each chat.</p>
+<p>You’ll find my Midjourney backgrounds in the <a href="appearance.html">gallery</a> and on <a href="https://disk.yandex.ru/d/mGn6XlGwwdOjQA">Yandex Disk</a>. I add new ones regularly.</p>
+<p>If you can’t find the background you want, feel free to ask me to generate one.</p>
+<figure style="max-width:1326px"><button class="photo" aria-label="Enlarge · Chat background gallery"><img loading="lazy" decoding="async" width="1326" height="1220" src="guide-st/26.png" alt="Chat background gallery"></button><figcaption>Chat background gallery</figcaption></figure>
+</article>
+<article class="st" id="extensions"><div class="cover"><small>SillyTavern · Guide</small><h1>Installing extensions</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/27.png"><span>Extensions</span></div>
+<p>The cubes icon opens your extensions, including Summarize and Regex.</p>
+<h2 id="add">Installing from a URL</h2>
+<blockquote>Be selective about what you install. Extensions can contain malicious code, and some may affect content filtering. Check the source before installing. You can ask GPT to help review the code.</blockquote>
+<p>Click “Install extension”, paste the GitHub link and choose “Install just for me”. This choice determines where the extension is installed. I use the same option each time to keep everything in one folder.</p>
+<h2 id="manage">Managing extensions</h2><p>Open “Manage extensions” to enable, disable or update extensions. Bundled extensions ship with SillyTavern. Installed extensions are the ones you added from GitHub.</p>
+<figure style="max-width:760px"><button class="photo" aria-label="Enlarge · Installing and managing extensions"><img loading="lazy" decoding="async" width="760" height="111" src="guide-st/28.png" alt="Installing and managing extensions"></button><figcaption>Installing and managing extensions</figcaption></figure>
+<figure style="max-width:1341px"><button class="photo" aria-label="Enlarge · Bundled and installed extensions"><img loading="lazy" decoding="async" width="1341" height="1034" src="guide-st/29.png" alt="Bundled and installed extensions"></button><figcaption>Bundled and installed extensions</figcaption></figure>
+</article>
+<article class="st" id="summary"><div class="cover"><small>SillyTavern · Guide</small><h1>Chat summaries</h1></div>
+
+<p>Summaries are how I keep long roleplays going. I usually write one after about 100 messages. The right moment depends on message length and your model’s context window. Once you have a summary, you can hide older messages to free up space and reduce the cost of each reply.</p>
+<h2 id="setup">Summary settings</h2><p>Open Summarize and expand its settings.</p>
+<p>Here are my settings for manual summaries.</p><dl class="sample"><dt>Summarize · manual mode</dt><dd><span>Source</span><b>Main API</b></dd><dd><span>Prompt builder</span><b>Classic, blocking</b></dd><dd><span>Target length</span><b>1,000 words</b></dd><dd><span>Both update intervals</span><b>0</b></dd><dd><span>Include in World Info scanning</span><b>On</b></dd><dd><span>Injection position</span><b>After the main prompt / story string</b></dd></dl>
+<p>Copy the prompt and the injection template below.</p>
+<figure style="max-width:724px"><button class="photo" aria-label="Enlarge · Manual summary settings and injection template"><img loading="lazy" decoding="async" width="724" height="1193" src="guide-st/30.png" alt="Manual summary settings and injection template"></button><figcaption>Manual summary settings and injection template</figcaption></figure>
+<h2 id="structure">What to include</h2>
+<ol><li>Brief profiles of the main characters</li>
+<li>NPCs mentioned in passing</li>
+<li>Key events so far</li>
+<li>Locations visited</li>
+<li>Secrets</li>
+<li>Current relationships</li>
+<li>Planned events</li>
+<li>Ongoing events</li></ol>
+<p>Remove any sections you don’t need. You can also ask GPT to adapt the template to your roleplay.</p>
+<h2 id="template">Summary prompt</h2>
+
+<div class="snippet"><div>Summary prompt<button type="button">Copy</button></div><pre tabindex="0"><code>&lt;!-- OOC REQUEST:
+Pause the roleplay and step out of character for this reply.
+Fill ONLY the fact sheet template below in English.
+Never use, copy, summarize, reference, or infer facts from &lt;infoblock&gt;...&lt;/infoblock&gt; or any tags inside it. Infoblock content is excluded from this summary.
+Analyze the roleplay history, lorebook, scenario, character cards, and current scene.
+Add, remove, and update existing facts as appropriate.
+Do not invent unknown information.
+Do not list temporary actions as stable facts.
+Keep the summary concise, useful, and easy to continue from.
+Use simple, clear, human wording.
+Describe relationships, conflicts, goals, and events in plain, natural language.
+Avoid corporate, clinical, tactical, academic, political, or overly abstract wording unless it genuinely fits the character, setting, or genre.
+Match the tone to the characters' age, relationship stage, genre, setting, and current emotional context.
+Do not force major plot events too early. Preserve the current story pace.
+--&gt;
+
+&lt;npcs_facts&gt;
+&lt;!-- include every recurring, meaningfully interacted, or plot-relevant NPC, besides {{user}}.
+Do not list NPC actions here, only stable facts. Put important actions in &lt;memorable_events&gt;. --&gt;
+- X (&lt;!-- role --&gt;): &lt;!-- Appearance, speech manner, 3 personality traits, birthday dates (dd/mm/yyyy format if known, otherwise N/A). --&gt;
+- Y
+- Z
+&lt;/npcs_facts&gt;
+
+&lt;npcs_mentioned&gt;
+&lt;!-- Include NPCs who were mentioned but did not meaningfully interact in the scene.
+Also include background characters who are not important enough for &lt;npcs_facts&gt;. --&gt;
+- Name: Role or N/A
+- 
+- 
+&lt;/npcs_mentioned&gt;
+
+&lt;memorable_events&gt;
+&lt;!-- Important events that already happened (relationships, secrets, goals, locations, conflicts, future options).
+Merge minor scenes. 1-3 sentences per event.
+Format: "- DD/MM/YYYY: event." or "- Title (DD/MM/YYYY): event."
+Date is mandatory — if exact date unknown, approximate it (~03/2022, early 2022). Never omit the date. --&gt;
+- 
+- 
+- 
+&lt;/memorable_events&gt;
+
+&lt;visited_locations&gt;
+&lt;!-- List useful descriptive facts about locations that appeared and may matter again.
+Include dates only if known.
+Use 1-2 concise sentences per location.
+Mention useful details: access, mood, dangers, secrets, damage, passwords, or who uses the place.
+Do not write long scenic descriptions unless the location is important. --&gt;
+- Location:
+- 
+- 
+&lt;/visited_locations&gt;
+
+&lt;secrets&gt;
+&lt;!-- Use "- None yet." if there are no secrets.
+Only include secrets that are still unknown to at least one important character or group. --&gt;
+- Secret (kept secret by character from character/group)
+- 
+- 
+&lt;/secrets&gt;
+
+&lt;current_relationships&gt;
+&lt;!-- Only include recurring or important relationships.
+Keep them human, scene-based, and age-appropriate.
+Use 1-2 concise sentences per relationship.
+Describe relationships through actual behavior, trust, conflict, affection, rivalry, fear, jealousy, loyalty, or tension.
+Do not use stiff labels like "strategic partnership", "social alliance", "emotional resilience", "political utility", or "pragmatic loyalty".
+
+Do not organize this section around {{user}}.
+Track important relationships between NPCs as well as relationships involving {{user}}.
+If recurring characters have an established friendship, rivalry, conflict, affection, distrust, loyalty, or other meaningful dynamic with each other, include it when relevant.
+Before finishing, check the important recurring cast for meaningful NPC-NPC relationships that would be lost from the summary if omitted.
+Do not invent relationships merely to make every possible pair appear. --&gt;
+- Character A and Character B:
+-
+-
+&lt;/current_relationships&gt;
+
+&lt;planned_events&gt;
+&lt;!-- Near-future scene threads only.
+Do not turn distant canon mysteries into immediate goals unless the RP already made them urgent.
+Use 1-2 concise sentences per event.
+Keep planned events flexible, not railroaded. --&gt;
+- 
+- 
+- 
+&lt;/planned_events&gt;
+
+&lt;active_quests&gt;
+&lt;!-- Simple ongoing goals suitable for the characters' age, setting, and current story pace. Keep them natural, setting-appropriate, and not overly dramatic.
+Do not make ordinary school life sound like a military operation. --&gt;
+- 
+- 
+- 
+&lt;/active_quests&gt;
+STOP. End the reply immediately after &lt;/active_quests&gt;. Do not output, repeat, continue, or regenerate any infoblock or other content after it.</code></pre></div>
+
+<h2 id="inject">Injection template</h2>
+<p>Send this as a message to insert the summary into the chat and keep it separate from the scene.</p>
+
+<div class="snippet"><div>Injection template<button type="button">Copy</button></div><pre tabindex="0"><code>[Summary: 
+&lt;roleplay_summary&gt;
+&lt;!--This is what happened so far during the roleplay, and the current state of the scene.
+The information below takes priority over character and setting definitions.--&gt;
+{{summary}}
+&lt;/roleplay_summary&gt;]</code></pre></div>
+
+<h2 id="generate">Generating a summary</h2>
+<p>When you’re ready, open Summarize and click “Summarize now”. A notification will tell you that the summary is in progress.</p>
+<figure style="max-width:845px"><button class="photo" aria-label="Enlarge · Summary in progress"><img loading="lazy" decoding="async" width="845" height="458" src="guide-st/31.png" alt="Summary in progress"></button><figcaption>Summary in progress</figcaption></figure>
+<p>Read the result all the way through. If it cuts off mid-section, generate it again.</p>
+<p>Check the events, secrets, active quests and future plans. Add anything the model missed. If you ask GPT to help, tell it to keep the formatting intact.</p>
+<figure style="max-width:691px"><button class="photo" aria-label="Enlarge · Reviewing facts in a generated summary"><img loading="lazy" decoding="async" width="691" height="593" src="guide-st/32.png" alt="Reviewing facts in a generated summary"></button><figcaption>Reviewing facts in a generated summary</figcaption></figure>
+<p>Happy with the summary? Return to the chat, paste the injection template and send it.</p>
+<figure style="max-width:1336px"><button class="photo" aria-label="Enlarge · Injection template in the message box"><img loading="lazy" decoding="async" width="1336" height="171" src="guide-st/33.png" alt="Injection template in the message box"></button><figcaption>Injection template in the message box</figcaption></figure>
+<p>The summary will appear in the chat. The model may start replying. You can stop generation while you tidy up the context.</p>
+<figure style="max-width:1339px"><button class="photo" aria-label="Enlarge · Summary in the chat history"><img loading="lazy" decoding="async" width="1339" height="1168" src="guide-st/34.png" alt="Summary in the chat history"></button><figcaption>Summary in the chat history</figcaption></figure>
+<h2 id="hide">Freeing up context</h2><p>Once you can see the summary in the chat, hide the older messages from the model.</p>
+<blockquote><code>/hide 0-x</code> hides messages from 0 through x, inclusive. For example, if you have messages 0 through 99 and want to keep the last ten, use <code>/hide 0-89</code><br>Keep the summary itself visible to the model!</blockquote>
+<p>To bring a message back into context, type <code>/unhide</code> followed by its number or a range, just as you did with /hide.</p>
+<figure style="max-width:582px"><button class="photo" aria-label="Enlarge · An example message range for /hide"><img loading="lazy" decoding="async" width="582" height="206" src="guide-st/35.png" alt="An example message range for /hide"></button><figcaption>An example message range for /hide</figcaption></figure>
+<p>A little ghost marks each message hidden from the model.</p>
+<figure style="max-width:605px"><button class="photo" aria-label="Enlarge · The ghost marks messages hidden from the AI"><img loading="lazy" decoding="async" width="605" height="228" src="guide-st/36.png" alt="The ghost marks messages hidden from the AI"></button><figcaption>The ghost marks messages hidden from the AI</figcaption></figure>
+<p>You’re ready to keep playing. The summary will carry the important details forward until the next one.</p>
+
+</article>
+<article class="st" id="regex"><div class="cover"><small>SillyTavern · Guide</small><h1>Regex scripts</h1></div>
+
+<h2 id="types">Where to keep scripts</h2><p>SillyTavern has three groups of regex scripts.</p>
+<p>☆ Global scripts apply to every character and chat.</p>
+<p>☆ Preset scripts come with your preset.</p>
+<p>☆ Local scripts belong to a specific character card.</p>
+<figure style="max-width:683px"><button class="photo" aria-label="Enlarge · Global, preset and local scripts"><img loading="lazy" decoding="async" width="683" height="1229" src="guide-st/37.png" alt="Global, preset and local scripts"></button><figcaption>Global, preset and local scripts</figcaption></figure>
+<h2 id="style">Styling info blocks</h2><p>Regex scripts can change the layout, colors and formatting of info blocks.</p>
+
+<figure style="max-width:1155px"><button class="photo" aria-label="Enlarge · Info blocks in chat"><img loading="lazy" decoding="async" width="1155" height="230" src="guide-st/38.png" alt="Info blocks in chat"></button><figcaption>Info blocks in chat</figcaption></figure>
+<p>Choose a theme from the <a href="regex.html">regex library</a>. Install it under Global Scripts if you want the same look in every chat.</p>
+<p>For a different theme per character, keep only the shared rules in Global Scripts, as shown above. Put each color variant in the character’s Local Scripts.</p>
+<p>You can give GPT the regex files and ask it to change the colors. Or ask me and I’ll do it.</p>
+<h2 id="examples">Theme examples</h2><p>Here are a few examples.</p>
+<figure style="max-width:1143px"><button class="photo" aria-label="Enlarge · Ocean theme"><img loading="lazy" decoding="async" width="1143" height="328" src="guide-st/39.png" alt="Ocean theme"></button><figcaption>Ocean theme</figcaption></figure>
+<figure style="max-width:1136px"><button class="photo" aria-label="Enlarge · Blossom theme"><img loading="lazy" decoding="async" width="1136" height="192" src="guide-st/40.png" alt="Blossom theme"></button><figcaption>Blossom theme</figcaption></figure>
+<p>Claude can show you a preview of the new colors right in the chat.</p>
+<p>GPT’s mockups sometimes lie through their teeth. I ask for an HTML file, open it in a browser and compare it with the result in SillyTavern.</p>
+<p>For a script with artwork, you can ask GPT to generate an image. I keep mine in D:\SillyTavern\public\img. Adjust the path to match your installation.</p>
+<figure style="max-width:2048px"><button class="photo" aria-label="Enlarge · Checking the regex preview against the chat"><img loading="lazy" decoding="async" width="2048" height="1148" src="guide-st/41.png" alt="Checking the regex preview against the chat"></button><figcaption>Checking the regex preview against the chat</figcaption></figure>
+<h2 id="phone">Phone messages</h2><p>Regex can also change the way a particular kind of text appears inside a scene.</p>
+<p>For example, here’s a phone message embedded in a reply.</p>
+<figure style="max-width:1128px"><button class="photo" aria-label="Enlarge · A phone message inside a reply"><img loading="lazy" decoding="async" width="1128" height="370" src="guide-st/42.png" alt="A phone message inside a reply"></button><figcaption>A phone message inside a reply</figcaption></figure>
+</article>
+<article class="st" id="persona"><div class="cover"><small>SillyTavern · Guide</small><h1>Your persona</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/43.png"><span>Persona Management</span></div>
+<p>Your persona is the character you play.</p>
+<h2 id="create">Creating a persona</h2><ol><li>Create a persona.</li>
+<li>Give them a name.</li>
+<li>Fill in their profile.</li></ol>
+<p>You can rename them throughout the chat, link a lorebook, change their avatar, duplicate them or delete them.</p>
+<p>The token count next to the profile tells you how much context it takes up.</p>
+<h2 id="link">Linking a persona</h2><p>Link a persona to a chat or character card to have SillyTavern select it automatically.</p>
+<p>You can link several personas to the same chat.</p>
+<p>You can write the profile in English or Russian. Large models handle both well, though the token count may differ.</p>
+<figure style="max-width:1342px"><button class="photo" aria-label="Enlarge · Selecting and editing a persona"><img loading="lazy" decoding="async" width="1342" height="754" src="guide-st/44.png" alt="Selecting and editing a persona"></button><figcaption>Selecting and editing a persona</figcaption></figure>
+</article>
+<article class="st" id="character"><div class="cover"><small>SillyTavern · Guide</small><h1>Character cards</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/45.png"><span>Character Management</span></div>
+<p>This panel lists your bots.</p>
+<h2 id="png">Creating and importing cards</h2><p>Create a character from scratch or import a card.</p>
+<p>SillyTavern can import and export character cards as PNG files.</p>
+<p>Click the grid icon to change the layout of the character list.</p>
+<figure style="max-width:627px"><button class="photo" aria-label="Enlarge · Character cards in grid view"><img loading="lazy" decoding="async" width="627" height="824" src="guide-st/46.png" alt="Character cards in grid view"></button><figcaption>Character cards in grid view</figcaption></figure>
+<h2 id="fields">Filling out a card</h2>
+<ol><li>Name the card or character.</li>
+<li>Check the card’s token count.</li>
+<li>Use the toolbar to favorite the card, link or manage its lorebook, export it, duplicate it or delete it.</li>
+<li>Add tags to make characters easier to find by topic.</li>
+<li>The description can cover one character or an entire world. For a world card, you can keep individual characters in the lorebook.</li>
+<li>Write the first message. Use Alternate Greetings to give the same character several openings for different plots. Swipe through them when you start a chat.</li></ol>
+<figure style="max-width:618px"><button class="photo" aria-label="Enlarge · Description and first message"><img loading="lazy" decoding="async" width="618" height="1251" src="guide-st/47.png" alt="Description and first message"></button><figcaption>Description and first message</figcaption></figure>
+<h2 id="profile">Character and persona template</h2>
+<p>Here’s the full template. Keep only the fields you need for your story.</p>
+
+<div class="snippet"><div>Profile template<button type="button">Copy</button></div><pre tabindex="0"><code>&lt;basic_info&gt;
+Name:
+Species:
+Height:
+Weight:
+Age:
+&lt;/basic_info&gt; 
+&lt;physical_appearance&gt;
+Build:
+Hair:
+Eyes:
+Face:
+Skin:
+Chest:
+Waist:
+Hips:
+Buttocks:
+Arms:
+Legs:
+Hands:
+Feet:
+Genitalia:
+Distinguishing Features:
+&lt;/physical_appearance&gt; 
+&lt;clothing&gt;
+Style:
+&lt;/clothing&gt; 
+&lt;skills_abilities&gt;
+Special Skills &amp; Abilities:
+Strengths:
+Weaknesses:
+&lt;/skills_abilities&gt; 
+&lt;speech&gt;
+Voice:
+Speech Style:
+Vocabulary:
+Catchphrases:
+Body Language:
+&lt;/speech&gt; 
+&lt;personality_traits&gt;
+Positive Traits:
+Negative Traits:
+Neutral Traits:
+Habits &amp; Quirks:
+Fears:
+Morals:
+Like:
+Dislike:
+Interests &amp; Hobbies:
+&lt;/personality_traits&gt; 
+&lt;sexuality&gt;
+Overview:
+Sexual Experience:
+Romantic Experience:
+Preferences:
+Fetishes:
+Anti-Fetishes:
+Boundaries:
+&lt;/sexuality&gt; 
+&lt;backstory&gt;
+Backstory:
+&lt;/backstory&gt; 
+&lt;relationship_with_{{user}}&gt;
+Relationships
+&lt;/relationship_with_{{user}}&gt;</code></pre></div>
+
+
+<p>I usually leave <code>&lt;speech&gt;</code> blank because it can make the dialogue repetitive.</p>
+<p>For canon characters, a handful of key details is usually enough.</p>
+
+
+<p>That covers the basics!</p>
+<p>Next up are my extensions for Sora.</p>
+
+</article>
+<article class="st" id="sora-tools"><div class="cover"><small>SillyTavern · Guide</small><h1>Extensions for Sora</h1></div>
+
+<h2 id="panel">The shared panel</h2>
+<p>I build extensions that work with Sora to add features and make everyday tasks easier. Here’s what they look like.</p>
+<figure style="max-width:546px"><button class="photo" aria-label="Enlarge · Roleplay Tools panel"><img loading="lazy" decoding="async" width="546" height="876" src="guide-st/48.png" alt="Roleplay Tools panel"></button><figcaption>Roleplay Tools panel</figcaption></figure><figure style="max-width:527px"><button class="photo" aria-label="Enlarge · Notebook in the shared panel"><img loading="lazy" decoding="async" width="527" height="872" src="guide-st/49.png" alt="Notebook in the shared panel"></button><figcaption>Notebook in the shared panel</figcaption></figure>
+
+<p>The screenshots show the shared Roleplay Tools panel. Install only the extensions you want, then open them in separate windows or group them in one panel.</p>
+<figure style="max-width:524px"><button class="photo" aria-label="Enlarge · Panel layout settings"><img loading="lazy" decoding="async" width="524" height="874" src="guide-st/50.png" alt="Panel layout settings"></button><figcaption>Panel layout settings</figcaption></figure>
+
+<p>Copy the link under an extension and paste it into Extensions → Install extension. You’ll find all my projects on <a href="https://github.com/Wanichka?tab=repositories">GitHub</a> and on the <a href="extensions.html">Extensions page</a>.</p>
+
+<h2 id="tool-roleplay-tools">Roleplay Tools</h2>
+<p>Roleplay Tools brings my extensions into one panel. Install it alongside the extensions you want from the list below. Update any you already have through Manage extensions, then reload the page.</p>
+<p>Drag and resize the panel, organize tools into tabs and pin the context counter to the top. To go back to separate windows, turn off panel grouping in Roleplay Tools settings.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-roleplay-tools">GitHub · Roleplay Tools ↗</a></p><div class="snippet"><div>Installation URL<button type="button">Copy</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-roleplay-tools</code></pre></div>
+<figure style="max-width:625px"><button class="photo" aria-label="Enlarge · Roleplay Tools in chat"><img loading="lazy" decoding="async" width="625" height="983" src="guide-st/51.png" alt="Roleplay Tools in chat"></button><figcaption>Roleplay Tools in chat</figcaption></figure>
+
+<h2 id="tool-character-thoughts">Character Thoughts</h2>
+<p>Character Thoughts reads the <code>&lt;char_thoughts&gt;</code> and <code>&lt;char_mood&gt;</code> blocks in model replies. Each character gets a card with their name, avatar, mood and inner monologue.</p>
+<p>You can keep separate avatar sets for different cards or alternate universes. If the model uses both a full name and a nickname, add both to the name settings.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-character-thoughts">GitHub · Character Thoughts ↗</a></p><div class="snippet"><div>Installation URL<button type="button">Copy</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-character-thoughts</code></pre></div>
+<figure style="max-width:592px"><button class="photo" aria-label="Enlarge · Character thoughts"><img loading="lazy" decoding="async" width="592" height="383" src="guide-st/52.png" alt="Character thoughts"></button><figcaption>Character thoughts</figcaption></figure>
+
+<h2 id="tool-relationship-memory-tracker">Relationship Memory Tracker</h2>
+<p>The tracker saves the contents of <code>&lt;relationship&gt;</code> separately for each chat. It tracks trust, affection, attraction, hostility and jealousy. Characters stay on the list after leaving the scene.</p>
+<p>Before each generation, the extension sends the model the names and saved percentages.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-relationship-memory-tracker">GitHub · Relationship Memory Tracker ↗</a></p><div class="snippet"><div>Installation URL<button type="button">Copy</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-relationship-memory-tracker</code></pre></div>
+<figure style="max-width:616px"><button class="photo" aria-label="Enlarge · Relationship memory"><img loading="lazy" decoding="async" width="616" height="978" src="guide-st/53.png" alt="Relationship memory"></button><figcaption>Relationship memory</figcaption></figure>
+
+<h2 id="tool-character-stats">Character Stats</h2>
+<p>Character Stats turns info blocks into profiles for your persona and NPCs. Each profile shows a portrait, appearance, clothing and current condition. Your persona also has an inventory. The extension reads the date, time and weather from the reply.</p>
+<p>Switch between everyone in the chat and just the characters in the current scene. You can hide individual fields and use avatars from Character Thoughts.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-character-stats">GitHub · Character Stats ↗</a></p><div class="snippet"><div>Installation URL<button type="button">Copy</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-character-stats</code></pre></div>
+<figure style="max-width:609px"><button class="photo" aria-label="Enlarge · Character profile and stats"><img loading="lazy" decoding="async" width="609" height="922" src="guide-st/54.png" alt="Character profile and stats"></button><figcaption>Character profile and stats</figcaption></figure><figure style="max-width:593px"><button class="photo" aria-label="Enlarge · Player profile"><img loading="lazy" decoding="async" width="593" height="868" src="guide-st/55.png" alt="Player profile"></button><figcaption>Player profile</figcaption></figure>
+
+<h2 id="tool-character-visual">Character Visual</h2>
+<p>A wardrobe for saved outfits and images. Sort looks into folders by character or AU. Each chat remembers its own outfit. Export the entire wardrobe, images included, as JSON.</p>
+<p>To send the outfit to the model, put the <code>{{current_outfit}}</code> macro inside the <code>&lt;outfit&gt;</code> block in your preset. If your version of Sora already has the macro, just pick an outfit.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-character-visual">GitHub · Character Visual ↗</a></p><div class="snippet"><div>Installation URL<button type="button">Copy</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-character-visual</code></pre></div>
+<figure style="max-width:834px"><button class="photo" aria-label="Enlarge · Wardrobe and current outfit"><img loading="lazy" decoding="async" width="834" height="921" src="guide-st/56.png" alt="Wardrobe and current outfit"></button><figcaption>Wardrobe and current outfit</figcaption></figure>
+
+<h2 id="tool-context-tracker">Context Tracker</h2>
+<p>This compact counter shows the first visible message number, how many messages are visible to the model and how much of the context window they use. It updates automatically after /hide.</p>
+<p>If you summarize every few dozen messages, set your interval in the settings. The bar shows your progress and a dot tells you when it’s time for another summary.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-context-tracker">GitHub · Context Tracker ↗</a></p><div class="snippet"><div>Installation URL<button type="button">Copy</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-context-tracker</code></pre></div>
+<figure style="max-width:620px"><button class="photo" aria-label="Enlarge · Context counter"><img loading="lazy" decoding="async" width="620" height="78" src="guide-st/57.png" alt="Context counter"></button><figcaption>Context counter</figcaption></figure>
+
+<h2 id="tool-story-notes">Story Notes</h2>
+<p>Keep short notes for the current chat. I use them for details that tend to get lost in long stories, like promises, names, gifts and in-world passwords.</p>
+<p>Every enabled note goes into the prompt. Click the eye next to a note to stop sending it to the model while keeping it in the list.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-story-notes">GitHub · Story Notes ↗</a></p><div class="snippet"><div>Installation URL<button type="button">Copy</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-story-notes</code></pre></div>
+<figure style="max-width:592px"><button class="photo" aria-label="Enlarge · Notes for this chat"><img loading="lazy" decoding="async" width="592" height="610" src="guide-st/58.png" alt="Notes for this chat"></button><figcaption>Notes for this chat</figcaption></figure>
+
+<h2 id="tool-story-goals">Story Goals</h2>
+<p>Plan where the story might go a few scenes from now. Add goals for the current chat and break them down into steps.</p>
+<p>Check off goals and steps yourself. Completed items stay in the panel. Only open items go into the regular prompt, so tracking progress costs no extra model calls.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-story-goals">GitHub · Story Goals ↗</a></p><div class="snippet"><div>Installation URL<button type="button">Copy</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-story-goals</code></pre></div>
+<figure style="max-width:619px"><button class="photo" aria-label="Enlarge · Goals and steps"><img loading="lazy" decoding="async" width="619" height="868" src="guide-st/59.png" alt="Goals and steps"></button><figcaption>Goals and steps</figcaption></figure>
+
+<h2 id="tool-notebook">Notebook</h2>
+<p>A personal notebook shared across all chats on your SillyTavern account. It has tabs, search, formatting and a trash folder. Keep drafts, prompts and snippets here for quick access.</p>
+<p>Copy a note as plain text, or export and restore the whole notebook as JSON. Notes stay out of the model’s context. This is just a place to stash things.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-notebook">GitHub · Wani Notebook ↗</a></p><div class="snippet"><div>Installation URL<button type="button">Copy</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-notebook</code></pre></div>
+<figure style="max-width:617px"><button class="photo" aria-label="Enlarge · Notebook"><img loading="lazy" decoding="async" width="617" height="790" src="guide-st/60.png" alt="Notebook"></button><figcaption>Notebook</figcaption></figure>
+<h2 id="tool-atelier">Atelier</h2>
+<p>Atelier remembers a look for each character card. Import a SillyTavern theme or Moonlit Echoes preset, choose colors, a font and a background, then pin the look to a character.</p>
+<p>Enable “Apply Atelier styling” to switch looks automatically when you change characters. Your main theme still controls the chat layout.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-atelier">GitHub · Atelier ↗</a></p><div class="snippet"><div>Installation URL<button type="button">Copy</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-atelier</code></pre></div>
+<figure style="max-width:620px"><button class="photo" aria-label="Enlarge · Atelier theme settings"><img loading="lazy" decoding="async" width="620" height="796" src="guide-st/61.png" alt="Atelier theme settings"></button><figcaption>Atelier theme settings</figcaption></figure>
+
+</article>
+
+
 <article id="events"><div class="cover"><small>Sora preset</small><h1>Story events</h1></div>
 <p>During an important conversation, you want to hear the other person’s answer. But when the characters have spent half an hour deciding where to go after dinner, an unexpected turn might be just what the scene needs. How do you tell the difference?</p>
 <p>Sora uses three rolls. The first determines whether an event occurs, the second picks its type, and the third sets the scale of its consequences.</p>
@@ -31,4 +519,4 @@
 <article hidden id="goals"><div class="cover"><small>World & characters</small><h1>Character goals</h1></div><h2 id="motives">Motivation and action</h2><p>Separate a long-term ambition from the next step. Gaining access to the archive sets a direction. Arranging a meeting with the archivist gives the character something to do today.</p><h2 id="update">When to update a goal</h2><p>Check whether the latest event changed the motivation. If the archivist refused, the goal might stay the same while the approach changes.</p></article>
 <article hidden id="lore"><div class="cover"><small>World & characters</small><h1>Lorebook entries</h1></div><h2 id="scope">Entry scope</h2><p>Group facts that are needed together. If the academy’s admission rules only matter during enrollment, keep them separate from the city description.</p><h2 id="keys">Choosing keywords</h2><p>Use names and abbreviations the characters actually use. Test ambiguous words against unrelated scenes to avoid activating the entry by accident.</p></article>
 <div class="nextTopic"></div></div>
-<aside id="right"><small>On this page</small><div id="toc"></div><button id="up">Back to top</button></aside></main><footer><a class="" href="index.html">Midnight Quill</a>　/　SillyTavern　·　<a href="https://github.com/Wanichka">GitHub ↗</a></footer></div><dialog class="site-search" aria-label="Search the library"><button id="close" aria-label="Close">×</button><input type="search" aria-label="Search" placeholder="Search the library"><div></div></dialog><script src="en.js?v=18"></script><script src="library.js?v=18"></script><output id="status"></output><script src="docs.js?v=12"></script></body></html>
+<aside id="right"><small>On this page</small><div id="toc"></div><button id="up">Back to top</button></aside></main><footer><a class="" href="index.html">Midnight Quill</a>　/　SillyTavern　·　<a href="https://github.com/Wanichka">GitHub ↗</a></footer></div><dialog class="site-search" aria-label="Search the library"><button id="close" aria-label="Close">×</button><input type="search" aria-label="Search" placeholder="Search the library"><div></div></dialog><script src="en.js?v=19"></script><script src="library.js?v=18"></script><output id="status"></output><script src="docs.js?v=12"></script><script src="guide-st/en/guide.js"></script></body></html>
