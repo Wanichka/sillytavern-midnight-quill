@@ -133,7 +133,25 @@ body{max-width:none;padding:0 clamp(12px,1.8vw,40px);margin:0;background:#111119
 }
 @media(max-height:500px) and (max-width:1090px){#miniCard{max-height:60px}}
 #work #panel #name42{display:flex;gap:8px;align-items:center;margin:5px 0;color:#d9bd98;font-size:13px;white-space:nowrap}#projectName{background:#12121b;color:#f4ede7;min-width:0;width:100%;height:auto;padding:9px;border:1px solid #525262;border-radius:6px;cursor:text}#theme{min-width:0}
-#fields .hexRow{display:flex;align-items:center;justify-content:space-between;gap:4px}#work #panel #fields .hexRow input[type=text]{box-sizing:border-box;min-width:0;width:8.6ch;height:30px;padding:3px 4px;border:1px solid #494958;background:#171720;color:#efe9e2;border-radius:5px;font:14px Consolas,monospace;text-align:center;cursor:text}#work #panel #fields .hexRow input[type=text]:focus{outline:1px solid #edc792}#work #panel #fields .hexRow input[aria-invalid=true]{outline:1px solid #ff8585}@media(max-width:680px){#work #panel #fields .hexRow input[type=text]{font-size:16px;height:36px}}</style><div id="mast"><strong>Midnight Quill</strong><a href="ru-regex.html" style="color:#edc89e;text-decoration:none">← В библиотеку</a><button id="tune" aria-haspopup="dialog">⚙ Настроить панель</button></div><dialog id="pref" aria-labelledby="prefTitle"><header><h2 id="prefTitle">Настроить панель</h2><p>Оставь галочки у нужных инструментов. Скрытые настройки продолжают действовать.</p><div id="prefWarn" role="status"></div></header><div id="prefList"></div><footer><button id="showAll">Показать всё</button><button id="done">Готово</button></footer></dialog><main id="work"><div id="panel"><div id="settings"><aside><small>Тема и палитра</small><div class="row"><select id="theme" aria-label="Тема"></select><button id="create42" style="flex:0 0 auto;width:auto;color:#ffdbad;border-color:#96755d">＋ Новая</button></div><label id="name42">Имя JSON<input id="projectName" maxlength="80" type="text" autocomplete="off"></label><select id="presets"><option value="">Применить палитру другой темы…</option></select><div id="fields"></div><div class="row"><button id="randomColor">⚄ Случайные цвета</button><button id="undoColor" style="flex:0 0 40px" disabled title="Предыдущие цвета" aria-label="Предыдущие цвета">↶</button></div><div class="row"><button id="reset">Сбросить цвета</button></div><div id="mine"><small>МОИ ПАЛИТРЫ</small><div class="row"><select id="saved" aria-label="Сохранённые палитры"></select><button title="Удалить палитру" id="remove">×</button></div><button id="remember">Сохранить палитру</button><div hidden id="rememberPanel"><input style="box-sizing:border-box;width:100%;padding:10px;background:#282833;color:inherit;border:1px solid #dcb987;border-radius:7px" id="rememberName" type="text" maxlength="80" placeholder="Название палитры" aria-label="Название палитры"><div class="row"><button id="rememberOk">Сохранить</button><button id="rememberCancel">Отмена</button></div></div><div style="font-size:13px;color:#edc995;overflow-wrap:anywhere" role="status" id="rememberStatus"></div></div></aside><aside><div id="designBox"><small>Оформление шапок</small><select id="scope"><option>Все шапки</option></select><div id="picker"></div><details open id="layers"><summary>Изображения в шапке</summary>
+#fields .hexRow{display:flex;align-items:center;justify-content:space-between;gap:4px}#work #panel #fields .hexRow input[type=text]{box-sizing:border-box;min-width:0;width:8.6ch;height:30px;padding:3px 4px;border:1px solid #494958;background:#171720;color:#efe9e2;border-radius:5px;font:14px Consolas,monospace;text-align:center;cursor:text}#work #panel #fields .hexRow input[type=text]:focus{outline:1px solid #edc792}#work #panel #fields .hexRow input[aria-invalid=true]{outline:1px solid #ff8585}@media(max-width:680px){#work #panel #fields .hexRow input[type=text]{font-size:16px;height:36px}}#work #panel #fields .hexRow{gap:4px}#fields .hexRow label{margin-right:auto;flex:1;gap:6px;min-width:0;font-size:13px}
+#work #panel #fields .lockBtn{background:none;border:1px solid transparent;color:#a6a4b8;width:29px;height:30px;min-height:30px;padding:4px;display:grid;place-items:center}
+#work #panel #fields .lockBtn:hover{background:#363443;color:#fff}
+#work #panel #fields .lockBtn[aria-pressed=true]{background:#423537;color:#ffd69e;border-color:#946f55}
+#work #panel #fields .lockBtn[aria-pressed=true]~input{border-color:#a78360}
+#work #panel #fields .hexRow input[type=color]{width:36px;flex-shrink:0}
+#work #panel #optionsRoll{flex:0 0 36px;font:18px Segoe UI Symbol;padding:0}
+#work #panel #optionsRoll[aria-expanded=true]{background:#443536;color:#ffd5a1;border-color:#a88664}
+#work #panel #randomColor{font-size:13px;padding:6px 2px}
+#rollSettings{margin:4px 0 8px;padding:3px 0}
+#rollSettings label{display:grid;grid-template-columns:66px minmax(0,1fr);margin:0;gap:5px;font-size:13px;color:#d4cbca}
+#work #panel #rollSettings select{width:100%;min-width:0;font-size:13px;padding-inline:5px}
+#rollStatus{font-size:12px;color:#ecc38f;overflow-wrap:anywhere}
+#work #panel #freeAll{font-size:12px;min-height:28px;padding:3px}
+@media(max-width:680px){#work #panel #fields .lockBtn{width:38px;height:38px}}
+</style><div id="mast"><strong>Midnight Quill</strong><a href="ru-regex.html" style="color:#edc89e;text-decoration:none">← В библиотеку</a><button id="tune" aria-haspopup="dialog">⚙ Настроить панель</button></div><dialog id="pref" aria-labelledby="prefTitle"><header><h2 id="prefTitle">Настроить панель</h2><p>Оставь галочки у нужных инструментов. Скрытые настройки продолжают действовать.</p><div id="prefWarn" role="status"></div></header><div id="prefList"></div><footer><button id="showAll">Показать всё</button><button id="done">Готово</button></footer></dialog><main id="work"><div id="panel"><div id="settings"><aside><small>Тема и палитра</small><div class="row"><select id="theme" aria-label="Тема"></select><button id="create42" style="flex:0 0 auto;width:auto;color:#ffdbad;border-color:#96755d">＋ Новая</button></div><label id="name42">Имя JSON<input id="projectName" maxlength="80" type="text" autocomplete="off"></label><select id="presets"><option value="">Применить палитру другой темы…</option></select><div id="fields"></div><div class="row"><button id="randomColor">⚄ Случайные цвета</button><button id="optionsRoll" aria-label="Настроить случайные цвета" title="Настроить случайные цвета" aria-expanded="true" aria-controls="rollSettings">⚙</button><button id="undoColor" style="flex:0 0 40px" disabled title="Предыдущие цвета" aria-label="Предыдущие цвета">↶</button></div><div id="rollSettings">
+<label>Гамма<select id="family"><option>Любая</option><option>Красная и бордовая</option><option>Янтарная и золотая</option><option>Зелёная</option><option>Синяя и голубая</option><option>Фиолетовая</option><option>Розовая</option><option>Кофейная</option><option>Монохромная</option></select></label>
+<label>Характер<select id="mood"><option>Любой</option><option>Пастельный</option><option>Приглушённый</option><option>Насыщенный</option><option>Неоновый</option><option>Глубокий тёмный</option></select></label>
+<button id="freeAll" hidden>Открепить все цвета</button></div><div id="rollStatus" role="status"></div><div class="row"><button id="reset">Сбросить цвета</button></div><div id="mine"><small>МОИ ПАЛИТРЫ</small><div class="row"><select id="saved" aria-label="Сохранённые палитры"></select><button title="Удалить палитру" id="remove">×</button></div><button id="remember">Сохранить палитру</button><div hidden id="rememberPanel"><input style="box-sizing:border-box;width:100%;padding:10px;background:#282833;color:inherit;border:1px solid #dcb987;border-radius:7px" id="rememberName" type="text" maxlength="80" placeholder="Название палитры" aria-label="Название палитры"><div class="row"><button id="rememberOk">Сохранить</button><button id="rememberCancel">Отмена</button></div></div><div style="font-size:13px;color:#edc995;overflow-wrap:anywhere" role="status" id="rememberStatus"></div></div></aside><aside><div id="designBox"><small>Оформление шапок</small><select id="scope"><option>Все шапки</option></select><div id="picker"></div><details open id="layers"><summary>Изображения в шапке</summary>
 <div class="row switches"><button id="photoSwitch" aria-controls="photoPane" aria-pressed="true">Картинка</button><button id="graphicSwitch" aria-controls="graphicPane" aria-pressed="false">Графика</button></div>
 <div id="photoPane"><p>Фон для всех шести шапок. Орнамент остаётся поверх него.</p><div id="artLabel"></div><label id="pick">Загрузить PNG, JPG или WebP<input hidden id="upload" type="file" accept="image/png,image/jpeg,image/webp"></label><button id="originalArt">Настроить встроенную картинку</button><div id="sliders" hidden><label>Масштаб<input type="range" min="20" max="250" id="size"><code id="sizeval"></code></label><label>По X<input type="range" min="0" max="100" id="x"><code id="xval"></code></label><label>По Y<input type="range" min="0" max="100" id="y"><code id="yval"></code></label><label>Затемнение<input type="range" min="0" max="100" id="shade"><code id="shadeval"></code></label></div><div class="row"><button id="noArt">Убрать фон</button><button id="restoreArt">Вернуть фон</button></div></div>
 <div id="graphicPane" hidden><p>24 узора и свой рисунок поверх фона. Применяется к выбранным шапкам.</p><select id="group"><option>Ботаника</option><option>Небо</option><option>Море</option><option>Линии и узоры</option></select><div id="ornaments"></div><div id="chosen"></div><label id="decoUpload">＋ Свой орнамент<input hidden id="customDeco" type="file" accept="image/png,image/webp,image/jpeg"></label><div class="row"><button id="plain">Без декора</button><button id="flip">Отразить</button></div><div id="shape"></div></div></details><details id="layout"><summary>Форма и рамка</summary></details><details id="letters"><summary>Шрифт и символы</summary></details><details id="names"><summary>Названия блоков</summary><p>Пустое поле оставляет исходную надпись. Доступны {{user}} и {{char}}.</p></details><button id="clearD">Сбросить оформление шапок</button></div></aside></div><div id="dock"><small id="lineLabel">СТРОКА PALETTE</small><textarea id="line" rows="3" spellcheck="false"></textarea><div id="error"></div><div class="row"><button id="copy">Копировать</button><button id="save">Скачать JSON</button></div><div id="notice" role="status"></div></div></div><div><div class="bar"><span id="weight"></span><button id="mobile">Телефон</button></div><section id="view"></section></div></main>
@@ -162,7 +180,26 @@ el('undoColor').onclick=()=>{
  if(p&&p.index===theme.selectedIndex){line.value=p.value;update()}
  el('undoColor').disabled=!prevColors.length
 }
-const recentHues=[]
+const recentHues=[],locks=new Set(),lockButtons=[]
+const opts=el('optionsRoll'),roll=el('rollSettings')
+ for(const [id,max] of [['family',9],['mood',6]]){
+ const sel=el(id)
+ try{const pos=Number(localStorage.getItem(storeKey+'.roll.'+id));if(Number.isInteger(pos)&&pos>=0&&pos<max)sel.selectedIndex=pos}catch{}
+ sel.onchange=()=>{try{localStorage.setItem(storeKey+'.roll.'+id,String(sel.selectedIndex))}catch{}}
+ }
+function lockUI(){
+ lockButtons.forEach((b,i)=>{
+ const on=locks.has(i)
+ b.title=(on?'Открепить':'Закрепить при генерации')+' · '+labels[i]
+ b.setAttribute('aria-label',b.title);b.setAttribute('aria-pressed',String(on))
+ b.innerHTML='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0'+(on?'v3':'')+' M12 14v3"/></svg>'
+ })
+ el('freeAll').hidden=!locks.size;el('randomColor').disabled=locks.size===5
+ el('rollStatus').textContent=locks.size===5?'Все цвета закреплены. Открепи хотя бы один.':''
+}
+opts.onclick=()=>{roll.hidden=!roll.hidden;opts.setAttribute('aria-expanded',String(!roll.hidden))}
+el('freeAll').onclick=()=>{locks.clear();lockUI()}
+
 function randomPalette(){
  const r=Math.random,between=(a,b)=>a+(b-a)*r(),pick=a=>a[Math.floor(r()*a.length)]
  function hex(h,s,l){
@@ -170,23 +207,39 @@ function randomPalette(){
  return '#'+f(0)+f(8)+f(4)
  }
  function lum(c){return c.slice(1).match(/../g).reduce((a,v,i)=>{const n=parseInt(v,16)/255;return a+[.2126,.7152,.0722][i]*(n<=.04045?n/12.92:((n+.055)/1.055)**2.4)},0)}
- let h=r()*360
- for(let i=0;i<60&&recentHues.some(x=>Math.abs((h-x+540)%360-180)<35);i++)h=r()*360
+ const family=el('family').selectedIndex,mood=el('mood').selectedIndex||pick([1,2,3,4,5])
+ const [lo,hi]=[[0,360],[342,373],[22,52],[76,166],[178,235],[245,288],[305,341],[15,38],[0,360]][family]
+ let h=between(lo,hi)
+ for(let i=0;i<60&&recentHues.some(x=>Math.abs((h-x+540)%360-180)<Math.min(35,(hi-lo)/9));i++)h=between(lo,hi)
  recentHues.unshift(h);recentHues.length=Math.min(4,recentHues.length)
- const style=pick(['ink','jewel','smoke','dusk','neon','mono'])
- const mate=h+between(23,197)*pick([-1,1]),bg=pick([mate,h,h+180,r()*360]),end=style==='mono'?bg:pick([h,mate,bg+between(-85,85)])
- const sat=style==='smoke'?between(.05,.24):style==='ink'?between(.02,.42):between(.35,.99)
- function dark(angle,s,l){let c=hex(angle,s,l);while(lum(c)>.075)c=hex(angle,s,l*=.89);return c}
- const x=dark(bg,sat,style==='ink'?between(.01,.045):between(.04,.23)),y=dark(end,style==='mono'?sat:between(.1,.98),between(.09,.34))
- const limit=Math.max(lum(x),lum(y))
- function accent(angle,s){let l=between(.36,.8),c=hex(angle,s,l);while((lum(c)+.05)/(limit+.05)<4.5)c=hex(angle,s,l+=.035);return c}
- const a=accent(h,style==='neon'?1:between(.32,1)),b=accent(style==='mono'?h+12:mate,between(.19,1)),ink=hex(pick([h,mate,bg]),between(.08,.72),between(.88,.995))
+ const mono=family===8,coffee=family===7
+ const sat=(a,b)=>mono?0:between(a,b)*(coffee?.69:1)
+ const hue=()=>between(lo,hi)
+ const palette=[null,[.46,.86,.76,.87,.12,.19],[.18,.43,.58,.76,.09,.19],[.69,.99,.42,.67,.06,.22],[.94,1,.49,.59,.02,.105],[.38,.8,.53,.73,.015,.09]][mood]
+ const [sa,sb,la,lb,da,db]=palette
+ function fixed(i,generated){return locks.has(i)?el(keys[i]).value:generated}
+ const x=fixed(3,hex(h,sat(sa*.62,sb*.89),between(da*.6,da))),y=fixed(4,hex(hue(),sat(sa*.74,sb),between(da,db)))
+ const contrast=(a,b)=>(Math.max(lum(a),lum(b))+.05)/(Math.min(lum(a),lum(b))+.05)
+ const score=c=>Math.min(contrast(c,x),contrast(c,y))
+ const light=score('#ffffff')>=score('#000000')
+ function accent(i,t,l,s,min){
+ let best=hex(t,s,l)
+ for(let n=0;n<40&&score(best)<min;n++){
+ l=Math.min(.99,Math.max(.01,l+(light?.025:-.025)))
+ const c=hex(t,s,l);if(score(c)>score(best))best=c
+ }
+ return fixed(i,best)
+ }
+ const a=accent(0,h,mono?between(.5,.71):between(la,lb),sat(sa,sb),4.5)
+ const b=accent(1,family?hue():h+between(34,190),mono?between(.79,.94):between(la+.03,Math.min(.94,lb+.15)),sat(sa,sb),4.5)
+ const ink=accent(2,hue(),light?between(.9,.99):.09,sat(.1,.45),6)
+ el('rollStatus').textContent=[a,b,ink].some(v=>score(v)<4.5)?'Низкий контраст. Попробуй открепить один из цветов.':''
  const angle=Math.floor(r()*360),pos=Math.floor(between(22,78))
  const body=pick(['linear-gradient('+angle+'deg,var(--ib-bg),var(--ib-bg2))','linear-gradient('+angle+'deg,var(--ib-bg2),var(--ib-bg) '+pos+'%,var(--ib-bg2))','radial-gradient(ellipse at '+pos+'% 0%,var(--ib-bg2),var(--ib-bg))'])
  return keys.map((k,i)=>'--ib-'+k+':'+[a,b,ink,x,y][i]).join(';')+';--cos-body:'+body+';--cos-head:linear-gradient('+Math.floor(between(55,135))+'deg,var(--ib-bg),color-mix(in srgb,var(--ib-bg2) 85%,var(--ib-a)) '+pos+'%,var(--ib-bg));--cos-edge:color-mix(in srgb,var(--ib-b) 56%,transparent)'
 }
 el('randomColor').onclick=()=>useColors(randomPalette())
-function clearColors(){prevColors=[];el('undoColor').disabled=true}
+function clearColors(){locks.clear();lockUI();prevColors=[];el('undoColor').disabled=true}
 
 const saved=el('saved')
 function refresh(){
@@ -303,7 +356,9 @@ keys.forEach((k,i)=>{
  row.className='hexRow';color.type='color';color.id=k
  label.append(color,labels[i]);box.type='text';box.id='hex-'+k;box.autocomplete='off';box.spellcheck=false
  box.setAttribute('aria-label',labels[i]+' HEX');box.title='#RRGGBB / RRGGBB'
- row.append(label,box);el('fields').append(row)
+ const button=document.createElement('button');button.className='lockBtn';lockButtons.push(button)
+ button.onclick=()=>{if(locks.has(i))locks.delete(i);else locks.add(i);lockUI()}
+ row.append(label,button,box);el('fields').append(row)
  color.oninput=()=>{line.value=keys.map(t=>'--ib-'+t+':'+el(t).value.toUpperCase()).join(';');update()}
  const resetHex=()=>{box.value=color.value.toUpperCase();box.removeAttribute('aria-invalid')}
  box.onfocus=()=>box.select()
@@ -648,3 +703,4 @@ labels();render()
 
 })().catch(err=>{document.getElementById('error').textContent='Studio · '+err.message;console.error(err)})
 </script></html>
+
