@@ -1,5 +1,492 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Гайды · Midnight Quill</title><meta name="description" content="Гайды — Midnight Quill / SillyTavern"><link rel="alternate" hreflang="en" href="guides.html"><link rel="stylesheet" href="theme.css?v=18"><link rel="stylesheet" href="docs.css?v=12"><link rel="icon" href="quill.svg" type="image/svg+xml"></head><body><header><div class="wrap bar"><a class="logo" href="ru-index.html"><svg viewBox="0 0 40 40"><path d="M17 3A17 17 0 1 0 34 29 16 16 0 0 1 17 3M10 35Q20 21 32 12L17 26Q17 12 39 5L35 15 29 17 34 17Q30 24 18 27L11 36Z"/></svg>Midnight Quill</a><nav><a class="" href="ru-index.html">Пресет</a><a class="on" href="ru-guides.html">Гайды</a><a class="" href="ru-extensions.html">Расширения</a><a class="" href="ru-regex.html">Регексы</a><a class="" href="ru-appearance.html">Альбом</a></nav><button id="find" aria-label="Поиск"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg></button><a id="lang" href="guides.html">EN</a><button id="mode" aria-label="Сменить тему">☼</button></div><div class="docbar wrap"><button id="restore" aria-controls="left"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></svg>Показать меню</button><button id="menu">Темы</button><button id="mobile">В статье</button></div><div id="progress"></div></header><div class="wrap"><div id="doc-title"></div><main><aside id="left"><h3>Гайды</h3><details open><summary>Пресет Sora</summary><a href="#events">Сюжетные события</a><a href="#parallel">Параллельные сцены</a></details><details open><summary>Мир и персонажи</summary><a href="#goals">Цели персонажей</a><a href="#lore">Записи лорбука</a></details><button id="fold" aria-controls="left"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></svg>Скрыть меню</button></aside>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Гайды · Midnight Quill</title><meta name="description" content="Инструкция по SillyTavern на русском. Установка, подключение API, пресеты, лорбуки, пересказы и расширения для Sora."><link rel="alternate" hreflang="en" href="guides.html"><link rel="stylesheet" href="theme.css?v=18"><link rel="stylesheet" href="docs.css?v=12"><link rel="icon" href="quill.svg" type="image/svg+xml"><link rel="stylesheet" href="guide-st/guide.css"></head><body><header><div class="wrap bar"><a class="logo" href="ru-index.html"><svg viewBox="0 0 40 40"><path d="M17 3A17 17 0 1 0 34 29 16 16 0 0 1 17 3M10 35Q20 21 32 12L17 26Q17 12 39 5L35 15 29 17 34 17Q30 24 18 27L11 36Z"/></svg>Midnight Quill</a><nav><a class="" href="ru-index.html">Пресет</a><a class="on" href="ru-guides.html">Гайды</a><a class="" href="ru-extensions.html">Расширения</a><a class="" href="ru-regex.html">Регексы</a><a class="" href="ru-appearance.html">Альбом</a></nav><button id="find" aria-label="Поиск"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg></button><a id="lang" href="guides.html">EN</a><button id="mode" aria-label="Сменить тему">☼</button></div><div class="docbar wrap"><button id="restore" aria-controls="left"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></svg>Показать меню</button><button id="menu">Темы</button><button id="mobile">В статье</button></div><div id="progress"></div></header><div class="wrap"><div id="doc-title"></div><main><aside id="left"><h3>Гайды</h3><details open><summary>SillyTavern</summary><a href="#install">Установка в Windows</a><a href="#interface">Знакомство с Таверной</a><a href="#preset">Настройка пресета</a><a href="#api">API и прокси</a><a href="#reasoning">Формат ответа ИИ</a><a href="#world">Лорбуки</a><a href="#settings">Оформление и фоны</a><a href="#extensions">Установка расширений</a><a href="#summary">Пересказы</a><a href="#regex">Регексы</a><a href="#persona">Персона</a><a href="#character">Карточка персонажа</a><a href="#sora-tools">Расширения для Sora</a></details><details open><summary>Пресет Sora</summary><a href="#events">Сюжетные события</a><a href="#parallel">Параллельные сцены</a></details><details open><summary>Мир и персонажи</summary><a href="#goals">Цели персонажей</a><a href="#lore">Записи лорбука</a></details><button id="fold" aria-controls="left"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></svg>Скрыть меню</button></aside>
 <div id="pages">
+<article class="st" id="install"><div class="cover"><small>SillyTavern · Инструкция</small><h1>Установка в Windows</h1></div>
+<p>Здесь собраны установка SillyTavern, подключение модели и настройка первой ролевой. Если Таверна уже установлена, переходите к <a href="#interface">знакомству с интерфейсом</a> или <a href="#api">подключению API</a>.</p><h2 id="before">Перед установкой</h2><p><a href="https://docs.sillytavern.app/installation/windows/">Официальная инструкция для Windows ↗</a></p>
+<blockquote>Выберите папку за пределами системных каталогов Windows. Program Files и System32 не подойдут.</blockquote>
+<blockquote>Запускайте Start.bat без прав администратора.</blockquote>
+<p>Windows 7 не поддерживает Node.js 20.</p>
+<h2 id="git">Установка через Git</h2>
+<ol><li><a href="https://nodejs.org/en">Установить Node.js (рекомендуется последняя LTS-версия)</a></li>
+<li><a href="https://gitforwindows.org/">Установить Git для Windows</a></li>
+<li>Открыть проводник (Win+E)</li>
+<li>Создайте отдельную папку, например C:\MySpecialFolder, и откройте её.</li>
+<li>В адресной строке Проводника введите cmd и нажмите Enter.</li>
+<li>В открывшемся окне выполните одну из двух команд.</li></ol>
+<div class="snippet"><div>Release · рекомендуется<button type="button">Копировать</button></div><pre tabindex="0"><code>git clone https://github.com/SillyTavern/SillyTavern -b release</code></pre></div>
+<p>Для первого запуска рекомендую стабильную ветку Release.</p>
+<div class="snippet"><div>Staging · бета<button type="button">Копировать</button></div><pre tabindex="0"><code>git clone https://github.com/SillyTavern/SillyTavern -b staging</code></pre></div>
+<p>Staging — тестовая ветка. В ней раньше появляются новые функции, но могут встречаться ошибки.</p>
+<h2 id="launch">Первый запуск</h2><p>Откройте скачанную папку SillyTavern и дважды щёлкните Start.bat. Node.js установит необходимые компоненты.</p>
+<p>После этого запустится сервер, а в вашем браузере откроется SillyTavern.</p>
+</article>
+<article class="st" id="interface"><div class="cover"><small>SillyTavern · Инструкция</small><h1>Знакомство с Таверной</h1></div>
+
+<p>Большинство настроек подойдёт для любого пресета. Настройки рассуждений и отдельные промты я показываю на примере Sora.</p>
+<h2 id="moon">Тема Moonlit Echoes</h2><p>На скринах я использую тему <a href="https://github.com/RivelleDays/SillyTavern-MoonlitEchoesTheme">Moonlit Echoes</a>. Она меняет внешний вид Таверны. Для установки скопируйте ссылку ниже.</p><div class="snippet"><div>Moonlit Echoes<button type="button">Копировать</button></div><pre tabindex="0"><code>https://github.com/RivelleDays/SillyTavern-MoonlitEchoesTheme</code></pre></div>
+<p>Вот так выглядит мой чат с этой темой.</p>
+<figure style="max-width:2048px"><button class="photo" aria-label="Увеличить · Чат SillyTavern с темой Moonlit Echoes"><img loading="lazy" decoding="async" width="2048" height="1034" src="guide-st/0.png" alt="Чат SillyTavern с темой Moonlit Echoes"></button><figcaption>Чат SillyTavern с темой Moonlit Echoes</figcaption></figure>
+<h2 id="add-theme">Как установить тему</h2><p>Откройте вкладку с кубиками и нажмите «Установить расширение».</p>
+<figure style="max-width:1016px"><button class="photo" aria-label="Увеличить · Вкладка «Расширения» и кнопка установки"><img loading="lazy" decoding="async" width="1016" height="275" src="guide-st/1.png" alt="Вкладка «Расширения» и кнопка установки"></button><figcaption>Вкладка «Расширения» и кнопка установки</figcaption></figure>
+<p>Вставьте ссылку на репозиторий темы и нажмите «Установить только мне».</p>
+<figure style="max-width:573px"><button class="photo" aria-label="Увеличить · Ссылка на тему и установка только для текущего пользователя"><img loading="lazy" decoding="async" width="573" height="525" src="guide-st/2.png" alt="Ссылка на тему и установка только для текущего пользователя"></button><figcaption>Ссылка на тему и установка только для текущего пользователя</figcaption></figure>
+<h2 id="tabs">Панель вкладок</h2><p>После перезагрузки Таверны тема применится. Значки на верхней панели открывают разделы, которые разберём дальше.</p>
+<figure style="max-width:617px"><button class="photo" aria-label="Увеличить · Верхняя панель SillyTavern"><img loading="lazy" decoding="async" width="617" height="49" src="guide-st/3.png" alt="Верхняя панель SillyTavern"></button><figcaption>Верхняя панель SillyTavern</figcaption></figure>
+</article>
+<article class="st" id="preset"><div class="cover"><small>SillyTavern · Инструкция</small><h1>Настройка пресета</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/4.png"><span>Пресет и его настройки</span></div>
+<h2 id="import">Импорт и сохранение</h2>
+<p>Скачайте <a href="ru-index.html">пресет Sora</a>, нажмите «Импортировать пресет» и выберите скачанный файл.</p>
+<p>О настройках можно не волноваться, всё важное уже внесено в пресет. Он полностью готов к игре прям после установки.</p>
+<p>Обратите внимание на кнопку «стриминг текста» — если она включена, пост будет появляться по мере написания. Её можно включить/выключить — по желанию. Стриминг может влиять на ценз.</p>
+<figure style="max-width:618px"><button class="photo" aria-label="Увеличить · Импорт пресета и переключатель стриминга"><img loading="lazy" decoding="async" width="618" height="684" src="guide-st/5.png" alt="Импорт пресета и переключатель стриминга"></button><figcaption>Импорт пресета и переключатель стриминга</figcaption></figure>
+<p>После правок нажмите на дискету рядом с названием пресета. Иначе изменения можно потерять.</p>
+<figure style="max-width:587px"><button class="photo" aria-label="Увеличить · Дискета сохраняет изменения в пресете"><img loading="lazy" decoding="async" width="587" height="98" src="guide-st/6.png" alt="Дискета сохраняет изменения в пресете"></button><figcaption>Дискета сохраняет изменения в пресете</figcaption></figure>
+<h2 id="think">Поиск и рассуждения</h2><p>В настройках пресета есть ещё две полезные функции.</p>
+<p>Поиск в интернете позволяет модели обратиться к внешним источникам.</p>
+<p>Параметр «Рассуждения» регулирует, как долго модель думает.</p>
+<blockquote>Для показанной конфигурации Sora оставьте «Запрашивать рассуждения» выключенным. Иначе сломается кастомная думалка.</blockquote>
+<figure style="max-width:606px"><button class="photo" aria-label="Увеличить · Веб-поиск и параметры рассуждений"><img loading="lazy" decoding="async" width="606" height="733" src="guide-st/7.png" alt="Веб-поиск и параметры рассуждений"></button><figcaption>Веб-поиск и параметры рассуждений</figcaption></figure>
+<h2 id="prompts">Промты</h2>
+<p>Здесь ниже хранятся все промты в пресете. Обратите внимание, что здесь же отображается количество токенов, которое сейчас уходит в контекст.</p>
+<figure style="max-width:609px"><button class="photo" aria-label="Увеличить · Список промтов и счётчик токенов"><img loading="lazy" decoding="async" width="609" height="454" src="guide-st/8.png" alt="Список промтов и счётчик токенов"></button><figcaption>Список промтов и счётчик токенов</figcaption></figure>
+<p>Все промты можно потрогать, почитать, отредактировать что-то, что вам не нравится. Но сохраняйте все изменения себе в блокнотик, чтобы перенести их в новую версию пресета.</p>
+<p>Первое время лучше не трогать промты, однако всё равно есть некоторые вещи, которыми вы можете управлять:</p>
+<h2 id="au">Альтернативная вселенная</h2><p>Промт на AUшки. Рекомендуется, когда вы играете с канонными персами в неканонных условиях. В остальное время его можно выключить для экономии токенов.</p>
+<figure style="max-width:573px"><button class="photo" aria-label="Увеличить · Промт Engine AU"><img loading="lazy" decoding="async" width="573" height="58" src="guide-st/9.png" alt="Промт Engine AU"></button><figcaption>Промт Engine AU</figcaption></figure>
+
+<h2 id="length">Длина сообщения</h2><p>Длина сообщения. По умолчанию стоит стандартная. Если хотите динамическую длину, а не фиксированную, выбирайте Auto, тогда модель сама решит, как много ей писать.</p>
+<figure style="max-width:582px"><button class="photo" aria-label="Увеличить · Варианты длины ответа в блоке Length"><img loading="lazy" decoding="async" width="582" height="262" src="guide-st/10.png" alt="Варианты длины ответа в блоке Length"></button><figcaption>Варианты длины ответа в блоке Length</figcaption></figure>
+<p>Чтобы изменить длину, отредактируйте число абзацев в нужном промте. Сохраните сначала промт, затем сам пресет.</p>
+<figure style="max-width:1448px"><button class="photo" aria-label="Увеличить · Число абзацев в промте длины"><img loading="lazy" decoding="async" width="1448" height="284" src="guide-st/11.png" alt="Число абзацев в промте длины"></button><figcaption>Число абзацев в промте длины</figcaption></figure>
+<h2 id="pacing">Темп повествования</h2><p>☆ Quick Pace — модель сама решает, когда завершить сцену, и иногда обрывает её слишком рано.<br>☆ Slow Burn — медленное повествование с длинными диалогами. Сцену можно продолжать, пока вы сами не решите её закончить. Я предпочитаю этот вариант.</p>
+<figure style="max-width:565px"><button class="photo" aria-label="Увеличить · Quick Pace и Slow Burn"><img loading="lazy" decoding="async" width="565" height="148" src="guide-st/12.png" alt="Quick Pace и Slow Burn"></button><figcaption>Quick Pace и Slow Burn</figcaption></figure>
+</article>
+<article class="st" id="api"><div class="cover"><small>SillyTavern · Инструкция</small><h1>API и прокси</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/13.png"><span>Подключение API или прокси</span></div>
+<p>Эту вкладку обычно называют «розеткой». Здесь подключается модель. Ниже два варианта подключения — через совместимый с OpenAI эндпоинт и через прокси.</p>
+<h2 id="multi">Подключение MultiAI</h2>
+
+<dl class="sample"><dt>Профиль соединения</dt><dd><span>API</span><b>Chat Completion</b></dd><dd><span>Источник</span><b>Кастомный (совместимый с OpenAI)</b></dd><dd><span>Базовый URL</span><b>https://multiai.store/v1</b></dd></dl><p>Для <a href="https://multiai.store/">MultiAI</a> укажите параметры из таблицы.</p><ol><li>Введите свой API-ключ в поле «Ключ от кастомного API».</li><li>Введите идентификатор доступной вам модели.</li>
+<li>Постобработка промпта — «Объединять идущие подряд сообщения с одной ролью (функции включены)».</li>
+<li>Нажмите «Подключиться». Когда появится «Работает», нажмите «Тестовое сообщение».</li></ol>
+<p>Этот способ работает и для прокси. Я обычно выбираю источник напрямую, как показано ниже.</p>
+<figure style="max-width:1336px"><button class="photo" aria-label="Увеличить · Профиль MultiAI с кастомным эндпоинтом"><img loading="lazy" decoding="async" width="1336" height="783" src="guide-st/14.png" alt="Профиль MultiAI с кастомным эндпоинтом"></button><figcaption>Профиль MultiAI с кастомным эндпоинтом</figcaption></figure>
+<h2 id="proxy">Подключение через прокси</h2>
+<ol><li>API — Chat Completion</li>
+<li>Источник для Chat Completion — выбранная модель, для примера Gemini — Google AI Studio</li>
+<li>Раскройте раздел «Прокси».</li>
+<li>Введите название пресета прокси и сохраните его для следующих подключений.</li>
+<li>Введите адрес своей прокси</li>
+<li>Введите пароль от прокси</li>
+<li>ВАЖНО: Не вводите ключ!</li>
+<li>Выберите доступную модель</li>
+<li>Нажмите «подключить»</li></ol>
+<figure style="max-width:1328px"><button class="photo" aria-label="Увеличить · Профиль Google AI Studio через прокси"><img loading="lazy" decoding="async" width="1328" height="1096" src="guide-st/15.png" alt="Профиль Google AI Studio через прокси"></button><figcaption>Профиль Google AI Studio через прокси</figcaption></figure>
+</article>
+<article class="st" id="reasoning"><div class="cover"><small>SillyTavern · Инструкция</small><h1>Формат ответа ИИ</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/16.png"><span>Формат ответа ИИ</span></div>
+<h2 id="format">Форматирование рассуждений</h2><p>Откройте раздел «Рассуждения / Reasoning».</p>
+<p>Сейчас этот раздел настроен под пресет для Gemini 3.8 Flash и пользовательский префил <code>&lt;scene_prep&gt;</code>, чтобы отображать кастомную думалку и улучшать качество ответов.</p><dl class="sample"><dt>Рассуждения · Gemini</dt><dd><span>Авто-парсинг</span><b>Вкл.</b></dd><dd><span>Показывать время</span><b>Вкл.</b></dd><dd><span>Префикс</span><b>&lt;scene_prep&gt;</b></dd><dd><span>Постфикс</span><b>&lt;/scene_prep&gt;</b></dd></dl>
+<p>В других пресетах названия тегов и настройки могут отличаться.</p>
+<h2 id="prefix">Начало ответа</h2><blockquote>В этой конфигурации для Gemini и Claude оставьте поле «Начинать ответ с» пустым, иначе возможна ошибка.</blockquote>
+<figure style="max-width:464px"><button class="photo" aria-label="Увеличить · Форматирование рассуждений для Gemini"><img loading="lazy" decoding="async" width="464" height="551" src="guide-st/17.png" alt="Форматирование рассуждений для Gemini"></button><figcaption>Форматирование рассуждений для Gemini</figcaption></figure>
+</article>
+<article class="st" id="world"><div class="cover"><small>SillyTavern · Инструкция</small><h1>Лорбуки</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/18.png"><span>Лорбуки</span></div>
+<p>У лорбуков в Таверне много настроек. Для начала хватит нескольких полей.</p>
+<p>Крупные модели прекрасно работают с лорбуками на русском.</p>
+<h2 id="book">Создание книги</h2><ol><li>Создайте или выберите лорбук из имеющихся.</li>
+<li>Лорбуки можно импортировать и экспортировать</li>
+<li>Нажмите на плюсик, чтобы создать новую запись</li></ol>
+<figure style="max-width:1345px"><button class="photo" aria-label="Увеличить · Выбор книги, импорт и добавление записи"><img loading="lazy" decoding="async" width="1345" height="815" src="guide-st/19.png" alt="Выбор книги, импорт и добавление записи"></button><figcaption>Выбор книги, импорт и добавление записи</figcaption></figure>
+<h2 id="entry">Ключи и активация</h2><ol><li>Введите название записи</li>
+<li>Введите триггеры</li>
+<li>Опишите запись</li></ol>
+<p>Зелёный кружок — запись активируется по ключевым словам. Синий — запись постоянно занимает место в контексте. Синим я отмечаю важные для сюжета факты, которые модель должна помнить всегда.</p>
+<figure style="max-width:1305px"><button class="photo" aria-label="Увеличить · Ключи, содержимое и режим активации записи"><img loading="lazy" decoding="async" width="1305" height="548" src="guide-st/20.png" alt="Ключи, содержимое и режим активации записи"></button><figcaption>Ключи, содержимое и режим активации записи</figcaption></figure>
+<h2 id="bind">Привязка лорбука</h2><blockquote>После создания лорбука НЕ ЗАБУДЬТЕ прикрепить его к персонажу. Для этого перейдите в карточку юзера или чара и нажмите на планетку, выбрав нужный лорбук.</blockquote>
+<figure style="max-width:608px"><button class="photo" aria-label="Увеличить · Значок планеты в карточке персонажа"><img loading="lazy" decoding="async" width="608" height="268" src="guide-st/21.png" alt="Значок планеты в карточке персонажа"></button><figcaption>Значок планеты в карточке персонажа</figcaption></figure>
+</article>
+<article class="st" id="settings"><div class="cover"><small>SillyTavern · Инструкция</small><h1>Оформление и фоны</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/22.png"><span>Настройки пользователя</span></div>
+<h2 id="theme">Настройки пользователя</h2><p>Здесь можно настроить интерфейс Таверны под себя.</p>
+<p>В разделе «Визуальный вид темы» меняются цвета текста и другие параметры установленной темы.</p>
+<figure style="max-width:457px"><button class="photo" aria-label="Увеличить · Параметры темы"><img loading="lazy" decoding="async" width="457" height="680" src="guide-st/23.png" alt="Параметры темы"></button><figcaption>Параметры темы</figcaption></figure>
+<h2 id="font">Шрифт и ширина чата</h2><p>Мои настройки видны на скриншоте ниже. Ширину чата можно подобрать под свой экран.</p>
+<p>Здесь также можно настроить шрифт, если текущий вас не устраивает. В пользовательском CSS введите:</p>
+<div class="snippet"><div>Пользовательский CSS<button type="button">Копировать</button></div><pre tabindex="0"><code>:root {
+--mainFontFamily: Georgia, "Times New Roman", serif !important;
+--monoFontFamily: "Courier New", monospace !important;
+}</code></pre></div>
+
+
+
+<p>Для другого шрифта замените название в CSS. Если не уверены в синтаксисе, попросите GPT подготовить нужные строки.</p>
+
+<figure style="max-width:1335px"><button class="photo" aria-label="Увеличить · Настройки пользователя и поле для своего CSS"><img loading="lazy" decoding="async" width="1335" height="1146" src="guide-st/24.png" alt="Настройки пользователя и поле для своего CSS"></button><figcaption>Настройки пользователя и поле для своего CSS</figcaption></figure>
+<h2 id="background">Фоны для Таверны</h2><div class="where"><img class="tabicon" alt="" src="guide-st/25.png"><span>Фоны для Таверны</span></div>
+<p>Просто красивые фончики, чтобы добавить настроения для вашей Таверны. Можно создавать папки и загружать любые фоны.</p>
+<p>Мои фоны из Midjourney есть в <a href="ru-appearance.html">альбоме</a> и на <a href="https://disk.yandex.ru/d/mGn6XlGwwdOjQA">Яндекс Диске</a>. Подборка пополняется.</p>
+<p>Если нужного фона нет в подборке, можете попросить меня его сгенерировать.</p>
+<figure style="max-width:1326px"><button class="photo" aria-label="Увеличить · Галерея фонов чата"><img loading="lazy" decoding="async" width="1326" height="1220" src="guide-st/26.png" alt="Галерея фонов чата"></button><figcaption>Галерея фонов чата</figcaption></figure>
+</article>
+<article class="st" id="extensions"><div class="cover"><small>SillyTavern · Инструкция</small><h1>Установка расширений</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/27.png"><span>Расширения</span></div>
+<p>На вкладке с кубиками находятся установленные дополнения, пересказы и регексы.</p>
+<h2 id="add">Установка по ссылке</h2>
+<blockquote>Осторожнее с этим функционалом и не устанавливайте всё подряд. Некоторые расширения могут быть вредоносными, а какие-то триггерить цензуру. Лучше в лишний раз кинуть ссылку чату GPT и попросить посмотреть код.</blockquote>
+<p>Установить расширение: вставьте ссылку на GitHub и кликните «Установить только мне». В целом, нажатие этой кнопки влияет только на папку установки, но лучше держать все расширения в одном месте, так что устанавливайте в одно место.</p>
+<h2 id="manage">Управление расширениями</h2><p>Управление расширениями: здесь можете посмотреть все доступные у вас расширения. Их можно включить/отключить/обновить. Расширения делятся на «Комплектные» — вшитые в таверну. И на «Установленные» — которые вы установили с гитхаба.</p>
+<figure style="max-width:760px"><button class="photo" aria-label="Увеличить · Установка и управление расширениями"><img loading="lazy" decoding="async" width="760" height="111" src="guide-st/28.png" alt="Установка и управление расширениями"></button><figcaption>Установка и управление расширениями</figcaption></figure>
+<figure style="max-width:1341px"><button class="photo" aria-label="Увеличить · Список установленных расширений"><img loading="lazy" decoding="async" width="1341" height="1034" src="guide-st/29.png" alt="Список установленных расширений"></button><figcaption>Список установленных расширений</figcaption></figure>
+</article>
+<article class="st" id="summary"><div class="cover"><small>SillyTavern · Инструкция</small><h1>Пересказы</h1></div>
+
+<p>Самый важный раздел для ведения долгих ролевых. Дойдя примерно до 100 сообщений (это мой ориентир, а не универсальный лимит: подходящий момент зависит от длины сообщений и размера контекста модели), вы можете сделать пересказ и скрыть старые сообщения из контекста, чтобы освободить токены и снизить цену за ответ.</p>
+<h2 id="setup">Настройка пересказа</h2><p>Откройте «Саммари (пересказ)» и разверните настройки.</p>
+<p>Для ручных пересказов я использую следующие параметры.</p><dl class="sample"><dt>Саммари · ручной режим</dt><dd><span>Источник</span><b>Основное API</b></dd><dd><span>Алгоритм</span><b>Классический, блокирующий</b></dd><dd><span>Целевая длина</span><b>1000 слов</b></dd><dd><span>Оба интервала обновления</span><b>0</b></dd><dd><span>Учитывать при сканировании лорбуком</span><b>Вкл.</b></dd><dd><span>Куда инжектить</span><b>После основного промпта / общего шаблона</b></dd></dl>
+<p>Ниже можно скопировать промт и шаблон инжекта.</p>
+<figure style="max-width:724px"><button class="photo" aria-label="Увеличить · Параметры ручного пересказа и шаблон инжекта"><img loading="lazy" decoding="async" width="724" height="1193" src="guide-st/30.png" alt="Параметры ручного пересказа и шаблон инжекта"></button><figcaption>Параметры ручного пересказа и шаблон инжекта</figcaption></figure>
+<h2 id="structure">Что войдёт в пересказ</h2>
+<ol><li>Краткое описание главных героев</li>
+<li>Упомянутые NPC</li>
+<li>Важные события, которые произошли в ролевой</li>
+<li>Посещённые локации</li>
+<li>Секреты</li>
+<li>Текущие отношения между героями</li>
+<li>Запланированные события</li>
+<li>Текущие события</li></ol>
+<p>Если какой-то пункт вам не нужен или вы считаете его лишним, можете переписать пересказ с чатом GPT по своему усмотрению.</p>
+<h2 id="template">Промт для пересказа</h2>
+
+<div class="snippet"><div>Промт для пересказа<button type="button">Копировать</button></div><pre tabindex="0"><code>&lt;!-- OOC REQUEST:
+Pause the roleplay and step out of character for this reply.
+Fill ONLY the fact sheet template below in English.
+Never use, copy, summarize, reference, or infer facts from &lt;infoblock&gt;...&lt;/infoblock&gt; or any tags inside it. Infoblock content is excluded from this summary.
+Analyze the roleplay history, lorebook, scenario, character cards, and current scene.
+Add, remove, and update existing facts as appropriate.
+Do not invent unknown information.
+Do not list temporary actions as stable facts.
+Keep the summary concise, useful, and easy to continue from.
+Use simple, clear, human wording.
+Describe relationships, conflicts, goals, and events in plain, natural language.
+Avoid corporate, clinical, tactical, academic, political, or overly abstract wording unless it genuinely fits the character, setting, or genre.
+Match the tone to the characters' age, relationship stage, genre, setting, and current emotional context.
+Do not force major plot events too early. Preserve the current story pace.
+--&gt;
+
+&lt;npcs_facts&gt;
+&lt;!-- include every recurring, meaningfully interacted, or plot-relevant NPC, besides {{user}}.
+Do not list NPC actions here, only stable facts. Put important actions in &lt;memorable_events&gt;. --&gt;
+- X (&lt;!-- role --&gt;): &lt;!-- Appearance, speech manner, 3 personality traits, birthday dates (dd/mm/yyyy format if known, otherwise N/A). --&gt;
+- Y
+- Z
+&lt;/npcs_facts&gt;
+
+&lt;npcs_mentioned&gt;
+&lt;!-- Include NPCs who were mentioned but did not meaningfully interact in the scene.
+Also include background characters who are not important enough for &lt;npcs_facts&gt;. --&gt;
+- Name: Role or N/A
+- 
+- 
+&lt;/npcs_mentioned&gt;
+
+&lt;memorable_events&gt;
+&lt;!-- Important events that already happened (relationships, secrets, goals, locations, conflicts, future options).
+Merge minor scenes. 1-3 sentences per event.
+Format: "- DD/MM/YYYY: event." or "- Title (DD/MM/YYYY): event."
+Date is mandatory — if exact date unknown, approximate it (~03/2022, early 2022). Never omit the date. --&gt;
+- 
+- 
+- 
+&lt;/memorable_events&gt;
+
+&lt;visited_locations&gt;
+&lt;!-- List useful descriptive facts about locations that appeared and may matter again.
+Include dates only if known.
+Use 1-2 concise sentences per location.
+Mention useful details: access, mood, dangers, secrets, damage, passwords, or who uses the place.
+Do not write long scenic descriptions unless the location is important. --&gt;
+- Location:
+- 
+- 
+&lt;/visited_locations&gt;
+
+&lt;secrets&gt;
+&lt;!-- Use "- None yet." if there are no secrets.
+Only include secrets that are still unknown to at least one important character or group. --&gt;
+- Secret (kept secret by character from character/group)
+- 
+- 
+&lt;/secrets&gt;
+
+&lt;current_relationships&gt;
+&lt;!-- Only include recurring or important relationships.
+Keep them human, scene-based, and age-appropriate.
+Use 1-2 concise sentences per relationship.
+Describe relationships through actual behavior, trust, conflict, affection, rivalry, fear, jealousy, loyalty, or tension.
+Do not use stiff labels like "strategic partnership", "social alliance", "emotional resilience", "political utility", or "pragmatic loyalty".
+
+Do not organize this section around {{user}}.
+Track important relationships between NPCs as well as relationships involving {{user}}.
+If recurring characters have an established friendship, rivalry, conflict, affection, distrust, loyalty, or other meaningful dynamic with each other, include it when relevant.
+Before finishing, check the important recurring cast for meaningful NPC-NPC relationships that would be lost from the summary if omitted.
+Do not invent relationships merely to make every possible pair appear. --&gt;
+- Character A and Character B:
+-
+-
+&lt;/current_relationships&gt;
+
+&lt;planned_events&gt;
+&lt;!-- Near-future scene threads only.
+Do not turn distant canon mysteries into immediate goals unless the RP already made them urgent.
+Use 1-2 concise sentences per event.
+Keep planned events flexible, not railroaded. --&gt;
+- 
+- 
+- 
+&lt;/planned_events&gt;
+
+&lt;active_quests&gt;
+&lt;!-- Simple ongoing goals suitable for the characters' age, setting, and current story pace. Keep them natural, setting-appropriate, and not overly dramatic.
+Do not make ordinary school life sound like a military operation. --&gt;
+- 
+- 
+- 
+&lt;/active_quests&gt;
+STOP. End the reply immediately after &lt;/active_quests&gt;. Do not output, repeat, continue, or regenerate any infoblock or other content after it.</code></pre></div>
+
+<h2 id="inject">Шаблон инжекта</h2>
+<p>Отправляется сообщением, чтобы пересказ появился, но не считался частью ролевой.</p>
+
+<div class="snippet"><div>Инжект<button type="button">Копировать</button></div><pre tabindex="0"><code>[Summary: 
+&lt;roleplay_summary&gt;
+&lt;!--This is what happened so far during the roleplay, and the current state of the scene.
+The information below takes priority over character and setting definitions.--&gt;
+{{summary}}
+&lt;/roleplay_summary&gt;]</code></pre></div>
+
+<h2 id="generate">Как сделать пересказ</h2>
+<p>Тут всё просто. Когда подходит время пересказа (например, примерно после 100 сообщений), вы идёте в пересказы и тыкаете кнопку «Пересказать сейчас.» У вас появляется уведомление о том, что пересказ совершается</p>
+<figure style="max-width:845px"><button class="photo" aria-label="Увеличить · Уведомление о запуске пересказа"><img loading="lazy" decoding="async" width="845" height="458" src="guide-st/31.png" alt="Уведомление о запуске пересказа"></button><figcaption>Уведомление о запуске пересказа</figcaption></figure>
+<p>Как только пересказ появился, внимательно прочтите его. Убедитесь, что пересказ не оказался обрезанным. Если он обрезан, просто перегенерируйте пересказ заново.</p>
+<p>Когда пересказ появится, посмотрите события, секреты, активные квесты и будущие квесты. Вы можете свободно дописывать в пересказ всё, что вам угодно. Для помощи можете использовать GPT, только попросите сохранить его форматирование.</p>
+<figure style="max-width:691px"><button class="photo" aria-label="Увеличить · Проверка фактов в готовом пересказе"><img loading="lazy" decoding="async" width="691" height="593" src="guide-st/32.png" alt="Проверка фактов в готовом пересказе"></button><figcaption>Проверка фактов в готовом пересказе</figcaption></figure>
+<p>Пересказ вас устроил? Отлично, возвращаемся в чат и вставляем туда инжект и отправляем его:</p>
+<figure style="max-width:1336px"><button class="photo" aria-label="Увеличить · Инжект в поле ввода сообщения"><img loading="lazy" decoding="async" width="1336" height="171" src="guide-st/33.png" alt="Инжект в поле ввода сообщения"></button><figcaption>Инжект в поле ввода сообщения</figcaption></figure>
+<p>Пересказ появляется в тексте. Обратите внимание, что модель попытается вам ответить. Вы можете остановить ответ, чтобы спокойно почистить контекст.</p>
+<figure style="max-width:1339px"><button class="photo" aria-label="Увеличить · Пересказ в истории чата"><img loading="lazy" decoding="async" width="1339" height="1168" src="guide-st/34.png" alt="Пересказ в истории чата"></button><figcaption>Пересказ в истории чата</figcaption></figure>
+<h2 id="hide">Как освободить контекст</h2><p>Когда пересказ уже в чате, скройте старые сообщения от модели.</p>
+<blockquote><code>/hide 0-x</code>, где х — это последнее сообщение, которое вы хотите скрыть из контекста. Например, вы написали 100 сообщений, хотите оставить в контексте последние десять, так что ваша команда <code>/hide 0-89</code><br>Обязательно оставляйте в контексте сообщение с пересказом!</blockquote>
+<p>Чтобы вернуть какое-то определённое сообщение, напишите <code>/unhide</code> и номер сообщения или как с hide с какого по какое сообщение.</p>
+<figure style="max-width:582px"><button class="photo" aria-label="Увеличить · Пример диапазона сообщений для /hide"><img loading="lazy" decoding="async" width="582" height="206" src="guide-st/35.png" alt="Пример диапазона сообщений для /hide"></button><figcaption>Пример диапазона сообщений для /hide</figcaption></figure>
+<p>У скрытых от ИИ сообщений появляется привиденька.</p>
+<figure style="max-width:605px"><button class="photo" aria-label="Увеличить · Привидение помечает скрытые от модели сообщения"><img loading="lazy" decoding="async" width="605" height="228" src="guide-st/36.png" alt="Привидение помечает скрытые от модели сообщения"></button><figcaption>Привидение помечает скрытые от модели сообщения</figcaption></figure>
+<p>Всё отлично! Теперь просто продолжайте ролевую и пишите дальше до следующего пересказа. Всё нужное уже хранится в контексте.</p>
+
+</article>
+<article class="st" id="regex"><div class="cover"><small>SillyTavern · Инструкция</small><h1>Регексы</h1></div>
+
+<h2 id="types">Где хранить регексы</h2><p>В Таверне есть три группы регулярных выражений.</p>
+<p>☆ Глобальные регексы — общие регексы для всех ролевых и персонажей</p>
+<p>☆ Регексы пресета — регексы, которые установились вам с пресетом</p>
+<p>☆ Локальные регексы — регексы, которые привязываются к карточке персонажа</p>
+<figure style="max-width:683px"><button class="photo" aria-label="Увеличить · Глобальные, локальные и пресетные регексы"><img loading="lazy" decoding="async" width="683" height="1229" src="guide-st/37.png" alt="Глобальные, локальные и пресетные регексы"></button><figcaption>Глобальные, локальные и пресетные регексы</figcaption></figure>
+<h2 id="style">Оформление инфоблоков</h2><p>Регексы отвечают в том числе за форматирование, цвета и внешний вид инфоблоков.</p>
+
+<figure style="max-width:1155px"><button class="photo" aria-label="Увеличить · Инфоблоки в чате"><img loading="lazy" decoding="async" width="1155" height="230" src="guide-st/38.png" alt="Инфоблоки в чате"></button><figcaption>Инфоблоки в чате</figcaption></figure>
+<p>Выберите оформление в <a href="ru-regex.html">библиотеке регексов</a>. Если хотите одну тему для всех ролевых, установите её в глобальные регексы.</p>
+<p>Для разных тем у разных персонажей оставьте в глобальных регексах общие правила, как на скрине. Цветовые варианты добавляйте в локальные скрипты карточки.</p>
+<p>Регексы можно импортнуть и скинуть их в чат ГПТ, чтобы он их перекрасил. Либо попросите меня, я сделаю.</p>
+<h2 id="examples">Примеры оформления</h2><p>Примеры разных оформлений:</p>
+<figure style="max-width:1143px"><button class="photo" aria-label="Увеличить · Оформление с морским фоном"><img loading="lazy" decoding="async" width="1143" height="328" src="guide-st/39.png" alt="Оформление с морским фоном"></button><figcaption>Оформление с морским фоном</figcaption></figure>
+<figure style="max-width:1136px"><button class="photo" aria-label="Увеличить · Оформление с цветущими ветвями"><img loading="lazy" decoding="async" width="1136" height="192" src="guide-st/40.png" alt="Оформление с цветущими ветвями"></button><figcaption>Оформление с цветущими ветвями</figcaption></figure>
+<p>Claude может показать превью перекрашенного регекса прямо в чате.</p>
+<p>GPT иногда нещадно врёт на макете. Я сразу прошу собрать HTML-файл, открываю его в браузере и сверяю результат с Таверной.</p>
+<p>Если захотите сделать регекс с картинкой, то её можно попросить у ГПТ. Картинки у меня обычно хранятся по пути D:\SillyTavern\public\img, рекомендую закидывать их туда</p>
+<figure style="max-width:2048px"><button class="photo" aria-label="Увеличить · Превью оформления и результат в Таверне"><img loading="lazy" decoding="async" width="2048" height="1148" src="guide-st/41.png" alt="Превью оформления и результат в Таверне"></button><figcaption>Превью оформления и результат в Таверне</figcaption></figure>
+<h2 id="phone">Телефонные сообщения</h2><p>Ещё с помощью регексов можно наворотить весёлых дел с текстом.</p>
+<p>Пример: оформление телефонных сообщений</p>
+<figure style="max-width:1128px"><button class="photo" aria-label="Увеличить · Телефонные сообщения в чате"><img loading="lazy" decoding="async" width="1128" height="370" src="guide-st/42.png" alt="Телефонные сообщения в чате"></button><figcaption>Телефонные сообщения в чате</figcaption></figure>
+</article>
+<article class="st" id="persona"><div class="cover"><small>SillyTavern · Инструкция</small><h1>Персона</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/43.png"><span>Персона</span></div>
+<p>Персона — это герой, за которого играете вы.</p>
+<h2 id="create">Создание персоны</h2><ol><li>Создайте персону</li>
+<li>Назовите её</li>
+<li>Заполните анкету</li></ol>
+<p>Можно поменять имя во всём чате, прикрепить лорбук, сменить аватар, создать копию или удалить персону.</p>
+<p>Рядом с анкетой видно, сколько токенов она занимает.</p>
+<h2 id="link">Привязка к чату</h2><p>Привяжите персону к чату или карточке, чтобы Таверна выбирала её автоматически.</p>
+<p>Можно привязать к чату несколько персон</p>
+<p>Персону можно вести и на русском, и на английском. Крупные модели одинаково хорошо работают с разными языками и вопрос только в экономии токенов.</p>
+<figure style="max-width:1342px"><button class="photo" aria-label="Увеличить · Выбор и настройка персоны"><img loading="lazy" decoding="async" width="1342" height="754" src="guide-st/44.png" alt="Выбор и настройка персоны"></button><figcaption>Выбор и настройка персоны</figcaption></figure>
+</article>
+<article class="st" id="character"><div class="cover"><small>SillyTavern · Инструкция</small><h1>Карточка персонажа</h1></div>
+<div class="where"><img class="tabicon" alt="" src="guide-st/45.png"><span>Карточка персонажа</span></div>
+<p>Список ваших ботов.</p>
+<h2 id="png">Создание и импорт</h2><p>Персонажа можно создать, а можно импортировать.</p>
+<p>Интересный факт, но Таверна позволяет импортировать и экспортировать карточки персонажей в виде PNG.</p>
+<p>Также по клику на сетку можно изменить отображение персонажей.</p>
+<figure style="max-width:627px"><button class="photo" aria-label="Увеличить · Сетка карточек персонажей"><img loading="lazy" decoding="async" width="627" height="824" src="guide-st/46.png" alt="Сетка карточек персонажей"></button><figcaption>Сетка карточек персонажей</figcaption></figure>
+<h2 id="fields">Заполнение карточки</h2>
+<ol><li>Название карточки/имя персонажа</li>
+<li>Количество токенов, которое потребляет карточка</li>
+<li>Добавить в избранное, добавить лорбук, управлять лорбуком, экспортировать чара, дублировать или удалить</li>
+<li>Теги — для облегчения поиска по персонажу по какой-то теме</li>
+<li>Описание персонажа. Тут может быть как персонаж, так и целый мир (персонажа тогда можно хранить в лорбуке).</li>
+<li>Первое сообщение — вступительное сообщение. Обратите внимание на "другие варианты" — это значит, что на одном персе может быть сколько угодно первых сообщений, если хотите начинать разные сюжеты. Они прощёлкиваются в чате.</li></ol>
+<figure style="max-width:618px"><button class="photo" aria-label="Увеличить · Описание и первое сообщение персонажа"><img loading="lazy" decoding="async" width="618" height="1251" src="guide-st/47.png" alt="Описание и первое сообщение персонажа"></button><figcaption>Описание и первое сообщение персонажа</figcaption></figure>
+<h2 id="profile">Анкета персонажа или пользователя</h2>
+<p>Вот полная версия. Оставьте только те поля, которые пригодятся в вашей игре.</p>
+
+<div class="snippet"><div>Шаблон анкеты<button type="button">Копировать</button></div><pre tabindex="0"><code>&lt;basic_info&gt;
+Name:
+Species:
+Height:
+Weight:
+Age:
+&lt;/basic_info&gt; 
+&lt;physical_appearance&gt;
+Build:
+Hair:
+Eyes:
+Face:
+Skin:
+Chest:
+Waist:
+Hips:
+Buttocks:
+Arms:
+Legs:
+Hands:
+Feet:
+Genitalia:
+Distinguishing Features:
+&lt;/physical_appearance&gt; 
+&lt;clothing&gt;
+Style:
+&lt;/clothing&gt; 
+&lt;skills_abilities&gt;
+Special Skills &amp; Abilities:
+Strengths:
+Weaknesses:
+&lt;/skills_abilities&gt; 
+&lt;speech&gt;
+Voice:
+Speech Style:
+Vocabulary:
+Catchphrases:
+Body Language:
+&lt;/speech&gt; 
+&lt;personality_traits&gt;
+Positive Traits:
+Negative Traits:
+Neutral Traits:
+Habits &amp; Quirks:
+Fears:
+Morals:
+Like:
+Dislike:
+Interests &amp; Hobbies:
+&lt;/personality_traits&gt; 
+&lt;sexuality&gt;
+Overview:
+Sexual Experience:
+Romantic Experience:
+Preferences:
+Fetishes:
+Anti-Fetishes:
+Boundaries:
+&lt;/sexuality&gt; 
+&lt;backstory&gt;
+Backstory:
+&lt;/backstory&gt; 
+&lt;relationship_with_{{user}}&gt;
+Relationships
+&lt;/relationship_with_{{user}}&gt;</code></pre></div>
+
+
+<p>Не рекомендую заполнять <code>&lt;speech&gt;</code>, иногда это приводит к слопам.</p>
+<p>Для канонных персонажей такие громоздкие анкеты не требуются и достаточно только основных вещей.</p>
+
+
+<p>По основной части — всё!</p>
+<p>Дальше — мои расширения для Sora.</p>
+
+</article>
+<article class="st" id="sora-tools"><div class="cover"><small>SillyTavern · Инструкция</small><h1>Расширения для Sora</h1></div>
+
+<h2 id="panel">Общая панель</h2>
+<p>Я активно создаю расширения, которые полностью совместимы с пресетом Sora и дополняют текущие функции или облегчают жизнь. Выглядят они так:</p>
+<figure style="max-width:546px"><button class="photo" aria-label="Увеличить · Панель Roleplay Tools"><img loading="lazy" decoding="async" width="546" height="876" src="guide-st/48.png" alt="Панель Roleplay Tools"></button><figcaption>Панель Roleplay Tools</figcaption></figure><figure style="max-width:527px"><button class="photo" aria-label="Увеличить · Открытый раздел панели"><img loading="lazy" decoding="async" width="527" height="872" src="guide-st/49.png" alt="Открытый раздел панели"></button><figcaption>Открытый раздел панели</figcaption></figure>
+
+<p>На скриншотах открыта общая панель Roleplay Tools. Можно поставить только нужные расширения и открывать их в отдельных окнах или собрать в одной панели.</p>
+<figure style="max-width:524px"><button class="photo" aria-label="Увеличить · Настройка панели расширений"><img loading="lazy" decoding="async" width="524" height="874" src="guide-st/50.png" alt="Настройка панели расширений"></button><figcaption>Настройка панели расширений</figcaption></figure>
+
+<p>Скопируйте ссылку под описанием и вставьте её в «Расширения» → «Установить расширение». Все проекты есть на <a href="https://github.com/Wanichka?tab=repositories">GitHub</a> и в разделе <a href="ru-extensions.html">«Расширения»</a>.</p>
+
+<h2 id="tool-roleplay-tools">Roleplay Tools</h2>
+<p>Общая панель для моих расширений. Поставьте Roleplay Tools и те расширения из списка ниже, которыми будете пользоваться. Уже установленные расширения обновите через «Управление расширениями» и перезагрузите страницу.</p>
+<p>Панель можно перетащить, настроить её размер и разложить блоки по вкладкам. Счётчик контекста можно закрепить сверху. Если захотите вернуть отдельные окна, выключите объединение панелей в настройках Roleplay Tools.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-roleplay-tools">GitHub · Roleplay Tools ↗</a></p><div class="snippet"><div>Ссылка для установки<button type="button">Копировать</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-roleplay-tools</code></pre></div>
+<figure style="max-width:625px"><button class="photo" aria-label="Увеличить · Roleplay Tools в чате"><img loading="lazy" decoding="async" width="625" height="983" src="guide-st/51.png" alt="Roleplay Tools в чате"></button><figcaption>Roleplay Tools в чате</figcaption></figure>
+
+<h2 id="tool-character-thoughts">Character Thoughts</h2>
+<p>Показывает мысли и настроение персонажей из блоков <code>&lt;char_thoughts&gt;</code> и <code>&lt;char_mood&gt;</code> в ответах модели. У каждого персонажа своя карточка с именем, аватаркой, настроением и внутренним монологом.</p>
+<p>Для разных карточек или AU можно завести отдельные наборы аватарок. Если модель называет одного героя полным именем и сокращённым, добавьте оба варианта в настройках имён.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-character-thoughts">GitHub · Character Thoughts ↗</a></p><div class="snippet"><div>Ссылка для установки<button type="button">Копировать</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-character-thoughts</code></pre></div>
+<figure style="max-width:592px"><button class="photo" aria-label="Увеличить · Мысли персонажей"><img loading="lazy" decoding="async" width="592" height="383" src="guide-st/52.png" alt="Мысли персонажей"></button><figcaption>Мысли персонажей</figcaption></figure>
+
+<h2 id="tool-relationship-memory-tracker">Relationship Memory Tracker</h2>
+<p>Запоминает отношения из блока <code>&lt;relationship&gt;</code> отдельно для каждого чата. В панели пять шкал: доверие, привязанность, влечение, враждебность и ревность. Персонажи остаются в списке, даже когда уходят из сцены.</p>
+<p>Перед генерацией расширение передаёт модели имена и сохранённые проценты.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-relationship-memory-tracker">GitHub · Relationship Memory Tracker ↗</a></p><div class="snippet"><div>Ссылка для установки<button type="button">Копировать</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-relationship-memory-tracker</code></pre></div>
+<figure style="max-width:616px"><button class="photo" aria-label="Увеличить · Память об отношениях"><img loading="lazy" decoding="async" width="616" height="978" src="guide-st/53.png" alt="Память об отношениях"></button><figcaption>Память об отношениях</figcaption></figure>
+
+<h2 id="tool-character-stats">Character Stats</h2>
+<p>Собирает данные из инфоблоков в карточки юзера и NPC. Можно посмотреть портрет, внешность, одежду, состояние, а у юзера ещё и инвентарь. Дата, время и погода тоже подтягиваются из ответа модели.</p>
+<p>В списке можно переключаться между персонажами в сцене и всеми персонажами чата. В настройках можно скрыть отдельные поля и использовать аватарки из Character Thoughts.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-character-stats">GitHub · Character Stats ↗</a></p><div class="snippet"><div>Ссылка для установки<button type="button">Копировать</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-character-stats</code></pre></div>
+<figure style="max-width:609px"><button class="photo" aria-label="Увеличить · Карточка со статистикой"><img loading="lazy" decoding="async" width="609" height="922" src="guide-st/54.png" alt="Карточка со статистикой"></button><figcaption>Карточка со статистикой</figcaption></figure><figure style="max-width:593px"><button class="photo" aria-label="Увеличить · Данные персонажа"><img loading="lazy" decoding="async" width="593" height="868" src="guide-st/55.png" alt="Данные персонажа"></button><figcaption>Данные персонажа</figcaption></figure>
+
+<h2 id="tool-character-visual">Character Visual</h2>
+<p>Гардероб с готовыми образами и картинками. Наряды можно разложить по папкам для разных персонажей и AU. У каждого чата свой выбранный образ, а весь гардероб можно выгрузить в JSON вместе с картинками.</p>
+<p>Чтобы модель получала выбранную одежду, поставьте макрос <code>{{current_outfit}}</code> в блок <code>&lt;outfit&gt;</code> пресета. Если макрос уже есть в вашей версии Sora, достаточно выбрать наряд.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-character-visual">GitHub · Character Visual ↗</a></p><div class="snippet"><div>Ссылка для установки<button type="button">Копировать</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-character-visual</code></pre></div>
+<figure style="max-width:834px"><button class="photo" aria-label="Увеличить · Гардероб и выбранный образ"><img loading="lazy" decoding="async" width="834" height="921" src="guide-st/56.png" alt="Гардероб и выбранный образ"></button><figcaption>Гардероб и выбранный образ</figcaption></figure>
+
+<h2 id="tool-context-tracker">Context Tracker</h2>
+<p>Маленький счётчик, который показывает номер первого нескрытого сообщения, число нескрытых сообщений и их токены относительно лимита контекста. После /hide значения обновляются сами.</p>
+<p>Если делаете пересказы через определённое число сообщений, задайте интервал в настройках. Полоска покажет, сколько до него осталось, а точка подскажет, когда пора делать пересказ.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-context-tracker">GitHub · Context Tracker ↗</a></p><div class="snippet"><div>Ссылка для установки<button type="button">Копировать</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-context-tracker</code></pre></div>
+<figure style="max-width:620px"><button class="photo" aria-label="Увеличить · Счётчик контекста"><img loading="lazy" decoding="async" width="620" height="78" src="guide-st/57.png" alt="Счётчик контекста"></button><figcaption>Счётчик контекста</figcaption></figure>
+
+<h2 id="tool-story-notes">Story Notes</h2>
+<p>Короткие заметки для текущего чата. Сюда удобно записывать факты, которые легко теряются в длинной ролевой: договорённости, имена, подарки и пароли.</p>
+<p>Все включённые заметки попадают в промт при генерации. Если факт временно не нужен, нажмите на глаз рядом с заметкой. Она останется в списке, а модель перестанет её получать.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-story-notes">GitHub · Story Notes ↗</a></p><div class="snippet"><div>Ссылка для установки<button type="button">Копировать</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-story-notes</code></pre></div>
+<figure style="max-width:592px"><button class="photo" aria-label="Увеличить · Заметки текущего чата"><img loading="lazy" decoding="async" width="592" height="610" src="guide-st/58.png" alt="Заметки текущего чата"></button><figcaption>Заметки текущего чата</figcaption></figure>
+
+<h2 id="tool-story-goals">Story Goals</h2>
+<p>Цели на будущее для текущего чата. Добавляйте цели и разбивайте их на шаги. Можно записать то, к чему сюжет должен прийти через несколько сцен.</p>
+<p>Цели и шаги отмечаете сами. Выполненное остаётся в панели, а в обычный запрос к модели попадают только открытые цели и шаги. Отдельного запроса к модели для проверки выполнения нет.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-story-goals">GitHub · Story Goals ↗</a></p><div class="snippet"><div>Ссылка для установки<button type="button">Копировать</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-story-goals</code></pre></div>
+<figure style="max-width:619px"><button class="photo" aria-label="Увеличить · Цели и этапы"><img loading="lazy" decoding="async" width="619" height="868" src="guide-st/59.png" alt="Цели и этапы"></button><figcaption>Цели и этапы</figcaption></figure>
+
+<h2 id="tool-notebook">Notebook</h2>
+<p>Личный блокнот, который доступен во всех чатах вашего пользователя Таверны. Есть вкладки, поиск, форматирование текста и корзина. Можно хранить здесь черновики, промты и куски текста для быстрого копирования.</p>
+<p>Кнопка копирования берёт текст заметки без оформления. Весь блокнот можно выгрузить в JSON и восстановить из него.Заметки НЕ ИДУТ в контекст, это просто блокно для хранения всякой ерунды.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-notebook">GitHub · Wani Notebook ↗</a></p><div class="snippet"><div>Ссылка для установки<button type="button">Копировать</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-notebook</code></pre></div>
+<figure style="max-width:617px"><button class="photo" aria-label="Увеличить · Блокнот"><img loading="lazy" decoding="async" width="617" height="790" src="guide-st/60.png" alt="Блокнот"></button><figcaption>Блокнот</figcaption></figure>
+<h2 id="tool-atelier">Atelier</h2>
+<p>Запоминает оформление для каждой карточки персонажа. Можно импортировать тему Таверны или пресет Moonlit Echoes, выбрать цвета, шрифт и фон, а затем закрепить оформление за персонажем.</p>
+<p>Поставьте галочку «Применять оформление Atelier», и при переключении персонажа оформление будет меняться само. Макет чата по-прежнему задаёт ваша основная тема.</p>
+<p><a href="https://github.com/Wanichka/sillytavern-atelier">GitHub · Atelier ↗</a></p><div class="snippet"><div>Ссылка для установки<button type="button">Копировать</button></div><pre tabindex="0"><code>https://github.com/Wanichka/sillytavern-atelier</code></pre></div>
+<figure style="max-width:620px"><button class="photo" aria-label="Увеличить · Настройки оформления Atelier"><img loading="lazy" decoding="async" width="620" height="796" src="guide-st/61.png" alt="Настройки оформления Atelier"></button><figcaption>Настройки оформления Atelier</figcaption></figure>
+
+</article>
+
 <article id="events"><div class="cover"><small>Пресет Sora</small><h1>Сюжетные события</h1></div>
 <p>Во время важного разговора хочется услышать ответ собеседника. А когда герои уже полчаса решают, куда пойти после ужина, неожиданное событие может оказаться очень кстати. Как различить эти ситуации?</p>
 <p>В Sora за это отвечают три броска. Первый определяет, произойдёт ли событие, второй выбирает его тип, третий задаёт масштаб последствий.</p>
@@ -31,4 +518,4 @@
 <article hidden id="goals"><div class="cover"><small>Мир и персонажи</small><h1>Цели персонажей</h1></div><h2 id="motives">Мотив и действие</h2><p>Отдели долгосрочное желание от ближайшего шага. «Получить доступ в архив» задаёт направление. «Договориться о встрече с хранителем» даёт персонажу дело на сегодня.</p><h2 id="update">Когда обновлять цель</h2><p>Проверь, сохранился ли мотив после последнего события. Если хранитель отказал, цель может остаться прежней, а способ её достижения изменится.</p></article>
 <article hidden id="lore"><div class="cover"><small>Мир и персонажи</small><h1>Записи лорбука</h1></div><h2 id="scope">Границы записи</h2><p>Собери в одной записи факты, которые нужны одновременно. Если правила приёма в академию нужны только во время поступления, вынеси их из общего описания города.</p><h2 id="keys">Подбор ключей</h2><p>Подбери названия и сокращения, которыми пользуются персонажи. Проверь двусмысленные слова на сообщениях из других сцен, чтобы запись не появлялась в неподходящий момент.</p></article>
 <div class="nextTopic"></div></div>
-<aside id="right"><small>В этой статье</small><div id="toc"></div><button id="up">К началу</button></aside></main><footer><a class="" href="ru-index.html">Midnight Quill</a>　/　SillyTavern　·　<a href="https://github.com/Wanichka">GitHub ↗</a></footer></div><dialog class="site-search" aria-label="Поиск по библиотеке"><button id="close" aria-label="Закрыть">×</button><input type="search" aria-label="Поиск" placeholder="Поиск по библиотеке"><div></div></dialog><script src="ru.js?v=18"></script><script src="library.js?v=18"></script><output id="status"></output><script src="docs.js?v=12"></script></body></html>
+<aside id="right"><small>В этой статье</small><div id="toc"></div><button id="up">К началу</button></aside></main><footer><a class="" href="ru-index.html">Midnight Quill</a>　/　SillyTavern　·　<a href="https://github.com/Wanichka">GitHub ↗</a></footer></div><dialog class="site-search" aria-label="Поиск по библиотеке"><button id="close" aria-label="Закрыть">×</button><input type="search" aria-label="Поиск" placeholder="Поиск по библиотеке"><div></div></dialog><script src="ru.js?v=19"></script><script src="library.js?v=18"></script><output id="status"></output><script src="docs.js?v=12"></script><script src="guide-st/guide.js"></script></body></html>
