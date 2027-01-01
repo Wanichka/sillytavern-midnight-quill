@@ -1,0 +1,8 @@
+#pages article{overflow-wrap:anywhere}#pages article a,#pages code{color:var(--accent)}#pages article a{text-decoration:underline;text-underline-offset:3px}
+#pages article>h2:first-of-type{margin-top:24px}#pages article>p:first-child{color:var(--sub);font:14px/1.5 Consolas,monospace}
+#pages table{margin:18px 0 24px}#pages td,#pages th{text-align:left;vertical-align:top}#pages table tr:first-child{background:var(--card)}
+.roll{background:var(--card);border:1px solid var(--border);padding:18px;border-radius:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;align-items:center;font-size:14px}
+.roll label,.roll b{display:block;color:var(--sub)}.roll b{float:right;color:var(--accent)}.roll select,.roll input{display:block;width:100%;margin-top:6px;min-height:36px;border:1px solid var(--border);color:var(--text);background:var(--bg);border-radius:6px;accent-color:var(--accent);padding:4px;font:inherit}
+.roll button{padding:9px 16px;color:var(--bg);background:var(--accent);border-radius:8px;cursor:pointer;justify-self:start}
+.roll output{line-height:1.5}
+@media(max-width:620px){.roll{grid-template-columns:1fr}#pages td,#pages th{padding:8px 5px}#pages td:first-child{max-width:31vw}}
